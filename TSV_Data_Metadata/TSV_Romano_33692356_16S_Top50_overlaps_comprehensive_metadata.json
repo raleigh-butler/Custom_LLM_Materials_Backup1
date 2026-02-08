@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_Top50_overlaps_comprehensive.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_Top50_overlaps_comprehensive.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"Top50_overlaps_comprehensive\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Dataset_Count, In_Original_Top50, In_FirstHalf_Top50, In_SecondHalf_Top50, Original_Rank, FirstHalf_Rank, SecondHalf_Rank, Original_Effect_Size, FirstHalf_Effect_Size, SecondHalf_Effect_Size, Overlap_Categories",
+  "row_names": "Ruthenibacterium, Alistipes, Akkermansia, Alistipes_A, CAG-83, Bifidobacterium, Fusicatenibacter, Faecalibacterium, Butyricimonas, Cloacibacillus",
+  "data_dimensions": "85 rows x 12 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "threshold: 50",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Effect Size, Biomarker Analysis, Ranking Analysis",
+  "study_reference": "Romano"
+}

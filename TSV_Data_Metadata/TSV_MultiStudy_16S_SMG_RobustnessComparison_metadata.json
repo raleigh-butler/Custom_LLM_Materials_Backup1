@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_SMG_RobustnessComparison.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_SMG_RobustnessComparison.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_RobustnessComparison\"}",
+  "file_title": "",
+  "column_names": "Comparison_Rank, 16S_OG_Biomarker, 16S_Taxonomic_Family, 16S_OG_Robustness, 16S_OG_Direction, SMG_EXT_16S_Biomarker, SMG_Taxonomic_Family, SMG_EXT_16S_Robustness, SMG_EXT_16S_Direction",
+  "row_names": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10",
+  "data_dimensions": "50 rows x 9 columns",
+  "biomarker_types": "Lachnospiraceae, Rikenellaceae, Eubacteriaceae, Oscillospiraceae",
+  "performance_metrics": "Robustness: 16",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S, SMG",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Robustness, Biomarker Analysis, Ranking Analysis",
+  "study_reference": "MultiStudy"
+}

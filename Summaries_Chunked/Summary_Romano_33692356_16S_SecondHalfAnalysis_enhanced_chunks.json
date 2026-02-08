@@ -1,0 +1,146 @@
+{
+  "document_metadata": {
+    "source_file": "Summary_Romano_33692356_16S_SecondHalfAnalysis.txt",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_SecondHalfAnalysis.txt",
+    "document_id": "Summary_Romano_33692356_16S_SecondHalfAnalysis",
+    "content_type": "summary",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "SecondHalfAnalysis",
+    "file_extension": ".txt",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "Summaries"
+    ],
+    "parent_directory": "Summaries",
+    "collection_type": "Summaries",
+    "project_phase": null,
+    "data_category": "Analysis Summaries",
+    "organization_level": null,
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [
+        "machine learning",
+        "impact score"
+      ],
+      "bacterial_genera": [],
+      "statistical_measures": [
+        "auc"
+      ],
+      "data_sectors": []
+    },
+    "sample_sizes": [
+      370
+    ]
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 1251,
+    "total_words": 108,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:05.829086"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Romano_part4.2 Second Half Analysis Summary                                                    Dataset: /Users/raleigh/Desktop/FIG/Romano_part4.2/romano_within_study_high_performers_second_half.csv Total biomarkers analyzed: 370 Samples with elevated patterns: 514 Machine Learning ROC AUC: 0.765 Top 20 Biomarkers by Impact Score: 108. g__Copromorpha: Impact 5.68, p 1.26e-12 301. g__Ruthenibacterium: Impact 5.48, p 8.01e-16 35. g__Bifidobacterium: Impact 3.71, p 5.79e-11 9. g__Agathobacter: Impact 3.48, p 7.32e-10 205. g__Limiplasma: Impact 3.41, p 3.15e-10 21. g__Anaerofustis: Impact 3.39, p 6.36e-09 91. g__Christensenella: Impact 3.03, p 5.04e-09 275. g__Prevotella: Impact 3.00, p 7.42e-07 5. g__Actinomyces: Impact 2.63, p 4.29e-08 152. g__Fimivivens: Impact 2.57, p 2.24e-09 303. g__Scatomonas: Impact 2.55, p 1.68e-07 304. g__Scatomorpha: Impact 2.54, p 9.41e-13 12. g__Alistipes: Impact 2.28, p 4.93e-07 143. g__Faecalibacterium: Impact 2.05, p 2.49e-06 107. g__Copromonas: Impact 1.99, p 7.03e-07 97. g__Clostridium_AQ: Impact 1.97, p 4.73e-09 95. g__Clostridium_A: Impact 1.81, p 9.73e-08 191. g__Lachnoclostridium_B: Impact 1.79, p 1.86e-06 289. g__Roseburia: Impact 1.77, p 4.25e-07 26. g__Anaerotruncus: Impact 1.72, p 2.80e-",
+      "char_count": 1244,
+      "word_count": 147,
+      "start_pos": 0,
+      "end_pos": 1244,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "Summary_Romano_33692356_16S_SecondHalfAnalysis.txt",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_SecondHalfAnalysis.txt",
+      "document_id": "Summary_Romano_33692356_16S_SecondHalfAnalysis",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "summary",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "content_classification": {
+        "content_type": "summary",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "Summaries",
+        "project_phase": null,
+        "organization_level": null,
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "summary",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [
+          "machine learning",
+          "impact score"
+        ],
+        "statistical_measures": [
+          "auc"
+        ],
+        "priority_terms": {
+          "impact_score": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_HighPerformerImpact.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_HighPerformerImpact.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"HighPerformerImpact\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Impact_Score, Abs_Impact_Score, Direction, N_Studies, Weighted_Consistency, Simple_Consistency, Mean_Effect_Size, Abs_Mean_Effect_Size, Total_Samples, Studies_List",
+  "row_names": "g__Ruthenibacterium, g__Alistipes, g__Parabacteroides, g__Anaerotruncus, g__Akkermansia, g__Clostridium_AQ, g__Bifidobacterium, g__Scatomorpha, g__Alistipes_A, g__Dysosmobacter",
+  "data_dimensions": "1293 rows x 11 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "Jo",
+  "threshold_information": "threshold: 157.13",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Impact Score, Effect Size, Weighted Consistency",
+  "study_reference": "Romano"
+}

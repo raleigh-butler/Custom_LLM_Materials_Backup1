@@ -1,0 +1,132 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_WS_tp_actual_cooccurrence_results.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_actual_cooccurrence_results.tsv",
+    "document_id": "TSV_MultiStudy_16S_WS_tp_actual_cooccurrence_results",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "WS",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part3"
+    ],
+    "parent_directory": "Romano_part3",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part3",
+    "additional_info": "actual_cooccurrence_results",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 3",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "akkermansia"
+      ],
+      "statistical_measures": [
+        "sensitivity",
+        "specificity"
+      ],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 1252,
+    "total_words": 104,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:10.128892"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Combination_Name Signature_Description Panel_Size N_Pattern_Samples Pattern_PD Pattern_HC Pattern_Prevalence Sensitivity Specificity Likelihood_Ratio Post_Test_Probability Confidence_Level Ruthenibacterium   Alistipes   Parabacteroides   Akkermansia   Anaerotruncus  Ruthenibacterium,  Alistipes,  Parabacteroides,  Akkermansia,  Anaerotruncus 5 26 22 4 0.8461538461538461 0.0304287690179806 0.9938931297709924 4.982710926694285 0.8328516934458432 High Confidence Ruthenibacterium   Alistipes   Parabacteroides  Ruthenibacterium,  Alistipes,  Parabacteroides 3 74 58 16 0.7837837837837838 0.0802213001383125 0.9755725190839696 3.2840594744121723 0.7665765365833972 Moderate Confidence Ruthenibacterium   Alistipes   Parabacteroides  Ruthenibacterium,  Alistipes,  Parabacteroides 3 74 58 16 0.7837837837837838 0.0802213001383125 0.9755725190839696 3.2840594744121723 0.7665765365833972 Moderate Confidence Ruthenibacterium   Alistipes  Ruthenibacterium,  Alistipes 2 141 108 33 0.7659574468085106 0.1493775933609958 0.9496183206106872 2.9649188985288597 0.7477880315859577 Moderate Confidence Ruthenibacterium  Ruthenibacterium 1 345 251 94 0.7275362318840579 0.34716459197787 0.8564885496183207 2.41907242282452 0.7075230131645199 Moderate Confidence",
+      "char_count": 1251,
+      "word_count": 95,
+      "start_pos": 0,
+      "end_pos": 1251,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_WS_tp_actual_cooccurrence_results.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_actual_cooccurrence_results.tsv",
+      "document_id": "TSV_MultiStudy_16S_WS_tp_actual_cooccurrence_results",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part3",
+        "organization_level": "Analysis Phase 3",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [
+          "sensitivity",
+          "specificity"
+        ],
+        "priority_terms": {}
+      }
+    }
+  ]
+}

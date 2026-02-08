@@ -1,0 +1,146 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_Romano_33692356_16S_Top50_overlaps_comprehensive.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlaps_comprehensive.tsv",
+    "document_id": "TSV_Romano_33692356_16S_Top50_overlaps_comprehensive",
+    "content_type": "tsv",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "Top50",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part4.2"
+    ],
+    "parent_directory": "Romano_part4.2",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part4.2",
+    "additional_info": "overlaps_comprehensive",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 4.2",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "biomarker"
+      ],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "faecalibacterium",
+        "bifidobacterium",
+        "lactobacillus",
+        "roseburia",
+        "prevotella",
+        "desulfovibrio",
+        "akkermansia"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 9328,
+    "total_words": 991,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:15.499103"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Biomarker Dataset_Count In_Original_Top50 In_FirstHalf_Top50 In_SecondHalf_Top50 Original_Rank FirstHalf_Rank SecondHalf_Rank Original_Effect_Size FirstHalf_Effect_Size SecondHalf_Effect_Size Overlap_Categories Ruthenibacterium 3 True True True 1 1 9 519.35 374.4761902731609 287.33613328931017 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Alistipes 3 True True True 2 5 6 412.2 253.0480166559855 295.0525384736536 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Akkermansia 3 True True True 3 11 15 387.13 224.5943064342643 252.5327268576495 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Alistipes_A 3 True True True 5 29 2 353.79 179.57852271580285 327.70607981530156 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf CAG-83 3 True True True 7 2 12 328.79 317.2270515304932 265.59684276945165 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Bifidobacterium 3 True True True 9 4 19 321.79 256.0600974988476 236.10254361708076 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Fusicatenibacter 3 True True True 11 26 31 294.68 186.8157111837387 200.11252173421445 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Faecalibacterium 3 True True True 15 17 1 257.12 200.75812705880963 334.6239819542479 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Butyricimonas 3 True True True 16 35 11 257.03 168.61449015927053 275.8317107208505 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Cloacibacillus 3 True True True 17 15 48 251.06 207.8419019509378 176.89467452440806 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Desulfovibrio 3 True True True 18 3 3 250.02 295.6926155194909 314.13371497196533 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Limiplasma 3 True True True 21 19 21 237.22 198.93121392152423 235.4583207847196 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Scatomorpha 3 True True True 24 27 17 230.26 185.6616319545493 247.52584490242648 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Clostridium_A 3 True True True 28 30 28 220.02 178.4912207197325 208.45509429090785 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Lactobacillus 3 True True True 30 42 40 213.45 159.81865905182585 192.10590626183716 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Fimimonas 3 True True True 34 49 42 203.85 155.2947416059112 191.4689090215861 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf BX7 3 True True True 35 6 34 203.42 241.46295105268013 198.30849770249108 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Faecousia 3 True True True 39 22 30 192.45 197.89116288872785 202.7418539553628 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Merdibacter 3 True True True 44 28 45 179.19 185.35277364182127 184.71699125490383 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Copromorpha 3 True True True 48 32 4 167.98 176.15276344567206 307.094270634636 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf CAG-302 3 True True True 50 16 47 163.63 203.5408066258556 178.08210922796832 All_Three;Original_FirstHalf;Original_SecondHalf;FirstHalf_SecondHalf Parabacteroides 2 True False True 4 67 14 378.92 137.4281007629927 254.6415308564942 Original_SecondHalf Agathobacter 2 True False True 6 120 8 352.27 104.37414778901072 287.9710847510197 Original_SecondHalf Anaerotruncus 2 True False True 12 100 5 270.77 112.20590958851916 303.8404604036465 Original_SecondHalf Dysosmobacter 2 True False True 14 68 10 262.22 137.22557210444944 278.17100158299104 Original_SecondHalf Clostridium_AQ 2 True False True 19 64 18 249.64 138.55236819888893 241.0551981217472 Original_SecondHalf Enterocloster 2 True True False 22 38 81 233.76 165.10325880155628 141.54285704895494 Original_FirstHalf CAG-1427 2 True False True 25 312 25 229.5 45.737908639046736 214.89770131974905 Original_SecondHalf Blautia_A 2 True True False 26 8 174 228.65 226.3910440210979 78.48557467527436 Original_FirstHalf Bariatricus 2 True True False 31 31 74 210.39 177.80856634038682 145.40251439442426 Original_FirstHalf Spyradocola 2 True True False 32 13 60 207.44 219.30617779473567 160.82554466086663 Original_FirstHalf CAG-313 2 True True False 33 41 67 204.27 161.00157207850978 149.60070156469524 Original_FirstHalf Fimivivens 2 True False True 37 108 22 197.86 109.73351373934165 228.5442822446442 Original_SecondHalf Lachnoclostridium_B 2 True False True 40 54 43 189.99 151.2204821538325 190.68948416403663 Original_SecondHalf CAG-41 2 True True False 41 37 239 187.72 165.256737736403 55.31223759926274 Original_FirstHalf Pseudobutyricicoccus 2 True False True 46 185 41 169.5 80.45498099362587 191.80904716266895 Original_SecondHalf Hungatella 2 False True True 52 21 33 159.98 197.95221898484004 198.50010167190817 FirstHalf_SecondHalf Pararuminococcus 2 False True True 53 39 32 158.88 162.425728464153 199.6481393150025 FirstHalf_SecondHalf GCA-900199385 2 False True True 56 14 26 153.57 217.38428139096695 209.70149113285427 FirstHalf_SecondHalf NSJ-63 2 False True True 71 18 27 125.21 200.7225022150336 209.2361781892746 FirstHalf_SecondHalf Eubacterium 2 False True True 76 23 38 121.44 195.67566432302652 193.6344875070569 FirstHalf_SecondHalf Ligilactobacillus 2 False True True 85 12 46 114.35 223.68559609888985 179.4465216979762 FirstHalf_SecondHalf Parachristensenella 2 False True True 89 40 39 109.53 161.60614484329892 192.26022466314515 FirstHalf_SecondHalf Christensenella 2 False True True 103 43 7 94.21 159.56170235973397 289.7293101924988 FirstHalf_SecondHalf Roseburia 1 True False False 8 110 64 327.28 107.39569578300062 155.8536183631033 Ruminococcus_D 1 True False False 10 151 286 313.3 92.50013154663876 43.5970905950925 Bilophila 1 True False False 13 169 54 263.51 84.64180547615933 168.00404083873352 Haemophilus_D 1 True False False 20 188 92 244.57 79.84888304988752 130.75426019032182 Phil1 1 True False False 23 85 110 230.37 119.98086682202371 119.83100832260584 UBA1774 1 True False False 27 80 59 227.69 126.5783720876117 161.67804865142273 Choladocola 1 True False False 29 107 53 216.38 109.90997949433368 170.10656433777996 Schaedlerella 1 True False False 36 74 160 203.14 135.82460161888093 85.62009058797241 Limosilactobacillus 1 True False False 38 55 63 197.04 149.7812744622119 156.656152898382 Victivallis 1 True False False 42 52 100 185.68 153.1139835353465 123.62267681968058 Ventrimonas 1 True False False 43 261 191 184.59 57.54557294593095 71.73277456978495 Erysipelatoclostridium 1 True False False 45 389 112 171.28 32.16400844593794 116.71154695239446 Scatosoma 1 True False False 47 66 57 169.46 137.45569984445368 163.38140581893305 Bacteroides 1 True False False 49 204 87 166.33 74.9085208928345 135.7611548108943 UBA1685 1 False True False 58 34 80 146.08 172.3238699587369 142.53507461737627 Agathobaculum 1 False True False 62 7 193 134.49 227.1066477743466 71.17045880857494 Coprobacter 1 False False True 63 166 49 133.39 85.94525485858662 176.63271622328628 Gabonibacter 1 False False True 64 53 29 132.4 151.64501186542424 206.63996992629623 Peptoniphilus_A 1 False True False 65 46 126 131.18 157.6184979249687 102.60905617410192 Weissella 1 False True False 72 47 815 124.05 157.18953013723987 8.713231540283072 Angelakisella 1 False False True 73 119 16 123.85 104.4952057873382 251.3585309782713 Massilistercora 1 False True False 74 20 76 123.76 198.80065696341865 144.4518855802075 QALW01 1 False False True 75 109 23 123.69 108.61927895941017 226.43494854129713 Prevotella 1 False False True 84 84 13 115.28 121.02035561675768 260.35498899846567 Anaerofustis 1 False False True 88 73 20 113.86 135.9548524975157 235.77318078619953 Copromonas 1 False False True 91 294 36 107.45 50.485586889948294 193.95262077801584 GCA-900066905 1 False True False 96 9 52 100.87 224.92916658067128 170.50590970278927 Anaerococcus 1 False True False 97 36 144 100.74 166.86119331196286 95.80468747641324 Raoultibacter 1 False True False 120 25 111 82.59 189.12089929038245 118.01868949498508 Emergencia 1 False False True 121 69 24 82.08 137.18896036887708 223.04724095392945 Limivicinus 1 False True False 124 48 137 80.25 156.0233142126473 98.9634568410894 CAG-273 1 False True False 135 45 104 75.87 158.18058882367632 121.45800698743017 Scatomonas 1 False True False 141 10 73 71.36 224.83224488577656 145.6321397272405 Peptoniphilus_C 1 False True False 157 50 791 63.85 154.89836986278945 10.45751851935166 CAG-452 1 False True False 160 44 89 62.03 159.5350192030939 133.12234634427472 Ruminococcus 1 False True False 186 33 814 50.52 172.6398038897174 9.139246979444325 UBA4285 1 False True False 192 24 147 46.47 191.30175024498337 95.14416799430204 Anaeromassilibacillus 1 False False True 206 82 37 42.13 121.61881321489422 193.7740262402363 Mediterraneibacter 1 False False True 225 397 44 37.97 30.92368588609309 187.22798398138303 Slackia_A 1 False False True 232 265 50 36.99 56.99376720799102 175.26577170660522 Actinomyces 1 False False True 329 231 35 17.55 64.81496989347232 196.",
+      "char_count": 9273,
+      "word_count": 991,
+      "start_pos": 0,
+      "end_pos": 9273,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_Romano_33692356_16S_Top50_overlaps_comprehensive.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlaps_comprehensive.tsv",
+      "document_id": "TSV_Romano_33692356_16S_Top50_overlaps_comprehensive",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part4.2",
+        "organization_level": "Analysis Phase 4.2",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "biomarker"
+        ],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

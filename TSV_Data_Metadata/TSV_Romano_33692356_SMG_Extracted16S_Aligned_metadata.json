@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_SMG_Extracted16S_Aligned.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_SMG_Extracted16S_Aligned.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"SMG\", \"analysis_phase\": \"Extracted16S_Aligned\"}",
+  "file_title": "",
+  "column_names": "Sample_ID, PD_flag, g__Enterobacter, g__Klebsiella, g__Klebsiella.1, g__Klebsiella.2, g__Raoultella, g__Escherichia, g__Citrobacter, g__Citrobacter.1, g__Pseudomonas, g__Weissella, g__Weissella.1, g__Streptococcus, g__Streptococcus.1, g__Streptococcus.2, g__Streptococcus.3, g__Streptococcus.4, g__Streptococcus.5, g__Streptococcus.6",
+  "row_names": "SMG_Sample_1, SMG_Sample_2, SMG_Sample_3, SMG_Sample_4, SMG_Sample_5, SMG_Sample_6, SMG_Sample_7, SMG_Sample_8, SMG_Sample_9, SMG_Sample_10",
+  "data_dimensions": "1324 rows x 290 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S, SMG",
+  "analysis_type": "Single study",
+  "analysis_focus": "",
+  "study_reference": "Romano"
+}

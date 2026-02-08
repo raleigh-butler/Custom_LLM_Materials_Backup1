@@ -1,0 +1,1844 @@
+{
+  "papers": {
+    "Paper_Bedarf_28449715_SMG_Cleaned.txt": {
+      "status": "success",
+      "metadata_file": "Paper_Bedarf_28449715_SMG_Cleaned_metadata.json",
+      "key_fields": {
+        "title": "Functional Implications of Microbial and Viral Gut",
+        "data_type": "SMG",
+        "ncbi_id": "28449715"
+      }
+    },
+    "Paper_Nie_36564391_16S_SMG_Cleaned.txt": {
+      "status": "success",
+      "metadata_file": "Paper_Nie_36564391_16S_SMG_Cleaned_metadata.json",
+      "key_fields": {
+        "title": "Inflammatory Microbes and Genes as Potential Bioma",
+        "data_type": "16S",
+        "ncbi_id": "36564391"
+      }
+    },
+    "Paper_Wallen_34408160_16S_Cleaned.txt": {
+      "status": "success",
+      "metadata_file": "Paper_Wallen_34408160_16S_Cleaned_metadata.json",
+      "key_fields": {
+        "title": "Exploring Human-Genome Gut-Microbiome Interaction ",
+        "data_type": "16S",
+        "ncbi_id": "34408160"
+      }
+    },
+    "Paper_Romano_33692356_16S_Cleaned.txt": {
+      "status": "success",
+      "metadata_file": "Paper_Romano_33692356_16S_Cleaned_metadata.json",
+      "key_fields": {
+        "title": "Meta-analysis of the Parkinson\u2019s Disease Gut Micro",
+        "data_type": "16S",
+        "ncbi_id": "33692356"
+      }
+    },
+    "Paper_Hertel_31722195_Clinical_Cleaned.txt": {
+      "status": "success",
+      "metadata_file": "Paper_Hertel_31722195_Clinical_Cleaned_metadata.json",
+      "key_fields": {
+        "title": "Integrated Analyses of Microbiome and Longitudinal",
+        "data_type": "Clinical",
+        "ncbi_id": "31722195"
+      }
+    },
+    "Paper_Lisko_28212267_16S_Cleaned.txt": {
+      "status": "success",
+      "metadata_file": "Paper_Lisko_28212267_16S_Cleaned_metadata.json",
+      "key_fields": {
+        "title": "Effects of Dietary Yogurt on the Healthy Human Gas",
+        "data_type": "16S",
+        "ncbi_id": "28212267"
+      }
+    }
+  },
+  "summaries": {
+    "Summary_MultiStudy_16S_SMG_ComparisonSummary.txt": {
+      "status": "success",
+      "metadata_file": "Summary_MultiStudy_16S_SMG_ComparisonSummary_metadata.json",
+      "key_fields": {
+        "title": "=== COMPREHENSIVE COMPARISON: THREE ANALYSIS APPRO",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_InteractiveRankingStats.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_InteractiveRankingStats_metadata.json",
+      "key_fields": {
+        "title": "Interactive Impact Score Ranking Scatterplot Stati",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Generated.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Generated_metadata.json",
+      "key_fields": {
+        "title": "# Romano Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_InteractiveNormalizedStats.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_InteractiveNormalizedStats_metadata.json",
+      "key_fields": {
+        "title": "Interactive Normalized Ranking Scatterplot Statist",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_All1293BiomarkersList.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_All1293BiomarkersList_metadata.json",
+      "key_fields": {
+        "title": "g__1-14-0-10-45-20",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Part5_Dataset.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Part5_Dataset_metadata.json",
+      "key_fields": {
+        "title": "# Romano Part 5 Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_HighPerformerAnalysis.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_HighPerformerAnalysis_metadata.json",
+      "key_fields": {
+        "title": "=== HIGH-PERFORMER SUBSET ANALYSIS RESULTS ===",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_MultiStudy_16S_SMG_Comparison.md": {
+      "status": "success",
+      "metadata_file": "Summary_MultiStudy_16S_SMG_Comparison_metadata.json",
+      "key_fields": {
+        "title": "# 16S_OG vs SMG_EXT_16S Performance Comparison Sum",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_MultiStudy_16S_SMG_AnalysisApproaches.txt": {
+      "status": "success",
+      "metadata_file": "Summary_MultiStudy_16S_SMG_AnalysisApproaches_metadata.json",
+      "key_fields": {
+        "title": "MICROBIOME ANALYSIS APPROACHES: TAXONOMIC VS FUNCT",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Part2_Dataset.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Part2_Dataset_metadata.json",
+      "key_fields": {
+        "title": "# Romano Part 2 Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_InteractiveImpactStats.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_InteractiveImpactStats_metadata.json",
+      "key_fields": {
+        "title": "Interactive Normalized Impact Score Scatterplot St",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_MultiStudy_SMG_Metadata.txt": {
+      "status": "success",
+      "metadata_file": "Summary_MultiStudy_SMG_Metadata_metadata.json",
+      "key_fields": {
+        "title": "SampleID\tAge\tSex\tPD\tStudy",
+        "data_type": "SMG",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_FirstHalfAnalysis.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_FirstHalfAnalysis_metadata.json",
+      "key_fields": {
+        "title": "Romano_part4.2 First Half Analysis Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_InteractivePlotStats.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_InteractivePlotStats_metadata.json",
+      "key_fields": {
+        "title": "Interactive Ranking Scatterplot Statistics",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Part4_2_Dataset.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Part4_2_Dataset_metadata.json",
+      "key_fields": {
+        "title": "# Romano Part 4.2 Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Part6_Generated.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Part6_Generated_metadata.json",
+      "key_fields": {
+        "title": "# Romano Part 6 Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_MultiStudy_16S_SMG_VisualizationImprovements.txt": {
+      "status": "success",
+      "metadata_file": "Summary_MultiStudy_16S_SMG_VisualizationImprovements_metadata.json",
+      "key_fields": {
+        "title": "=== VISUALIZATION IMPROVEMENTS SUMMARY ===",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Part4_Dataset.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Part4_Dataset_metadata.json",
+      "key_fields": {
+        "title": "# Romano Part 4 Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_LachnospiraceaeImpact.rtf": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_LachnospiraceaeImpact_metadata.json",
+      "key_fields": {
+        "title": "{\\rtf1\\ansi\\ansicpg1252\\cocoartf2822",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_LachnospiraceaeImpact.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_LachnospiraceaeImpact_metadata.json",
+      "key_fields": {
+        "title": "Menlo-Regular; Menlo-Bold; ; ; ; \\* ;; ; \\CocoaLig",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_SMG_ComprehensiveReport.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_SMG_ComprehensiveReport_metadata.json",
+      "key_fields": {
+        "title": "COMPREHENSIVE BIOMARKER ANALYSIS COMPARISON REPORT",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_SMG_FunctionalData.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_SMG_FunctionalData_metadata.json",
+      "key_fields": {
+        "title": "# Romano Functional Data Summary",
+        "data_type": "SMG",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_ProjectCursory.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_ProjectCursory_metadata.json",
+      "key_fields": {
+        "title": "=== PARKINSON'S DISEASE MICROBIOME CROSS-STUDY ANA",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Part3_Generated.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Part3_Generated_metadata.json",
+      "key_fields": {
+        "title": "# Romano Part 3 Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Part4_Generated.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Part4_Generated_metadata.json",
+      "key_fields": {
+        "title": "# Romano Part 4 Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_AccuracyStrategies.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_AccuracyStrategies_metadata.json",
+      "key_fields": {
+        "title": "# Accuracy Improvement Strategies for Microbiome-B",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_MultiStudy_16S_SMG_ModelSpecs.txt": {
+      "status": "success",
+      "metadata_file": "Summary_MultiStudy_16S_SMG_ModelSpecs_metadata.json",
+      "key_fields": {
+        "title": "=== MODEL SPECIFICATIONS SUMMARY ===",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_MultiStudy_16S_SMG_Analysis.txt": {
+      "status": "success",
+      "metadata_file": "Summary_MultiStudy_16S_SMG_Analysis_metadata.json",
+      "key_fields": {
+        "title": "Romano Part 4.2: Stratified Dataset Validation Ana",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_SMG_FunctionalAnalysis.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_SMG_FunctionalAnalysis_metadata.json",
+      "key_fields": {
+        "title": "# SMG vs 16S Functional Analysis Summary",
+        "data_type": "SMG",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Part5_Generated.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Part5_Generated_metadata.json",
+      "key_fields": {
+        "title": "# Romano Part 5 Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Part2_Generated.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Part2_Generated_metadata.json",
+      "key_fields": {
+        "title": "# Romano Part 2 Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_MultiStudy_16S_SMG_CorrectedComparison.md": {
+      "status": "success",
+      "metadata_file": "Summary_MultiStudy_16S_SMG_CorrectedComparison_metadata.json",
+      "key_fields": {
+        "title": "# CORRECTED 16S_OG vs SMG_EXT_16S Performance Comp",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_BiomarkerAnalysis.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_BiomarkerAnalysis_metadata.json",
+      "key_fields": {
+        "title": "BIOMARKER COMPOSITE ANALYSIS SUMMARY REPORT",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Dataset.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Dataset_metadata.json",
+      "key_fields": {
+        "title": "# Romano Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_ResearchDiscussion.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_ResearchDiscussion_metadata.json",
+      "key_fields": {
+        "title": "=== RESEARCH AGENT DISCUSSION ===",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_FaprotaxAnalysis.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_FaprotaxAnalysis_metadata.json",
+      "key_fields": {
+        "title": "# FAPROTAX Functional Analysis Report: PD vs HC",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Part6_Dataset.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Part6_Dataset_metadata.json",
+      "key_fields": {
+        "title": "# Romano Part 6 Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_ResearchRecommendations.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_ResearchRecommendations_metadata.json",
+      "key_fields": {
+        "title": "RESEARCH RECOMMENDATIONS FOR FUTURE STUDIES",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_SMG_EnhancedAnalysis.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_SMG_EnhancedAnalysis_metadata.json",
+      "key_fields": {
+        "title": "# Enhanced Statistical Analysis Results",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_SecondHalfAnalysis.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_SecondHalfAnalysis_metadata.json",
+      "key_fields": {
+        "title": "Romano_part4.2 Second Half Analysis Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_MultiStudy_16S_SMG_LayersExplanation.txt": {
+      "status": "success",
+      "metadata_file": "Summary_MultiStudy_16S_SMG_LayersExplanation_metadata.json",
+      "key_fields": {
+        "title": "Microbiome Analysis: Different Windows into the Sa",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Part4_2_Generated.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Part4_2_Generated_metadata.json",
+      "key_fields": {
+        "title": "# Romano Part 4.2 Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "CLAUDE.md": {
+      "status": "success",
+      "metadata_file": "CLAUDE_metadata.json",
+      "key_fields": {
+        "title": "# Microbiome Functional Analysis Project",
+        "data_type": "",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_ProjectDetailed.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_ProjectDetailed_metadata.json",
+      "key_fields": {
+        "title": "=== PARKINSON'S DISEASE MICROBIOME CROSS-STUDY ANA",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_Part3_Dataset.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_Part3_Dataset_metadata.json",
+      "key_fields": {
+        "title": "# Romano Part 3 Dataset Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_SupervisorSummary.txt": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_SupervisorSummary_metadata.json",
+      "key_fields": {
+        "title": "MICROBIOME DATA ANALYSIS PROJECT SUMMARY",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_Romano_33692356_16S_TaxonomicAnalysis.md": {
+      "status": "success",
+      "metadata_file": "Summary_Romano_33692356_16S_TaxonomicAnalysis_metadata.json",
+      "key_fields": {
+        "title": "# Complete Taxonomic Analysis Summary",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Summary_MultiStudy_16S_CrossStudyAnalysis.txt": {
+      "status": "success",
+      "metadata_file": "Summary_MultiStudy_16S_CrossStudyAnalysis_metadata.json",
+      "key_fields": {
+        "title": "Cross-Study Generalization Challenges in Parkinson",
+        "data_type": "16S",
+        "ncbi_id": "N/A"
+      }
+    }
+  },
+  "tsv_data": {
+    "Romano_part4.2/TSV_Romano_33692356_16S_RankingComparison.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_RankingComparison_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_weighted_directions.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_SecondHalf_weighted_directions_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_InverseRank.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_InverseRank_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlap_original_firsthalf.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_Top50_overlap_original_firsthalf_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_BiomarkerWeighted.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_BiomarkerWeighted_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_romano_within_study_high_performers_second_half.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_SecondHalf_romano_within_study_high_performers_second_half_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_biomarker_metrics.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_SecondHalf_biomarker_metrics_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_FirstHalf_weighted_directions.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_FirstHalf_weighted_directions_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_WStp_actual_cooccurrence_results.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_WStp_actual_cooccurrence_results_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_FirstHalf_biomarker_metrics.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_FirstHalf_biomarker_metrics_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_RankCorrelation.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_RankCorrelation_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlap_all_three.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_Top50_overlap_all_three_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_Top50_biomarkers_comparison.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_Top50_biomarkers_comparison_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlap_firsthalf_secondhalf.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_Top50_overlap_firsthalf_secondhalf_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_WStp_metrics_based_composite_results.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_WStp_metrics_based_composite_results_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_WeightedRankings.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_WeightedRankings_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_feature_importance.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_SecondHalf_feature_importance_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_elevated_patterns.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_SecondHalf_elevated_patterns_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_StratifiedSplit.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_StratifiedSplit_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlap_original_secondhalf.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_Top50_overlap_original_secondhalf_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlaps_comprehensive.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_Top50_overlaps_comprehensive_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_FirstHalf_weighted_rankings.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_FirstHalf_weighted_rankings_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_ComprehensiveComparison.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_ComprehensiveComparison_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_weighted_rankings.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_SecondHalf_weighted_rankings_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_FirstHalf_feature_importance.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_FirstHalf_feature_importance_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_FirstHalf_romano_within_study_high_performers_first_half.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_FirstHalf_romano_within_study_high_performers_first_half_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4.2/TSV_Romano_33692356_16S_FirstHalf_elevated_patterns.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_FirstHalf_elevated_patterns_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_SMG_StudyComposition.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_StudyComposition_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Romano_33692356_SMG_pathways_ALIGNED.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_pathways_ALIGNED_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Romano_33692356_SMG_Formatted.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_Formatted_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Jo_MultiStudy_SMG_Ext16S_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Jo_MultiStudy_SMG_Ext16S_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_SMG_BiomarkerRankings.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_BiomarkerRankings_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Wallen_34408160_SMG_Ext16S_TaxonomicFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Wallen_34408160_SMG_Ext16S_TaxonomicFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Romano_33692356_SMG_Ext16S_Raw.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_Ext16S_Raw_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Romano_33692356_SMG_Ext16S_WithStudy.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_Ext16S_WithStudy_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_SMG_Composition.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_Composition_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_SMG_CorrectedLOSO.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_CorrectedLOSO_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Romano_33692356_SMG_pathways_formatted.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_pathways_formatted_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Boktor_MultiStudy_SMG_Extracted16S_1.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Boktor_MultiStudy_SMG_Extracted16S_1_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_SMG_Corrected_smg_within_study_results.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_Corrected_smg_within_study_results_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Boktor_MultiStudy_SMG_Ext16S_1_TaxonomicFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Boktor_MultiStudy_SMG_Ext16S_1_TaxonomicFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Wallen_34408160_SMG_Extracted16S_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Wallen_34408160_SMG_Extracted16S_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Romano_33692356_SMG_Ext16S_Enhanced.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_Ext16S_Enhanced_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_SMG_Corrected_top50_biomarkers_comprehensive_comparison.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_Corrected_top50_biomarkers_comprehensive_comparison_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Romano_33692356_SMG_modules_formatted.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_modules_formatted_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Qian_MultiStudy_SMG_Ext16S_TaxonomicFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Qian_MultiStudy_SMG_Ext16S_TaxonomicFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Romano_33692356_SMG_Extracted16S_Aligned.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_Extracted16S_Aligned_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Boktor_MultiStudy_SMG_Extracted16S_2.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Boktor_MultiStudy_SMG_Extracted16S_2_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Mao_MultiStudy_SMG_Ext16S_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Mao_MultiStudy_SMG_Ext16S_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Romano_33692356_SMG_ModulesAligned.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_ModulesAligned_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Boktor_MultiStudy_SMG_Ext16S_2_TaxonomicFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Boktor_MultiStudy_SMG_Ext16S_2_TaxonomicFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Mao_MultiStudy_SMG_Ext16S_TaxonomicFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Mao_MultiStudy_SMG_Ext16S_TaxonomicFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Mao_MultiStudy_SMG_Extracted16S.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Mao_MultiStudy_SMG_Extracted16S_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_combinations_detailed_table.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_combinations_detailed_table_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Qian_MultiStudy_SMG_Ext16S_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Qian_MultiStudy_SMG_Ext16S_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Romano_33692356_16S_AllBiomarkersOnly.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_AllBiomarkersOnly_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_IndividualPerformance.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_IndividualPerformance_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet1.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet1_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_SMG_Recomputed_smg_ext_16s_detailed_metrics.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_Recomputed_smg_ext_16s_detailed_metrics_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_SMG_Top50Comparison.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_Top50Comparison_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Jo_MultiStudy_SMG_Extracted16S.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Jo_MultiStudy_SMG_Extracted16S_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Bedarf_28449715_SMG_Extracted16S.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Bedarf_28449715_SMG_Extracted16S_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Wallen_34408160_SMG_Extracted16S.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Wallen_34408160_SMG_Extracted16S_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet2.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet2_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Bedarf_28449715_SMG_Extracted16S_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Bedarf_28449715_SMG_Extracted16S_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Bedarf_28449715_SMG_Ext16S_TaxonomicFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Bedarf_28449715_SMG_Ext16S_TaxonomicFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Boktor_MultiStudy_SMG_Ext16S_1_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Boktor_MultiStudy_SMG_Ext16S_1_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Jo_MultiStudy_SMG_Ext16S_TaxonomicFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Jo_MultiStudy_SMG_Ext16S_TaxonomicFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_weighted_directions.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_weighted_directions_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Romano_33692356_SMG_Formatted_Aligned.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_Formatted_Aligned_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Boktor_MultiStudy_SMG_Ext16S_2_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Boktor_MultiStudy_SMG_Ext16S_2_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_Top8ComprehensiveRankings.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_Top8ComprehensiveRankings_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_SMG_Ext16S_CorrectedRankings.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_Ext16S_CorrectedRankings_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_Top8BiomarkerDirections.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_Top8BiomarkerDirections_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_SMG_Recomputed_top50_biomarkers_comprehensive_comparison.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_Recomputed_top50_biomarkers_comprehensive_comparison_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Qian_MultiStudy_SMG_Extracted16S.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Qian_MultiStudy_SMG_Extracted16S_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_Romano_33692356_16S_All1293Biomarkers.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_All1293Biomarkers_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part5/TSV_MultiStudy_16S_SMG_smg_ext_16s_detailed_metrics_weighted_results.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_smg_ext_16s_detailed_metrics_weighted_results_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part2/TSV_Romano_33692356_16S_HighPerformerImpact.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_HighPerformerImpact_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part2/TSV_Romano_33692356_16S_BiomarkerImpact.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_BiomarkerImpact_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part2/TSV_Romano_33692356_16S_HighPerformerEnhanced.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_HighPerformerEnhanced_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_WithinStudyHighPerformers.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_WithinStudyHighPerformers_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_WS_tp_individual_biomarker_associations.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_WS_tp_individual_biomarker_associations_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_BiomarkerInformation.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_BiomarkerInformation_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_WS_tp_corrected_composite_likelihood_ratios.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_WS_tp_corrected_composite_likelihood_ratios_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_forward_selection.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_forward_selection_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_Romano_33692356_16S_CompositeBiomarkerPanel.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_CompositeBiomarkerPanel_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_synergistic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_synergistic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_WS_tp_metrics_based_composite_results.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_WS_tp_metrics_based_composite_results_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_IndividualStudyResults.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_IndividualStudyResults_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_Romano_33692356_16S_Top20_pd_associated_biomarkers.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_Top20_pd_associated_biomarkers_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_WS_tp_actual_cooccurrence_results.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_WS_tp_actual_cooccurrence_results_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_Romano_33692356_16S_RealisticComposite.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_RealisticComposite_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_MultiStudy_16S_BayesianLikelihood.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_BayesianLikelihood_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part3/TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4/TSV_Romano_33692356_16S_metrics_informed_thresholds.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_metrics_informed_thresholds_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4/TSV_Romano_33692356_16S_DetailedMetrics.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_DetailedMetrics_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4/TSV_Romano_33692356_16S_EmpiricalResults.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_EmpiricalResults_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4/TSV_Romano_33692356_16S_analysis_comparison_summary.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_analysis_comparison_summary_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part4/TSV_Romano_33692356_16S_ComprehensiveBiomarkers.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_ComprehensiveBiomarkers_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano/TSV_Romano_33692356_SMG_Formatted.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_Formatted_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano/TSV_Romano_33692356_SMG_FunctionalAnnotations.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_FunctionalAnnotations_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano/TSV_Romano_33692356_SMG_Extracted16S.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_SMG_Extracted16S_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano/TSV_Romano_33692356_16S_SMG_SeparateResults.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_SMG_SeparateResults_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano/TSV_Romano_33692356_16S_UnifiedTaxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_UnifiedTaxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano/TSV_Romano_33692356_16S_BiomarkerDirections.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_BiomarkerDirections_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano/TSV_Romano_33692356_16S_IndividualBiomarkers.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_IndividualBiomarkers_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano/TSV_Romano_33692356_16S_Formatted.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Romano_33692356_16S_Formatted_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_16S_WithinStudyHighPerformers.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_WithinStudyHighPerformers_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_16S_SMG_DetailedMetrics.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_DetailedMetrics_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Wallen_34408160_SMG_Ext16S_TaxFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Wallen_34408160_SMG_Ext16S_TaxFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Qian_MultiStudy_SMG_Ext16S_Raw.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Qian_MultiStudy_SMG_Ext16S_Raw_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Jo_MultiStudy_SMG_Ext16S_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Jo_MultiStudy_SMG_Ext16S_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Mao_MultiStudy_SMG_Ext16S_TaxFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Mao_MultiStudy_SMG_Ext16S_TaxFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Boktor_MultiStudy_SMG_Ext16S_1_TaxFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Boktor_MultiStudy_SMG_Ext16S_1_TaxFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_VerificationTest.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_VerificationTest_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_SMG_ExtractedBiomarkers.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_ExtractedBiomarkers_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_TestSave.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_TestSave_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_SMG_Ext16S_DetailedMetrics.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_Ext16S_DetailedMetrics_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Mao_MultiStudy_SMG_Ext16S_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Mao_MultiStudy_SMG_Ext16S_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Bedarf_28449715_SMG_Ext16S_TaxFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Bedarf_28449715_SMG_Ext16S_TaxFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_16S_SMG_DetailedMetricsNew.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_DetailedMetricsNew_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Wallen_34408160_SMG_Ext16S_Raw.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Wallen_34408160_SMG_Ext16S_Raw_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Boktor_MultiStudy_SMG_Ext16S_2_Raw.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Boktor_MultiStudy_SMG_Ext16S_2_Raw_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Qian_MultiStudy_SMG_Ext16S_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Qian_MultiStudy_SMG_Ext16S_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Mao_MultiStudy_SMG_Ext16S_Raw.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Mao_MultiStudy_SMG_Ext16S_Raw_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_16S_LachnospiraceaeGenomes.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_LachnospiraceaeGenomes_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_16S_SMG_RobustnessComparison.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_SMG_RobustnessComparison_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Qian_MultiStudy_SMG_Ext16S_TaxFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Qian_MultiStudy_SMG_Ext16S_TaxFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Bedarf_28449715_SMG_Ext16S_Raw.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Bedarf_28449715_SMG_Ext16S_Raw_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_16S_OriginalBiomarkers.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_16S_OriginalBiomarkers_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Boktor_MultiStudy_SMG_Ext16S_1_Raw.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Boktor_MultiStudy_SMG_Ext16S_1_Raw_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Boktor_MultiStudy_SMG_Ext16S_1_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Boktor_MultiStudy_SMG_Ext16S_1_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Jo_MultiStudy_SMG_Ext16S_TaxFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Jo_MultiStudy_SMG_Ext16S_TaxFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Wallen_34408160_SMG_Ext16S_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Wallen_34408160_SMG_Ext16S_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Jo_MultiStudy_SMG_Ext16S_Raw.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Jo_MultiStudy_SMG_Ext16S_Raw_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Bedarf_28449715_SMG_Ext16S_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Bedarf_28449715_SMG_Ext16S_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Boktor_MultiStudy_SMG_Ext16S_2_TaxFixed.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Boktor_MultiStudy_SMG_Ext16S_2_TaxFixed_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_Boktor_MultiStudy_SMG_Ext16S_2_Taxonomic.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_Boktor_MultiStudy_SMG_Ext16S_2_Taxonomic_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_SMG_Ext16S_CorrectedRankings.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_Ext16S_CorrectedRankings_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    },
+    "Romano_part6/TSV_MultiStudy_SMG_Ext16S_BiomarkerCombinations.tsv": {
+      "status": "success",
+      "metadata_file": "TSV_MultiStudy_SMG_Ext16S_BiomarkerCombinations_metadata.json",
+      "key_fields": {
+        "title": "",
+        "data_type": "N/A",
+        "ncbi_id": "N/A"
+      }
+    }
+  }
+}

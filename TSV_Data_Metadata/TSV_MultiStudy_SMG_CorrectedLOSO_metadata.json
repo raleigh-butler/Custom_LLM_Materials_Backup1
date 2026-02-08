@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_SMG_CorrectedLOSO.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_SMG_CorrectedLOSO.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"SMG\", \"analysis_phase\": \"CorrectedLOSO\"}",
+  "file_title": "",
+  "column_names": "test_study, n_train, n_test, accuracy, auc, test_pd_rate",
+  "row_names": "Qian_2020, Wallen_2022, Mao_2021, Jo_2022, Boktor_1_2023, Boktor_2_2023",
+  "data_dimensions": "6 rows x 6 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Performance Analysis",
+  "study_reference": "MultiStudy"
+}

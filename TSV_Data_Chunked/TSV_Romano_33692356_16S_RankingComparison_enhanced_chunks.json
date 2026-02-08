@@ -1,0 +1,137 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_Romano_33692356_16S_RankingComparison.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_RankingComparison.tsv",
+    "document_id": "TSV_Romano_33692356_16S_RankingComparison",
+    "content_type": "tsv",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "RankingComparison",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part4.2"
+    ],
+    "parent_directory": "Romano_part4.2",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part4.2",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 4.2",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "biomarker"
+      ],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 18454,
+    "total_words": 2716,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:13.137733"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Biomarker First_Rank Second_Rank Original_Rank g__Alloscardovia 59 59 326 g__Faecalibacterium 440 440 26 g__Olsenella_H 804 804 563 g__Caecibacter 186 186 348 g__51-20 9 9 567 g__Dubosiella 368 368 399 g__Pediococcus 857 857 247 g__Muribaculum 744 744 417 g__Ruminococcus_F 1005 1005 217 g__Bacillus 116 116 397 g__Schleiferilactobacillus 1025 1025 537 g__Paraclostridium 836 836 297 g__UBA1206 1141 1141 560 g__Sutterella 1096 1096 299 g__Merdibacter 691 691 85 g__Alterileibacterium 61 61 320 g__JADGCD01 579 579 645 g__Saccharimonas 1010 1010 151 g__Clostridium_Q 314 314 77 g__MARSEILLE-P3954 677 677 253 g__CAG-1000 188 188 353 g__Fimimorpha 460 460 343 g__UBA1822 1154 1154 539 g__Gallipaludibacter 490 490 495 g__Sedimentibacter 1032 1032 382 g__UBA9506 1202 1202 210 g__Enterenecus 393 393 162 g__Criibacterium 335 335 632 g__Clostridium_A 299 299 32 g__Intestinimonas 567 567 98 g__Pantoea 831 831 584 g__HGM12619 540 540 373 g__Paucibacter_A 853 853 618 g__Herbaspirillum 534 534 581 g__Stercorousia 1083 1083 200 g__Pararhizobium 845 845 453 g__RUG191 993 993 502 g__Brachybacterium 154 154 576 g__Enterousia 407 407 595 g__Luteimonas 658 658 571 g__SFTJ01 1044 1044 658 g__Weissella 1272 1272 88 g__Fusicatenibacter 480 480 9 g__Anaerococcus 72 72 100 g__Limosilactobacillus 651 651 21 g__Providencia 908 908 455 g__UBA71 1190 1190 379 g__Actinomyces 24 24 182 g__Coprococcus_A 326 326 291 g__UMGS1795 1221 1221 284 g__Fusobacterium_B 483 483 588 g__Galligastranaerophilus_A 488 488 556 g__Massilia 679 679 429 g__CAG-245 203 203 565 g__Amedibacterium 64 64 357 g__Pseudoflavonifractor 913 913 208 g__Acidaminococcus 19 19 325 g__CAG-349 216 216 188 g__Eikenella 384 384 473 g__Longibaculum 654 654 23 g__Parafannyhessea 839 839 309 g__Streptococcus 1087 1087 296 g__Senegalimassilia 1037 1037 411 g__Leptotrichia_A 637 637 674 g__RUG350 994 994 515 g__MGBC119817 719 719 633 g__Oliverpabstia 800 800 62 g__Actinotignum 26 26 464 g__Sphingomicrobium 1067 1067 475 g__Sporosarcina 1076 1076 469 g__Solibaculum 1061 1061 346 g__Luxibacter 662 662 594 g__Klebsiella 603 603 573 g__SFJ001 1042 1042 294 g__Cellulosilyticum 280 280 432 g__UMGS1865 1224 1224 572 g__Cloacibacillus 296 296 16 g__NM07-P-09 772 772 451 g__Oceanobacillus 789 789 327 g__Tractidigestivibacter 1120 1120 147 g__Gabonibacter 486 486 19 g__Pseudoruminococcus_A 924 924 150 g__Haemophilus 519 519 349 g__Nanoperiomorbus 753 753 465 g__Coproplasma 330 330 380 g__CAG-449 222 222 268 g__Turicibacter 1130 1130 175 g__Soleaferrea 1059 1059 180 g__Agrobacterium 42 42 569 g__Avimicrobium 108 108 301 g__Dermabacter 345 345 596 g__Onthoplasma 809 809 437 g__Hungatella 552 552 36 g__Agathobacter 37 37 4 g__Eubacterium 416 416 55 g__Staphylococcus 1081 1081 230 g__Lapidilactobacillus 626 626 238 g__Aphodocola 90 90 283 g__CAG-115 192 192 363 g__UMGS27 1231 1231 443 g__Lautropia 629 629 504 g__Fusobacterium_A 482 482 114 g__UBA737 1194 1194 54 g__Aureimonas_A 106 106 388 g__Slackia_A 1054 1054 332 g__Enterobacter 394 394 406 g__Vagococcus 1249 1249 654 g__Comamonas 319 319 328 g__Deinococcus 343 343 452 g__UMGS872 1237 1237 433 g__Gallispira 491 491 365 g__Terrisporobacter 1109 1109 250 g__Butyribacter 168 168 112 g__Jeotgalicoccus 592 592 610 g__Anaerobutyricum 71 71 157 g__Faecalicoccus 442 442 447 g__Pyramidobacter 936 936 191 g__Aphodousia 93 93 252 g__Lentilactobacillus 634 634 484 g__Eubacterium_R 424 424 138 g__Scandinavium 1015 1015 514 g__Eubacterium_M 421 421 421 g__CAG-793 245 245 307 g__Intestinibacillus 565 565 627 g__Latilactobacillus 628 628 479 g__CADCWI01 185 185 656 g__Bruticola 164 164 552 g__Fimenecus 456 456 222 g__Caproicibacter 267 267 360 g__Merdisoma 695 695 203 g__DONG20-135 362 362 670 g__CAG-492 229 229 106 g__ER4 411 411 366 g__Peptoniphilus_E 875 875 586 g__Lawsonella 630 630 257 g__GCA-900066905 495 495 73 g__An92 69 69 264 g__Harryflintia 527 527 95 g__Dyadobacter 372 372 553 g__Merdousia 696 696 215 g__Metalachnospira 699 699 398 g__Eubacterium_O 423 423 678 g__HGM11327 537 537 82 g__MGBC100798 715 715 570 g__Onthocola_B 808 808 165 g__Carnobacterium 271 271 487 g__OLB17 796 796 564 g__Gordonibacter 510 510 159 g__UMGS1491 1213 1213 153 g__CAG-83 247 247 10 g__Tetragenococcus 1110 1110 386 g__Mediterraneibacter_A 687 687 427 g__UMGS1326 1208 1208 163 g__Aerococcus 32 32 240 g__COE1 316 316 440 g__Alistipes 48 48 2 g__Massiliomicrobiota 683 683 118 g__Zoogloea 1293 1293 295 g__Eubacterium_G 419 419 75 g__CAG-45 223 223 582 g__UBA9414 1200 1200 530 g__JABCPH02 573 573 518 g__Weissella_A 1273 1273 503 g__Coprenecus 322 322 619 g__RUG013 982 982 524 g__Nanosynbacter 754 754 265 g__UBA5026 1177 1177 195 g__CAIFEB01 255 255 248 g__Enterococcus_B 398 398 111 g__CAG-762 243 243 342 g__CCUG-7971 277 277 634 g__Fimivivens 463 463 28 g__CAG-302 211 211 39 g__CAG-313 213 213 30 g__Clostridium_P 313 313 107 g__WQXH01 1279 1279 282 g__Tissierella 1119 1119 448 g__Erysipelatoclostridium 413 413 109 g__Coprobacillus 323 323 113 g__Peptostreptococcus 876 876 244 g__CAZU01 276 276 335 g__Bariatricus 130 130 53 g__Halomonas 525 525 339 g__Choladousia 288 288 302 g__1XD8-76 6 6 535 g__Peptidiphaga 870 870 409 g__Mesosutterella 698 698 86 g__Methanosphaera 709 709 396 g__UMGS1518 1214 1214 286 g__Butyrivibrio_A 173 173 490 g__Duncaniella 369 369 350 g__Moraxella_A 735 735 267 g__Bosea 153 153 449 g__NSJ-63 786 786 46 g__14-2 4 4 527 g__DUPI01 371 371 603 g__Lactococcus 620 620 414 g__Lacticaseibacillus 617 617 76 g__UBA1417 1147 1147 236 g__Sodaliphilus 1057 1057 241 g__Peptoniphilus_C 874 874 167 g__Copromonas 328 328 84 g__Howiella 550 550 212 g__Rhodococcus 964 964 231 g__RUG131 990 990 428 g__UBA2730 1158 1158 648 g__Olegusella 798 798 329 g__Caproicibacterium 268 268 183 g__Pauljensenia 855 855 220 g__UBA2862 1159 1159 355 g__CAG-272 207 207 341 g__Nanosyncoccus 755 755 337 g__Fructilactobacillus 477 477 509 g__NSJ-61 784 784 500 g__Paracoccus 837 837 466 g__CAG-1031 190 190 226 g__Pseudomonas 915 915 646 g__Eubacterium_I 420 420 125 g__Methylobacterium 711 711 74 g__Peptacetobacter 869 869 364 g__Pelethenecus 861 861 615 g__Pedobacter 858 858 480 g__Psychrobacter 929 929 644 g__CAG-452 224 224 101 g__Beduini 133 133 662 g__Adlercreutzia 29 29 207 g__Monoglobus 733 733 292 g__Arcanobacterium_A 99 99 561 g__Pseudoxanthomonas_A 926 926 216 g__Leucobacter 638 638 585 g__Varibaculum 1250 1250 177 g__Anaerosporomusa 80 80 499 g__Cupriavidus 340 340 354 g__Megamonas 688 688 181 g__Eubacterium_B 417 417 566 g__UBA945 1201 1201 589 g__UMGS1322 1207 1207 275 g__CAG-533 231 231 522 g__Pelethomonas 862 862 478 g__Paraburkholderia 834 834 423 g__Merdimorpha 694 694 145 g__Duodenibacillus 370 370 156 g__Emergencia 388 388 97 g__Gallimonas 489 489 260 g__Mammaliicoccus 670 670 651 g__Acutalibacter 27 27 171 g__Leuconostoc 639 639 323 g__Citrobacter_A 294 294 459 g__Anaerotignum 82 82 259 g__Coprousia 331 331 575 g__Lachnoanaerobaculum 610 610 511 g__Campylobacter_A 262 262 115 g__CABJAA01 181 181 652 g__Enterocloster 395 395 17 g__Lacrimispora 616 616 99 g__Ruminococcus_C 1002 1002 122 g__Dorea_B 365 365 170 g__Dorea 363 363 305 g__Mesorhizobium 697 697 255 g__Wohlfahrtiimonas 1277 1277 533 g__Bacillus_A 117 117 474 g__Enteroscipio 405 405 442 g__Scatosoma 1022 1022 45 g__Lagierella 624 624 405 g__Cardiobacterium 270 270 611 g__Dysgonomonas 374 374 555 g__Peptoniphilus_A 872 872 78 g__Eubacterium_T 425 425 640 g__Desulfocucumis 348 348 489 g__JAGTTR01 586 586 239 g__Oligella 799 799 445 g__Prevotella 899 899 96 g__Microbacterium 722 722 316 g__Dialister 354 354 375 g__RF16 956 956 550 g__Nocardioides 774 774 579 g__Parachristensenella 835 835 102 g__Allisonella 54 54 179 g__Ventricola 1259 1259 133 g__CAG-628 239 239 639 g__Fructobacillus 478 478 642 g__Granulicatella 515 515 176 g__Ruminococcus_B 1001 1001 213 g__F0428 433 433 505 g__Faecisoma 445 445 510 g__Methanobrevibacter_C 704 704 508 g__CAG-485 227 227 197 g__Limivivens 647 647 160 g__Schaedlerella 1024 1024 44 g__PeH17 859 859 142 g__Merdicola 692 692 281 g__Lactococcus_A 621 621 512 g__CAG-238 202 202 314 g__Dielma 356 356 80 g__UBA1436 1148 1148 367 g__Gordonia 509 509 371 g__Sphingobacterium 1065 1065 604 g__Lachnoclostridium_A 612 612 351 g__Scatomorpha 1020 1020 15 g__Liquorilactobacillus 652 652 458 g__Fimiplasma 461 461 384 g__Bacillus_H 121 121 543 g__Centipeda 282 282 444 g__Intestinibacter 566 566 116 g__CAG-465 225 225 193 g__Sphingobium 1066 1066 438 g__UBA1394 1146 1146 229 g__Faecalitalea 444 444 370 g__UBA6984 1188 1188 601 g__UMGS1477 1212 1212 626 g__CAG-95 253 253 218 g__NSJ-50 781 781 430 g__UBA7748 1197 1197 369 g__UBA4372 1172 1172 593 g__Sphingomonas 1068 1068 168 g__Tannerella 1104 1104 529 g__NSJ-62 785 785 135 g__KLE1615 602 602 361 g__Planococcus 891 891 607 g__Paraeggerthella 838 838 285 g__Ruminococcus_D 1003 1003 8 g__MGBC108787 718 718 625 g__CAG-273 208 208 123 g__Enteromonas 404 404 613 g__Flavonifractor 469 469 108 g__SIG435 1049 1049 467 g__Bittarella 141 141 131 g__Clostridium_AQ 305 305 11 g__Reyranella 955 955 470 g__Enterococcus_A 397 397 206 g__Peptoniphilus_B 873 873 387 g__Tb-RUG-66 1106 1106 516 g__Methanomassiliicoccus_A 706 706 315 g__Rikenella 969 969 352 g__Baileyella 128 128 534 g__Achromobacter 18 18 558 g__Porphyromonas_A 896 896 192 g__Anaerofustis 74 74 33 g__CAG-917 252 252 471 g__CAG-217 201 201 190 g__Ligilactobacillus 641 641 92 g__Ruminococcus 1000 1000 235 g__Rummeliibacillus 1007 1007 419 g__UMGS882 1238 1238 481 g__Copromorpha 329 329 31 g__UBA10281 1132 1132 608 g__UMGS2016 1228 1228 450 g__CAG-632 240 240 635 g__Paucilactobacillus 854 854 485 g__Pseudomonas_E 920 920 612 g__Spyradocola 1077 1077 38 g__UBA5905 1180 1180 140 g__Dolosigranulum 360 360 290 g__CAJLXD01 258 258 436 g__Leptotrichia 636 636 410 g__CAG-1427 195 195 50 g__Cryptobacterium 337 337 482 g__RUG115 985 985 228 g__Ruminococcus_E 1004 1004 194 g__Propionibacterium 901 901 378 g__Clostridium_E 309 309 454 g__CAG-274 209 209 196 g__Scatenecus 1018 1018 234 g__Acidovorax 22 22 578 g__Massilistercora 684 684 91 g__Akkermansia 43 43 3 g__Mailhella 669 669 246 g__Mogibacterium 731 731 340 g__CAG-488 228 228 223 g__Parvimonas 851 851 94 g__Pigmentiphaga 889 889 599 g__UBA11471 1136 1136 643 g__Choladocola 287 287 47 g__Extibacter 429 429 219 g__UBA1259 1145 1145 498 g__Lactiplantibacillus 618 618 322 g__Lachnoclostridium 611 611 277 g__Variovorax 1251 1251 211 g__Faecalibaculum 441 441 493 g__C-19 177 177 554 g__Mucispirillum 741 741 605 g__Longicatena 655 655 237 g__Paratractidigestivibacter 849 849 389 g__CAG-269 206 206 401 g__Neisseria 761 761 321 g__UBA1829 1155 1155 141 g__Abiotrophia 12 12 636 g__HGM16780 545 545 402 g__Desulfovibrio 350 350 20 g__Phil1 883 883 25 g__Enterococcus_C 399 399 368 g__Alloprevotella 56 56 435 g__Geobacillus 503 503 460 g__Rhizobium 960 960 631 g__UBA6398 1183 1183 359 g__Hydrogenoanaerobacterium 554 554 187 g__Parascardovia 847 847 400 g__Fictibacillus 454 454 629 g__W5053 1271 1271 520 g__Eggerthella 383 383 70 g__CAG-317 215 215 276 g__Brachyspira 155 155 617 g__Caccovivens 184 184 525 g__Parolsenella 850 850 303 g__Mitsuokella 726 726 149 g__Ruminiclostridium_E 999 999 59 g__Eubacterium_F 418 418 519 g__Olsenella_G 803 803 655 g__Megasphaera 689 689 256 g__Haemophilus_A 520 520 319 g__Marvinbryantia 678 678 544 g__Mycobacterium 749 749 580 g__QAMX01 943 943 158 g__Zag111 1290 1290 306 g__Pelethosoma 863 863 583 g__Fusobacterium 481 481 660 g__CAG-170 196 196 650 g__Sellimonas 1036 1036 461 g__Massilioclostridium 682 682 104 g__Romboutsia 972 972 166 g__Syntrophomonas_B 1101 1101 486 g__Morganella 736 736 201 g__CAG-307 212 212 394 g__UMGS363 1232 1232 598 g__Mobiluncus 729 729 214 g__Ralstonia 951 951 186 g__Butyricicoccus 169 169 269 g__Phascolarctobacterium 880 880 472 g__Winkia 1276 1276 531 g__Anaeroglobus 75 75 148 g__Christensenella 289 289 56 g__Egerieisoma 382 382 161 g__Pseudomonas_F 921 921 675 g__Pseudobutyricicoccus 910 910 61 g__Campylobacter_D 264 264 497 g__Clostridium_H 310 310 574 g__Clostridium 298 298 311 g__Holdemanella 546 546 457 g__Phascolarctobacterium_A 881 881 374 g__Limadaptatus 642 642 336 g__Kocuria 605 605 546 g__UMGS1375 1209 1209 270 g__UBA2883 1161 1161 49 g__CAG-267 205 205 665 g__Aliarcobacter 47 47 609 g__Succinivibrio 1091 1091 155 g__1XD42-69 5 5 249 g__Acetatifactor 15 15 144 g__Atlantibacter 102 102 404 g__CAG-873 249 249 392 g__Berryella 134 134 624 g__Cryptobacteroides 338 338 68 g__Pararuminococcus 846 846 52 g__Ruthenibacterium 1008 1008 1 g__Fimisoma 462 462 338 g__UMGS1449 1211 1211 483 g__Finegoldia 465 465 178 g__Treponema_D 1125 1125 630 g__Gleimia 507 507 280 g__Kluyvera 604 604 279 g__Proteus 906 906 289 g__Phocaeicola 884 884 146 g__SFLA01 1043 1043 391 g__JAGZEG01 587 587 413 g__Capnocytophaga 266 266 587 g__Mediterraneibacter 686 686 312 g__CAG-177 197 197 89 g__Alcaligenes 44 44 383 g__UBA1227 1143 1143 621 g__UMGS2070 1230 1230 657 g__Fundicoccus 479 479 385 g__Anaerotruncus 83 83 12 g__Chryseobacterium 290 290 139 g__UMGS1071 1205 1205 143 g__Selenomonas_A 1035 1035 124 g__UBA1774 1153 1153 35 g__Parasutterella 848 848 331 g__Thermophilibacter 1114 1114 439 g__Faecousia 447 447 60 g__CAG-475 226 226 172 g__Murdochiella 743 743 506 g__Cetobacterium_A 283 283 591 g__Dysosmobacter 375 375 18 g__Enterosoma 406 406 526 g__QAMH01 941 941 577 g__Cloacibacterium 297 297 446 g__BX21 175 175 669 g__Blautia_A 146 146 37 g__Porphyromonas 895 895 137 g__Paenisporosarcina 826 826 407 g__UBA7597 1196 1196 126 g__SIG424 1048 1048 209 g__CAG-266 204 204 57 g__Lawsonibacter 631 631 66 g__Limivicinus 646 646 129 g__Flavobacterium 468 468 557 g__Phocaeicola_A 885 885 377 g__CAG-288 210 210 426 g__Brevibacterium 158 158 638 g__Stoquefichus 1086 1086 300 g__CAG-194 199 199 224 g__VUNI01 1270 1270 119 g__QALW01 940 940 117 g__Paraprevotella 843 843 345 g__Angelakisella 87 87 71 g__Collinsella 318 318 87 g__Fimimonas 459 459 14 g__Stomatobaculum 1085 1085 521 g__Eisenbergiella 385 385 65 g__Acinetobacter 23 23 261 g__Gemella 499 499 293 g__Massilimaliae 681 681 152 g__F0422 432 432 541 g__Glutamicibacter 508 508 271 g__Facklamia 437 437 671 g__Clostridium_AP 304 304 79 g__Coprococcus 325 325 324 g__Metamycoplasma 700 700 523 g__Barnesiella 131 131 501 g__Aeromonas 34 34 422 g__Anaerostipes 81 81 121 g__MGBC133411 720 720 676 g__Slackia 1053 1053 358 g__Massilicoli 680 680 184 g__Bifidobacterium 135 135 7 g__Anaeromassilibacillus 76 76 127 g__Helicobacter_C 532 532 532 g__Conservatibacter 321 321 225 g__Aggregatibacter 39 39 592 g__OM05-12 805 805 263 g__Sneathia 1055 1055 597 g__UMGS1781 1220 1220 424 g__Kineothrix 600 600 492 g__Companilactobacillus 320 320 347 g__Trueperella 1128 1128 542 g__Streptomyces 1088 1088 491 g__Fenollaria 450 450 128 g__UBA11452 1135 1135 258 g__Scardovia 1016 1016 381 g__Peribacillus 877 877 672 g__Haemophilus_D 521 521 22 g__UBA6448 1186 1186 243 g__Lachnospira 614 614 64 g__NSJ-53 783 783 441 g__UBA1685 1150 1150 72 g__Paenibacillus 819 819 415 g__Gemmiger 500 500 103 g__Heteroclostridium 536 536 266 g__Marseille-P2935 675 675 659 g__BX7 176 176 29 g__Parabacteroides_B 833 833 528 g__Limisoma 645 645 164 g__Corynebacterium 334 334 416 g__CAG-977 254 254 376 g__Alistipes_A 49 49 6 g__HOT-345 549 549 667 g__Yersinia 1288 1288 590 g__UBA4285 1170 1170 130 g__CAG-417 219 219 245 g__Dellaglioa 344 344 548 g__Onthenecus 807 807 334 g__Escherichia 415 415 298 g__Amulumruptor 68 68 602 g__SFDB01 1040 1040 274 g__Phenylobacterium 882 882 641 g__Scatomonas 1019 1019 81 g__Paralachnospira 840 840 606 g__UBA3402 1165 1165 288 g__UPXZ01 1245 1245 668 g__CAG-841 248 248 431 g__CAG-605 237 237 547 g__Lactobacillus 619 619 40 g__Traorella 1121 1121 622 g__Victivallis 1266 1266 69 g__NSJ-40 780 780 136 g__Formimonas 473 473 154 g__KA00274 596 596 623 g__UBA644 1185 1185 105 g__Ezakiella 430 430 372 g__Erwinia 412 412 221 g__Levilactobacillus 640 640 488 g__43-108 8 8 496 g__Sphingopyxis 1069 1069 317 g__Nanogingivalis 752 752 549 g__Allobaculum 55 55 649 g__Fournierella 474 474 198 g__Gemmiger_A 501 501 517 g__Veillonella_A 1256 1256 468 g__Urinicoccus 1247 1247 620 g__Pseudomonas_A 916 916 545 g__Dorea_A 364 364 134 g__Succiniclasticum 1090 1090 344 g__UBA4951 1176 1176 551 g__CAG-582 235 235 647 g__Oribacterium 811 811 463 g__Atopobium 103 103 477 g__Tidjanibacter 1118 1118 310 g__Neobacillus 762 762 308 g__SFGY01 1041 1041 408 g__UBA7173 1192 1192 202 g__UBA3857 1168 1168 83 g__Rubneribacter 981 981 540 g__Bradyrhizobium 156 156 233 g__Enorma 390 390 205 g__HGM13010 543 543 425 g__VUNA01 1269 1269 254 g__Bilophila 138 138 34 g__HGM13618 544 544 536 g__Hornefia 548 548 666 g__Eubacterium_N 422 422 462 g__Amedibacillus 63 63 272 g__BX12 174 174 362 g__Bulleidia 165 165 318 g__UBA11524 1137 1137 132 g__Blautia 145 145 304 g__Skermanella 1052 1052 507 g__Bacteroides_F 126 126 227 g__CAG-196 200 200 185 g__QALA01 938 938 395 g__Aeromicrobium 33 33 614 g__Parabacteroides 832 832 5 g__Oscillibacter 816 816 418 g__Oxalobacter 817 817 278 g__Lachnoclostridium_B 613 613 42 g__Butyricicoccus_A 170 170 199 g__Rothia 976 976 169 g__Bacteroides 125 125 51 g__Novosphingobium 778 778 333 g__Jonquetella 595 595 637 g__Holdemania 547 547 204 g__Ventrimonas 1260 1260 58 g__CAG-1782 198 198 661 g__Methanomethylophilus 707 707 673 g__NSJ-51 782 782 242 g__CHH4-2 285 285 434 g__Caccenecus 182 182 262 g__Raoultibacter 953 953 90 g__Agathobaculum 38 38 43 g__Cutibacterium 341 341 653 g__Anaerofilum 73 73 356 g__RUG13077 989 989 287 g__MX-02 746 746 628 g__Synergistes 1099 1099 330 g__Campylobacter_B 263 263 93 g__Brevundimonas 160 160 513 g__Methanobrevibacter_A 703 703 110 g__MT110 738 738 568 g__Arachnia 98 98 562 g__Turicimonas 1131 1131 600 g__Epilithonimonas 410 410 494 g__Veillonella 1255 1255 251 g__Roseburia 973 973 13 g__UBA1067 1133 1133 616 g__Catenibacterium 274 274 273 g__Paramuribaculum 842 842 393 g__Johnsonella 594 594 412 g__Muricomes 745 745 174 g__Stenotrophomonas 1082 1082 420 g__JAGZMM01 588 588 189 g__Pseudochrobactrum 911 911 664 g__Butyricimonas 171 171 24 g__Odoribacter 793 793 63 g__Faecalibacillus 439 439 120 g__Geddesella 498 498 456 g__Lysinibacillus 663 663 559 g__Blastomonas 144 144 476 g__Negativicoccus 760 760 390 g__Lactonifactor 622 622 313 g__Limiplasma 644 644 27 g__GCA-900199385 496 496 48 g__Pygmaiobacter 935 935 232 g__Fusobacterium_C 484 484 538 g__Coprobacter 324 324 67 g__Facklamia_A 438 438 403 g__Hafnia 523 523 663 g__CAG-41 218 218 41 g__CAG-698 241 241 677 g__CAG-127 194 194",
+      "char_count": 18449,
+      "word_count": 2715,
+      "start_pos": 0,
+      "end_pos": 18449,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_Romano_33692356_16S_RankingComparison.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_RankingComparison.tsv",
+      "document_id": "TSV_Romano_33692356_16S_RankingComparison",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part4.2",
+        "organization_level": "Analysis Phase 4.2",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "biomarker"
+        ],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

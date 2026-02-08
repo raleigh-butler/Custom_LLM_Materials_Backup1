@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_Formatted.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_Formatted.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"Formatted\"}",
+  "file_title": "",
+  "column_names": "Sample_ID, PD_flag, g__51-20, g__Acetatifactor, g__Acidaminococcus, g__Acinetobacter, g__Actinomyces, g__Acutalibacter, g__Adlercreutzia, g__Agathobacter, g__Agathobaculum, g__Akkermansia, g__Alistipes, g__Alistipes_A, g__Allisonella, g__Alloprevotella, g__An92, g__Anaerobutyricum, g__Anaerococcus, g__Anaerofustis",
+  "row_names": "Sample_1, Sample_2, Sample_3, Sample_4, Sample_5, Sample_6, Sample_7, Sample_8, Sample_9, Sample_10",
+  "data_dimensions": "3164 rows x 132 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "",
+  "study_reference": "Romano"
+}

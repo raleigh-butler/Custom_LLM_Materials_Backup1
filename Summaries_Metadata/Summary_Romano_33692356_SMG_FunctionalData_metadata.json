@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_SMG_FunctionalData.md",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_SMG_FunctionalData.md\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"SMG\", \"analysis_phase\": \"FunctionalData\"}",
+  "file_title": "# Romano Functional Data Summary",
+  "content_summary": "# Romano Functional Data Summary ## Overview The Romano dataset contains comprehensive functional annotation data from shotgun metagenomics. ## Functional Databases Included",
+  "analysis_strategy": "Statistical Analysis",
+  "key_metrics": "",
+  "study_references": "Romano",
+  "processing_stage": "",
+  "data_type": "SMG",
+  "study_reference": "Romano",
+  "analysis_phase": "FunctionalData"
+}

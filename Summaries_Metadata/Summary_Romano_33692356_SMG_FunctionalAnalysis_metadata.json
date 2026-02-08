@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_SMG_FunctionalAnalysis.md",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_SMG_FunctionalAnalysis.md\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"SMG\", \"analysis_phase\": \"FunctionalAnalysis\"}",
+  "file_title": "# SMG vs 16S Functional Analysis Summary",
+  "content_summary": "# SMG vs 16S Functional Analysis Summary ## Overview Comprehensive comparison between direct SMG functional measurements and 16S computational predictions for Parkinson's disease microbiome research. ## Dataset Comparison",
+  "analysis_strategy": "Cross-study Validation, Performance Comparison, Statistical Analysis",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "SMG",
+  "study_reference": "Romano",
+  "analysis_phase": "FunctionalAnalysis"
+}

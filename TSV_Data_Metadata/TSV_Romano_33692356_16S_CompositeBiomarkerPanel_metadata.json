@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_CompositeBiomarkerPanel.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_CompositeBiomarkerPanel.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"CompositeBiomarkerPanel\"}",
+  "file_title": "",
+  "column_names": "Panel_Size, Biomarkers, LR_Multiplicative, LR_Additive_Log, LR_Average, LR_Weighted, LR_Geometric, AUC_Combined_Avg, AUC_Max, Posterior_Prob_Mult, Posterior_Prob_Geom, Diagnostic_Category_Mult, Diagnostic_Category_Geom, Individual_LRs, Individual_Effects, Mean_Individual_LR, Max_Individual_LR, Min_Individual_LR",
+  "row_names": "1, 2, 3, 4, 5, 10, 15",
+  "data_dimensions": "7 rows x 18 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "threshold: .",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Effect Size, Weighted Consistency, Biomarker Analysis",
+  "study_reference": "Romano"
+}

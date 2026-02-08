@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_SMG_BiomarkerRankings.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_SMG_BiomarkerRankings.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"SMG\", \"analysis_phase\": \"BiomarkerRankings\"}",
+  "file_title": "",
+  "column_names": "Rank, Biomarker, N_Studies, Total_Samples, Impact_Score, Total_Impact_Score, Avg_Effect_Size, Predominant_Direction, Weighted_Consistency, Traditional_Consistency, Consistency_Improvement, Weighted_Mean_Effect, Avg_Weighted_Effect, Combined_P_Value, Weighted_Robustness, Effect_Magnitude, Studies",
+  "row_names": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10",
+  "data_dimensions": "89 rows x 17 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Robustness, Impact Score, Effect Size",
+  "study_reference": "MultiStudy"
+}

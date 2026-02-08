@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_FirstHalfAnalysis.txt",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_FirstHalfAnalysis.txt\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"FirstHalfAnalysis\"}",
+  "file_title": "Romano_part4.2 First Half Analysis Summary",
+  "content_summary": "Romano_part4.2 First Half Analysis Summary ================================================== Dataset: /Users/raleigh/Desktop/FIG/Romano_part4.2/romano_within_study_high_performers_first_half.csv Total biomarkers analyzed: 362 Samples with elevated patterns: 424 Machine Learning ROC AUC: 0.734 Top 20 Biomarkers by Impact Score: 295. g__Ruthenibacterium: Impact=4.03, p=2.74e-13 110. g__Copromorpha: Impact=3.70, p=4.16e-11 40. g__Bifidobacterium: Impact=3.42, p=1.46e-08 298. g__Scatomonas: Impact=3.14, p=1.45e-08 310. g__Spyradocola: Impact=2.41, p=2.12e-08 165. g__GCA-900066905: Impact=2.41, p=9.75e-08 81. g__CAG-83: Impact=2.11, p=5.76e-08 281. g__Raoultibacter: Impact=2.05, p=8.56e-07 205. g__Limosilactobacillus: Impact=1.94, p=1.28e-08 50. g__BX7: Impact=1.93, p=1.52e-08 200. g__Ligilact...",
+  "analysis_strategy": "Statistical Analysis",
+  "key_metrics": "auc: 0.734",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "FirstHalfAnalysis"
+}

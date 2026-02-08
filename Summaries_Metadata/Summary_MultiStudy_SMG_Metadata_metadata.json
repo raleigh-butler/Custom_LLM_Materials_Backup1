@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_MultiStudy_SMG_Metadata.txt",
+  "filename_info": "{\"original_filename\": \"Summary_MultiStudy_SMG_Metadata.txt\", \"file_type\": \"summary\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"SMG\", \"analysis_phase\": \"Metadata\"}",
+  "file_title": "SampleID\tAge\tSex\tPD\tStudy",
+  "content_summary": "SampleID Age Sex PD Study 1 SRR10403495 NA NA PD Mao_2021 2 SRR10403496 NA NA PD Mao_2021 3 SRR10403497 NA NA HC Mao_2021 4 SRR10403498 NA NA HC Mao_2021 5 SRR10403499 NA NA HC Mao_2021 6 SRR10403500 NA NA HC Mao_2021 7 SRR10403501 NA NA HC Mao_2021 8 SRR10403502 NA NA HC Mao_2021 9 SRR10403503 NA NA HC Mao_2021 10 SRR10403504 NA NA HC Mao_2021 11 SRR10403505 NA NA PD Mao_2021 12 SRR10403506 NA NA HC Mao_2021 13 SRR10403507 NA NA HC Mao_2021 14 SRR10403508 NA NA HC Mao_2021 15 SRR10403509 NA NA HC Mao_2021 16 SRR10403510 NA NA HC Mao_2021 17 SRR10403511 NA NA HC Mao_2021 18 SRR10403512 NA NA HC Mao_2021 19 SRR10403513 NA NA HC Mao_2021 20 SRR10403514 NA NA HC Mao_2021 21 SRR10403515 NA NA HC Mao_2021 22 SRR10403516 NA NA PD Mao_2021 23 SRR10403517 NA NA PD Mao_2021 24 SRR10403518 NA NA PD ...",
+  "analysis_strategy": "",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "SMG",
+  "study_reference": "MultiStudy",
+  "analysis_phase": "Metadata"
+}

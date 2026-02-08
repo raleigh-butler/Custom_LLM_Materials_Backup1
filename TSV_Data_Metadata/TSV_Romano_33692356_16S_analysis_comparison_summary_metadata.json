@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_analysis_comparison_summary.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_analysis_comparison_summary.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"analysis_comparison_summary\"}",
+  "file_title": "",
+  "column_names": "Analysis_Type, Method, Combination_Name, Panel_Size, N_Samples, Post_Test_Probability, Likelihood_Ratio, Confidence_Level, Key_Strength, Key_Limitation, Data_Source",
+  "row_names": "Theoretical Metrics",
+  "data_dimensions": "24 rows x 11 columns",
+  "biomarker_types": "No empirical, High theoretical, Mathematical combination",
+  "performance_metrics": "Impact: 20, Effect: 15",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Impact Score, Effect Size, Weighted Consistency",
+  "study_reference": "Romano"
+}

@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_Generated.md",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_Generated.md\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"Generated\"}",
+  "file_title": "# Romano Dataset Summary",
+  "content_summary": "# Romano Dataset Summary ## Overview This folder contains the primary processed datasets from the Romano et al. (2021) meta-analysis of Parkinson's disease gut microbiome research. These datasets represent the foundational neural network-ready data files created from the original research format, along with key analysis results. ## Keywords and Search Terms **Primary Keywords**: Romano, Parkinson's disease, PD, gut microbiome, 16S rRNA, shotgun metagenomics, SMG, biomarkers, meta-analysis, neural network, machine learning, taxonomic, bacterial genera, abundance data",
+  "analysis_strategy": "Biomarker Discovery, Cross-study Validation, Performance Comparison",
+  "key_metrics": "",
+  "study_references": "Romano",
+  "processing_stage": "Generated",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "Generated"
+}

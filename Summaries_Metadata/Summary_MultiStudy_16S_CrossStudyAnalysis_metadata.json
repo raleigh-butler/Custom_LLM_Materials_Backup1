@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_MultiStudy_16S_CrossStudyAnalysis.txt",
+  "filename_info": "{\"original_filename\": \"Summary_MultiStudy_16S_CrossStudyAnalysis.txt\", \"file_type\": \"summary\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"CrossStudyAnalysis\"}",
+  "file_title": "Cross-Study Generalization Challenges in Parkinson's Disease Microbiome Research",
+  "content_summary": "Cross-Study Generalization Challenges in Parkinson's Disease Microbiome Research ================================================================================ PROJECT GOAL ============ Our primary objective was to develop robust gut microbiome-based biomarkers for Parkinson's disease (PD) that generalize across different study populations, avoiding overfitting to study-specific effects. We aimed to beat Romano et al.'s 61% cross-study AUC baseline through systematic approaches that prioritize generalizability over single-study accuracy. APPROACHES TAKEN TO MANAGE CROSS-STUDY GENERALIZATION =====================================================",
+  "analysis_strategy": "Biomarker Discovery, Cross-study Validation, Performance Comparison",
+  "key_metrics": "auc: 3., Accuracy: .",
+  "study_references": "Romano",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "MultiStudy",
+  "analysis_phase": "CrossStudyAnalysis"
+}

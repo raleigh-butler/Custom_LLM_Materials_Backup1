@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_SMG_Ext16S_BiomarkerCombinations.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_SMG_Ext16S_BiomarkerCombinations.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"SMG\", \"analysis_phase\": \"Ext16S_BiomarkerCombinations\"}",
+  "file_title": "",
+  "column_names": "Rank, Pattern_Name, Biomarker_Combination, Frequency_Details, N_Samples, PD_Samples, HC_Samples, Post_Test_Probability_Pct, Likelihood_Ratio, Confidence_Level, Sensitivity, Specificity, Studies_Represented",
+  "row_names": "1, 2, 3, 4, 5, 6, 7, 8",
+  "data_dimensions": "8 rows x 13 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "SMG",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Biomarker Analysis, Ranking Analysis",
+  "study_reference": "MultiStudy"
+}

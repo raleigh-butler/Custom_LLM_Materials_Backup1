@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_SMG_SeparateResults.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_SMG_SeparateResults.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_SeparateResults\"}",
+  "file_title": "",
+  "column_names": "Dataset, Algorithm, Samples, Features, Selected_Features, CV_AUC_Mean, CV_AUC_Std, Test_AUC, Test_Accuracy",
+  "row_names": "SMG-extracted_16S, Original_16S, Ensemble_Estimate",
+  "data_dimensions": "3 rows x 9 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S, SMG",
+  "analysis_type": "Single study",
+  "analysis_focus": "Performance Analysis",
+  "study_reference": "Romano"
+}

@@ -1,0 +1,143 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison.tsv",
+    "document_id": "TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "SMG",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part5"
+    ],
+    "parent_directory": "Romano_part5",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part5",
+    "additional_info": "combo_biomarkers_comparison",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 5",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "biomarker"
+      ],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "blautia",
+        "lachnospiraceae",
+        "desulfovibrio",
+        "bifidobacterium"
+      ],
+      "statistical_measures": [],
+      "data_sectors": [
+        "16s",
+        "smg",
+        "16s_og"
+      ]
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": true,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": [
+      "methods"
+    ]
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 2466,
+    "total_words": 338,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:18.061967"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Biomarker Dataset Direction Frequency_Rank Max_Frequency_Pct Appears_In_Patterns Biological_Category Potential_Misclassification_Target Notes Ruthenibacterium 16S_OG   1 81  9 Questionable/Artifact Blautia/Anaerostipes  2 overall biomarker in 16S, absent in SMG - likely misclassification Hungatella SMG_EXT_16S   1 82  6 Strict Anaerobe None Most frequent SMG biomarker - missed by 16S amplification bias Scatomorpha 16S_OG   2 80  7 Questionable/Artifact Unknown Rare genus, no gut-brain relevance Eisenbergiella SMG_EXT_16S   2 69  6 Strict Anaerobe Desulfovibrio Recently described anaerobe, better resolved by SMG Limiplasma 16S_OG   3 80  7 Questionable/Artifact Unknown Obscure genus, likely technical artifact NSJ-63 16S_OG   4 78  8 Technical Artifact Unknown Uncultured taxon - clear technical designation Anaerotruncus 16S_OG   5 74  8 Butyrate Producer Anaerostipes Lachnospiraceae - likely misclassified Anaerostipes Methanobrevibacter SMG_EXT_16S   3 58  5 Archaea/Methanogen None Archaea missed by 16S primers Alistipes_A 16S_OG   6 73  7 Valid Genus Alistipes 16S subspecies designation - same genus as SMG Faecalicatena SMG_EXT_16S   4 65  5 Recently Described None New genus, 16S databases outdated Spyradocola 16S_OG   7 75  6 Questionable/Artifact Unknown Very rare genus, unlikely real biomarker Bifidobacterium SMG_EXT_16S   5 54  5 Beneficial Bacteria None Well-known probiotic, consistent across methods Desulfovibrio 16S_OG   8 78  6 Sulfate Reducer Eisenbergiella Inflammatory bacteria, may be misclassified anaerobe Actinomyces SMG_EXT_16S   6 48  5 Actinobacteria None Difficult to amplify by 16S Pararuminococcus 16S_OG   9 77  6 Valid Genus Ruminococcus Subspecies-level designation Alistipes 16S_OG   10 71  3 Valid Genus None Appears in both datasets (as Alistipes vs Alistipes_A) Parabacteroides 16S_OG   11 - 1 Valid Genus None Appears only in Top_3_Biomarkers pattern Eggerthella SMG_EXT_16S   7 90  2 Actinobacteria None Depleted biomarker, difficult 16S target Flavonifractor SMG_EXT_16S   8 80  2 Bile-Tolerant None Depleted biomarker, specialized niche Blautia SMG_EXT_16S   9 97  2 Butyrate Producer Ruthenibacterium Key butyrate producer - likely misclassified as Ruthenibacterium in 16S Anaerostipes SMG_EXT_16S   10 77  2 Butyrate Producer Anaerotruncus Key butyrate producer - likely misclassified as Anaerotruncus in 16S Odoribacter SMG_EXT_16S   11 - 1 Bile-Tolerant None Minor biomarker, appears in one depleted pattern",
+      "char_count": 2466,
+      "word_count": 316,
+      "start_pos": 0,
+      "end_pos": 2466,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison.tsv",
+      "document_id": "TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part5",
+        "organization_level": "Analysis Phase 5",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "biomarker"
+        ],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "16s_data": true,
+          "smg_data": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_synergistic.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_synergistic.tsv",
+    "document_id": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_synergistic",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "WS",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part3"
+    ],
+    "parent_directory": "Romano_part3",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part3",
+    "additional_info": "optimal_combinations_synergistic",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 3",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "akkermansia",
+        "bifidobacterium",
+        "prevotella"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 9324,
+    "total_words": 712,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:10.355977"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Combination_Type Panel_Size Biomarkers Best_Method Median_AUC Std_AUC Median_LR Std_LR Mean_Correlation Diagnostic_Category CV_Folds Feature_Indices Synergistic_2 2 Copromorpha, Ruthenibacterium LR 0.6862332192682286 0.0311364100340319 1.3495981996967843 0.0689224864791009 0.1020115990334481 Minimal 5 [np.int64(210), np.int64(644)] Synergistic_2 2 Bifidobacterium, Ruthenibacterium LR 0.6597525664648592 0.0393941664709749 1.330697335517533 0.070091436797926 0.0987182452833403 Minimal 5 [np.int64(75), np.int64(644)] Synergistic_2 2 Scatomonas, Prevotella LR 0.6525664648591736 0.0405100234704124 1.3298881830683869 0.088500012089279 -0.1517522586967512 Minimal 5 [np.int64(652), np.int64(579)] Synergistic_2 2 Scatomonas, Ruthenibacterium LR 0.6663486005089059 0.0393400820522904 1.3228676538731634 0.0630811144999985 0.1447978690185452 Minimal 5 [np.int64(652), np.int64(644)] Synergistic_2 2 Anaerofustis, Prevotella LR 0.6345617267702026 0.0257429038934213 1.3157278220275677 0.047517064732527 -0.1406026033361413 Minimal 5 [np.int64(42), np.int64(579)] Synergistic_3 3 Copromorpha, Bifidobacterium, Alistipes LR 0.6745985785733087 0.0330957129791852 1.4652250533647075 0.0971613100882995 0.0624831334262059 Minimal 5 [np.int64(210), np.int64(75), np.int64(27)] Synergistic_3 3 Anaerofustis, Prevotella, Ruthenibacterium LR 0.6748091603053434 0.023386796333747 1.4568779841888868 0.0475583126710819 -0.0640192972871239 Minimal 5 [np.int64(42), np.int64(579), np.int64(644)] Synergistic_3 3 Scatomonas, Prevotella, Akkermansia LR 0.6603843116609635 0.0316648246917159 1.447826658317082 0.0930409595351725 -0.0609109986202314 Minimal 5 [np.int64(652), np.int64(579), np.int64(24)] Synergistic_3 3 Copromorpha, Bifidobacterium, Ruthenibacterium LR 0.6966570150039484 0.0397489919959427 1.447763821459181 0.1127494735853411 0.113510457039767 Minimal 5 [np.int64(210), np.int64(75), np.int64(644)] Synergistic_3 3 Anaerofustis, Alistipes, Ruthenibacterium LR 0.6871281916293762 0.0130468785248783 1.4412303755366485 0.0183068683873861 0.0809369821052796 Minimal 5 [np.int64(42), np.int64(27), np.int64(644)] Synergistic_4 4 Copromorpha, Bifidobacterium, Alistipes, Akkermansia LR 0.6984206370097394 0.028615654743452 1.5869571921498502 0.1007506390419334 0.0581889556139867 Weak 5 [np.int64(210), np.int64(75), np.int64(27), np.int64(24)] Synergistic_4 4 Copromorpha, Bifidobacterium, Alistipes, Ruthenibacterium LR 0.6898131087128193 0.0327906914445883 1.558077228626367 0.1001052376762086 0.0857787869844964 Weak 5 [np.int64(210), np.int64(75), np.int64(27), np.int64(644)] Synergistic_4 4 Copromorpha, Bifidobacterium, Akkermansia, Raoultibacter LR 0.7053961568833905 0.039484134391911 1.5559055126360548 0.1191482438188564 0.1160978744119653 Weak 5 [np.int64(210), np.int64(75), np.int64(24), np.int64(612)] Synergistic_4 4 Copromorpha, Bifidobacterium, Ruthenibacterium, Agathobacter LR 0.7032376941300342 0.0362747443175264 1.5482995990656887 0.0980840538061597 0.0342866948652109 Weak 5 [np.int64(210), np.int64(75), np.int64(644), np.int64(20)] Synergistic_4 4 Scatomonas, Copromorpha, Bifidobacterium, Akkermansia LR 0.7067122927086075 0.0382695719757653 1.5453268927577852 0.1293829531346804 0.1471249501564353 Weak 5 [np.int64(652), np.int64(210), np.int64(75), np.int64(24)] Synergistic_5 5 Copromorpha, Bifidobacterium, Ruthenibacterium, Akkermansia, Agathobacter LR 0.7122400631745196 0.0308291288574082 1.6493952481916268 0.1018890638072931 0.0304970705319655 Weak 5 [np.int64(210), np.int64(75), np.int64(644), np.int64(24), np.int64(20)] Synergistic_5 5 Copromorpha, Bifidobacterium, Prevotella, Akkermansia, Agathobacter LR 0.7028165306659648 0.0399368981550678 1.647766938234817 0.1293332500526977 -0.0552541093243335 Weak 5 [np.int64(210), np.int64(75), np.int64(579), np.int64(24), np.int64(20)] Synergistic_5 5 Copromorpha, Anaerofustis, Bifidobacterium, Alistipes, Akkermansia LR 0.7048433798367992 0.0232538382042055 1.6474806357075438 0.0739406021261281 0.0903505146232627 Weak 5 [np.int64(210), np.int64(42), np.int64(75), np.int64(27), np.int64(24)] Synergistic_5 5 Copromorpha, Bifidobacterium, Alistipes, Ruthenibacterium, Akkermansia LR 0.705896288496973 0.028997998538582 1.6459140916763146 0.1030832860076366 0.0806135917086619 Weak 5 [np.int64(210), np.int64(75), np.int64(27), np.int64(644), np.int64(24)] Synergistic_5 5 Copromorpha, Bifidobacterium, Alistipes, Akkermansia, Agathobacter LR 0.7008686496446433 0.0258954014915883 1.6410011330493006 0.0975906625188561 0.0182157364155961 Weak 5 [np.int64(210), np.int64(75), np.int64(27), np.int64(24), np.int64(20)] Synergistic_6 6 Anaerofustis, Bifidobacterium, UBA4285, Alistipes, Akkermansia, Agathobacter LR 0.7062384838115293 0.0186525234046206 1.7081741877480616 0.0450476895292394 -0.0172026169364642 Weak 5 [np.int64(42), np.int64(75), np.int64(745), np.int64(27), np.int64(24), np.int64(20)] Synergistic_6 6 Copromorpha, Bifidobacterium, Prevotella, Ruthenibacterium, Akkermansia, Agathobacter LR 0.709976309555146 0.0335542543242116 1.7060368585020906 0.1232243359348429 -0.0276012141346343 Weak 5 [np.int64(210), np.int64(75), np.int64(579), np.int64(644), np.int64(24), np.int64(20)] Synergistic_6 6 Scatomonas, Copromorpha, Bifidobacterium, Prevotella, Akkermansia, Agathobacter LR 0.7052382205843643 0.0394211046619998 1.702654668136051 0.1423914239382983 -0.0062703594988446 Weak 5 [np.int64(652), np.int64(210), np.int64(75), np.int64(579), np.int64(24), np.int64(20)] Synergistic_6 6 Copromorpha, Anaerofustis, Bifidobacterium, Alistipes, Akkermansia, Agathobacter LR 0.7060805475125033 0.0214937330089947 1.6987367298192857 0.0808124324922064 0.0440435965102554 Weak 5 [np.int64(210), np.int64(42), np.int64(75), np.int64(27), np.int64(24), np.int64(20)] Synergistic_6 6 Copromorpha, Bifidobacterium, Alistipes, Ruthenibacterium, Akkermansia, Agathobacter LR 0.7074586513994912 0.0253331517687292 1.6956265984263088 0.0934578820000309 0.0379133292080258 Weak 5 [np.int64(210), np.int64(75), np.int64(27), np.int64(644), np.int64(24), np.int64(20)] Synergistic_7 7 Anaerofustis, Bifidobacterium, Prevotella, UBA4285, Alistipes, Akkermansia, Agathobacter LR 0.7137141352987628 0.0229767312098217 1.7666760416551526 0.0612821754213413 -0.0480492745072836 Weak 5 [np.int64(42), np.int64(75), np.int64(579), np.int64(745), np.int64(27), np.int64(24), np.int64(20)] Synergistic_7 7 Anaerofustis, Bifidobacterium, UBA4285, Alistipes, Ruthenibacterium, Akkermansia, Agathobacter LR 0.7189786785996315 0.0150775051014112 1.7582859415285048 0.0357492656064167 0.0011176920752225 Weak 5 [np.int64(42), np.int64(75), np.int64(745), np.int64(27), np.int64(644), np.int64(24), np.int64(20)] Synergistic_7 7 Anaerofustis, Bifidobacterium, UBA4285, Alistipes, Akkermansia, Agathobacter, Raoultibacter LR 0.7098710186891287 0.0218875240266603 1.7576085478961043 0.0564387473956212 0.0035475244611379 Weak 5 [np.int64(42), np.int64(75), np.int64(745), np.int64(27), np.int64(24), np.int64(20), np.int64(612)] Synergistic_7 7 Anaerofustis, Prevotella, UBA4285, Alistipes, Akkermansia, Agathobacter, GCA-900066905 LR 0.7033956304290602 0.022242983633966 1.7522830391505029 0.0896800286635959 -0.0301282895534784 Weak 5 [np.int64(42), np.int64(579), np.int64(745), np.int64(27), np.int64(24), np.int64(20), np.int64(316)] Synergistic_7 7 Anaerofustis, Prevotella, UBA4285, Alistipes, Ruthenibacterium, Akkermansia, Agathobacter LR 0.7098183732561201 0.015951804029217 1.7518797119607183 0.0477967277011674 -0.0318673935303 Weak 5 [np.int64(42), np.int64(579), np.int64(745), np.int64(27), np.int64(644), np.int64(24), np.int64(20)] Synergistic_8 8 Anaerofustis, Prevotella, UBA4285, Alistipes, Ruthenibacterium, Akkermansia, Agathobacter, Raoultibacter LR 0.7085548828639117 0.0180638715861224 1.80080302170186 0.0554332723580285 -0.0172726919127246 Weak 5 [np.int64(42), np.int64(579), np.int64(745), np.int64(27), np.int64(644), np.int64(24), np.int64(20), np.int64(612)] Synergistic_8 8 Anaerofustis, Bifidobacterium, Prevotella, UBA4285, Alistipes, Akkermansia, Agathobacter, GCA-900066905 LR 0.7157673071861016 0.0247840148312275 1.7890022759487012 0.0906579742794671 -0.0252875604325958 Weak 5 [np.int64(42), np.int64(75), np.int64(579), np.int64(745), np.int64(27), np.int64(24), np.int64(20), np.int64(316)] Synergistic_8 8 Anaerofustis, Bifidobacterium, Prevotella, UBA4285, Alistipes, Ruthenibacterium, Akkermansia, Agathobacter LR 0.7219794682811266 0.0204740895473556 1.786675937567876 0.0534826083123128 -0.0303232211591197 Weak 5 [np.int64(42), np.int64(75), np.int64(579), np.int64(745), np.int64(27), np.int64(644), np.int64(24), np.int64(20)] Synergistic_8 8 Anaerofustis, Prevotella, UBA4285, Alistipes, Ruthenibacterium, Akkermansia, Agathobacter, GCA-900066905 LR 0.711354961832061 0.0187113199978521 1.7862193383006082 0.074469074014878 -0.0147563092267492 Weak 5 [np.int64(42), np.int64(579), np.int64(745), np.int64(27), np.int64(644), np.int64(24), np.int64(20), np.int64(316)] Synergistic_8 8 Scatomonas, Anaerofustis, Bifidobacterium, Prevotella, UBA4285, Alistipes, Akkermansia, Agathobacter LR 0.7183995788365358 0.0242621889878293 1.7861438811170995 0.0756947566341125 -0.0202714151383036 Weak 5 [np.int64(652), np.int64(42), np.int64(75), np.int64(579), np.int64(745), np.int64(27), np.int64(24), np.int64(20)]",
+      "char_count": 9323,
+      "word_count": 712,
+      "start_pos": 0,
+      "end_pos": 9323,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_synergistic.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_synergistic.tsv",
+      "document_id": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_synergistic",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part3",
+        "organization_level": "Analysis Phase 3",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

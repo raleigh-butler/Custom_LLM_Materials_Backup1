@@ -1,0 +1,137 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew.tsv",
+    "document_id": "TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "SMG"
+    ],
+    "status": "Ext16S",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part6"
+    ],
+    "parent_directory": "Romano_part6",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part6",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 6",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "bifidobacterium",
+        "blautia",
+        "roseburia",
+        "streptococcus"
+      ],
+      "statistical_measures": [
+        "sensitivity",
+        "specificity"
+      ],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 3553,
+    "total_words": 280,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:37.339674"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Pattern_Name Specific_Biomarkers N_Pattern_Samples Pattern_PD Pattern_HC Raw_Prevalence Weighted_Prevalence Sensitivity Specificity Likelihood_Ratio Post_Test_Probability Confidence_Level Avg_Composite_Score Avg_Elevated_Score Avg_Depleted_Score N_Studies_Represented SMG_Top_10_Percent  Hungatella    Eisenbergiella    Faecalicatena    Bifidobacterium    Streptococcus    Lactococcus   Frequencies:  Hungatella(84 ),  Eisenbergiella(68 ),  Faecalicatena(61 ),  Bifidobacterium(57 ) 127 94 33 0.7401574803149606 0.65587223013484 0.1307371349095966 0.9395604395604396 2.16310532304969 0.683854978614542 Weak Confidence 64.48953534063452 57.97812602625007 6.511409314384461 6 SMG_High_Elevated_85  Hungatella    Eisenbergiella    Faecalicatena    Bifidobacterium    Lactococcus    Actinomyces   Frequencies:  Hungatella(78 ),  Eisenbergiella(64 ),  Faecalicatena(58 ),  Bifidobacterium(52 ) 190 139 51 0.7315789473684211 0.6367265207449078 0.1933240611961057 0.9065934065934066 2.0697046551583083 0.6742357613070015 Weak Confidence 58.84079311005575 53.89104406428228 4.949749045773462 6 SMG_High_Elevated_90  Hungatella    Eisenbergiella    Faecalicatena    Streptococcus    Lactococcus    Bifidobacterium   Frequencies:  Hungatella(83 ),  Eisenbergiella(67 ),  Faecalicatena(65 ),  Streptococcus(57 ) 127 91 36 0.7165354330708661 0.650839802880464 0.1265646731571627 0.934065934065934 1.9195642095503016 0.6574831282254863 Weak Confidence 63.7510724282505 58.58812086668856 5.162951561561949 6 SMG_Top_20_Percent  Hungatella    Eisenbergiella    Faecalicatena    Bifidobacterium    Streptococcus    Methanobrevibacter   Frequencies:  Hungatella(68 ),  Eisenbergiella(57 ),  Faecalicatena(51 ),  Bifidobacterium(48 ) 253 179 74 0.7075098814229249 0.5926404663169876 0.2489568845618915 0.8644688644688645 1.836898094199903 0.6475023188021731 Weak Confidence 56.35448723522929 49.609535006691665 6.744952228537626 6 SMG_Top_15_Percent  Hungatella    Eisenbergiella    Faecalicatena    Streptococcus    Bifidobacterium    Methanobrevibacter   Frequencies:  Hungatella(75 ),  Eisenbergiella(61 ),  Faecalicatena(56 ),  Streptococcus(51 ) 190 134 56 0.7052631578947368 0.6080700213293716 0.1863699582753824 0.8974358974358975 1.8171070931849795 0.6450259195260429 Weak Confidence 59.740788679079685 52.767119051692745 6.973669627386945 6 SMG_Top_25_Percent  Hungatella    Eisenbergiella    Faecalicatena    Methanobrevibacter    Bifidobacterium    Roseburia   Frequencies:  Hungatella(63 ),  Eisenbergiella(53 ),  Faecalicatena(49 ),  Methanobrevibacter(45 ) 317 216 101 0.6813880126182965 0.5673621674343488 0.3004172461752434 0.815018315018315 1.624037786254286 0.6189079268452677 Weak Confidence 53.58146634166818 46.96757178419238 6.613894557475797 6 SMG_High_Depleted_85  Blautia    Eggerthella    Anaerostipes    Flavonifractor    Clostridiales    Ruminococcus   Frequencies:  Blautia(82 ),  Eggerthella(80 ),  Anaerostipes(70 ),  Flavonifractor(63 ) 191 105 86 0.5497382198952879 0.4825975784742191 0.1460361613351877 0.8424908424908425 0.9271598149885176 0.4811016750025176 Minimal Confidence 35.0282656330851 18.730289699868987 16.29797593321612 6 SMG_High_Depleted_90  Blautia    Eggerthella    Anaerostipes    Flavonifractor    Clostridiales    Ruminococcus   Frequencies:  Blautia(91 ),  Eggerthella(90 ),  Anaerostipes(77 ),  Flavonifractor(73 ) 129 70 59 0.5426356589147286 0.4350835002728617 0.0973574408901251 0.891941391941392 0.9009688597628536 0.4739524559467269 Minimal Confidence 34.968326160331934 17.115438482225667 17.85288767810626",
+      "char_count": 3550,
+      "word_count": 263,
+      "start_pos": 0,
+      "end_pos": 3550,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew.tsv",
+      "document_id": "TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "SMG"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "SMG"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part6",
+        "organization_level": "Analysis Phase 6",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "SMG"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [
+          "sensitivity",
+          "specificity"
+        ],
+        "priority_terms": {
+          "smg_data": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

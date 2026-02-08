@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_ComprehensiveComparison.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_ComprehensiveComparison.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"ComprehensiveComparison\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Full_Name, Avg_Rank, Present_Count, Original_Rank, Original_Effect_Size, Original_Impact_Score, Original_Evidence, Original_P_Value, First_Half_Rank, First_Half_Effect_Size, First_Half_Impact_Score, First_Half_Evidence, First_Half_P_Value, Second_Half_Rank, Second_Half_Effect_Size, Second_Half_Impact_Score, Second_Half_Evidence, Second_Half_P_Value, Overall_Rank",
+  "row_names": "Ruthenibacterium, Alistipes, CAG-83, Desulfovibrio, Akkermansia, Bifidobacterium, Faecalibacterium, Alistipes_A, Limiplasma, Butyricimonas",
+  "data_dimensions": "1293 rows x 20 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Impact Score, Effect Size, Biomarker Analysis",
+  "study_reference": "Romano"
+}

@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_All1293BiomarkersList.txt",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_All1293BiomarkersList.txt\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"All1293BiomarkersList\"}",
+  "file_title": "g__1-14-0-10-45-20",
+  "content_summary": "g__1-14-0-10-45-20 g__12-FULL-67-14b g__13-2-20CM-66-19 g__14-2 g__1XD42-69 g__1XD8-76 g__3-1-20CM-4-69-9 g__43-108 g__51-20 g__66-474 g__67-14 g__Abiotrophia g__Absicoccus g__Abyssicoccus g__Acetatifactor g__Acetoanaerobium g__Acetobacterium g__Achromobacter g__Acidaminococcus g__Acidipropionibacterium g__Acidoferrum g__Acidovorax g__Acinetobacter g__Actinomyces g__Actinomycetospora g__Actinotignum g__Acutalibacter g__Adhaeribacter g__Adlercreutzia g__Aequorivita g__Aeribacillus g__Aerococcus g__Aeromicrobium g__Aeromonas g__AF33-28 g__AG11 g__Agathobacter g__Agathobaculum g__Aggregatibacter g__Aggregatilinea g__Agitococcus g__Agrobacterium g__Akkermansia g__Alcaligenes g__Alcanivorax g__Alectryocaccomicrobium g__Aliarcobacter g__Alistipes g__Alistipes_A g__Aliterella g__Alkalibacterium g...",
+  "analysis_strategy": "",
+  "key_metrics": "f1: 6",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "All1293BiomarkersList"
+}

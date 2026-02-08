@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_InteractiveImpactStats.txt",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_InteractiveImpactStats.txt\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"InteractiveImpactStats\"}",
+  "file_title": "Interactive Normalized Impact Score Scatterplot Statistics",
+  "content_summary": "Interactive Normalized Impact Score Scatterplot Statistics ============================================================== Dataset Coverage: Biomarkers in all three datasets: 623 Original impact score range: 0-39115 First Half impact score range: 0-4564 Second Half impact score range: 0-23272 Overall Normalized Impact Scores Correlation: Spearman \u03c1: 0.859 (p = 7.73e-183) Pearson r: 0.769",
+  "analysis_strategy": "Performance Comparison, Statistical Analysis",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "InteractiveImpactStats"
+}

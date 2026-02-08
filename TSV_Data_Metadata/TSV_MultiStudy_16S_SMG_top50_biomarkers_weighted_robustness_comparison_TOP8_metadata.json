@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_top50_biomarkers_weighted_robustness_comparison_TOP8\"}",
+  "file_title": "",
+  "column_names": "Rank, 16S_OG_TOP8_Biomarker, 16S_OG_TOP8_Robustness, 16S_OG_TOP8_Evidence, 16S_OG_TOP8_Consistency, 16S_OG_TOP8_Direction, 16S_OG_TOP8_Studies, SMG_EXT_16S_Biomarker, SMG_EXT_16S_Robustness, SMG_EXT_16S_Impact, SMG_EXT_16S_Consistency, SMG_EXT_16S_Direction, SMG_EXT_16S_Studies",
+  "row_names": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10",
+  "data_dimensions": "50 rows x 13 columns",
+  "biomarker_types": "",
+  "performance_metrics": "Robustness: 16, Consistency: 16",
+  "study_cohort": "",
+  "threshold_information": "threshold: 8",
+  "data_sector": "16S, SMG",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Robustness, Impact Score, Weighted Consistency",
+  "study_reference": "MultiStudy"
+}

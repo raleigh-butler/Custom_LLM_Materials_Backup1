@@ -1,0 +1,840 @@
+[HIGH_PRIORITY_METADATA]
+[AUTHOR_INFO]
+[PAPER_OVERVIEW]
+[METADATA HEADER - RESEARCH PAPER]
+Title: Inflammatory microbes and genes as potential biomarkers of Parkinson's disease
+Lead Author: Shiqing Nie
+Other Authors: Jichen Wang, Ye Deng, Zheng Ye, Yuan Ge
+Publication Date: 2022
+Journal: npj Biofilms and Microbiomes
+PMID: 36564391
+DOI: 10.1038/s41522-022-00367-z
+Study Type: Meta-analysis of gut microbiome in Parkinson's disease with machine learning biomarker identification
+Keywords: Parkinson's disease, gut microbiome, inflammation, biomarkers, 16S rRNA, shotgun metagenomics, machine learning
+Microbiome Focus: Inflammatory microbes and genes as biomarkers for Parkinson's disease diagnosis and treatment
+Data Types: 16S_rRNA_sequencing, shotgun_metagenomics, meta_analysis, biomarker_identification
+Study Design: Largest meta-analysis of gut microbiome in PD including 2269 16S rRNA samples and 236 shotgun metagenomic samples
+Sample Size: 2505 total samples (1495 PD patients, 1010 healthy controls) from 11 studies across 7 countries
+Analysis Methods: Machine learning (Random Forest, SVM, Logistic Regression), HUMANn3 functional profiling, metagenome-assembled genomes
+Key Findings: Pro-inflammatory bacteria/genes increased, anti-inflammatory bacteria/genes decreased in PD; RF models achieve >80% accuracy with 11 genera or >90% with 6 genes
+[END_METADATA_HEADER]
+
+# Research Paper - Nie et al. (PMID: 36564391)
+
+ARTICLE OPEN
+Inflammatory microbes and genes as potential biomarkers of
+Parkinson's disease
+Shiqing Nie1,2, Jichen Wang1,2, Ye Deng2,3, Zheng Ye4and Yuan Ge1,2✉
+As the second-largest neurodegenerative disease in the world, Parkins on ’s disease (PD) has brought a severe economic and medical
+burden to our society. Growing evidence in recent years suggests that the gut microbiome may in ﬂuence PD, but the exact
+pathogenesis of PD remains unclear. In additi on, the current diagnosis of PD could be inaccurate and expensive. In this study, thelargest meta-analysis currently of the gut microbiome in PD was analyzed, including 2269 samples by 16S rRNA gene and
+236 samples by shotgun metagenomics, aiming to reveal the connecti on between PD and gut microbiome and establish a model
+to predict PD. The results showed that the relative abundances of potential pro-in ﬂammatory bacteria, genes and pathways were
+signi ﬁcantly increased in PD, while potential anti-in ﬂammatory bacteria, genes and pathways were signi ﬁcantly decreased. These
+changes may lead to a decrease in potential anti-in ﬂammatory substances (short-cha in fatty acids) and an increase in potential proinﬂammatory substances (lipopolysaccharides, hydrogen sul ﬁde and glutamate). Notably, the results of 16S rRNA gene and shotgun
+metagenomic analysis have consistently identi ﬁedﬁve decreased genera ( Roseburia ,Faecalibacterium ,Blautia ,Lachnospira, and
+Prevotella ) and ﬁve increased genera ( Streptococcus ,Biﬁdobacterium ,Lactobacillus ,Akkermansia, and Desulfovibrio ) in PD. Furthermore, random forest models performed well for PD predicti on based on 11 genera (accuracy > 80%) or 6 genes (accuracy >
+90%) related to in ﬂammati on. Finally, a possible mechanism was presented to expla in the pathogenesis of in ﬂammati on leading to
+PD. Our results provided further insights in to the predicti on and treatment of PD based on in ﬂammati on.
+npj Bioﬁlms and Microbiomes (2022) 8:101 ; https://doi.org/10.1038/s41522-022-00367-z
+INTRODUCTION
+Parkins on ’s disease (PD) is an incurable, progressive, and chronic
+neurodegenerative disease characterized by the formati on ofLewy bodies (mainly formed by misfolded α-synucle in) and the
+loss of dopaminergic neurons in the substantia nigra
+1. More than
+6 milli on individuals worldwide were diagnosed with PD. PD alters
+dopaminergic, noradrenergic and serotonergic neurons in thebra in, causing a drop in dopamine levels and premotor and n on-motor symptoms, including akinesia, rigidity, balance dif ﬁculties,
+tremor, as well as neuropsychiatric, cognitive, autonomic and
+sensory disturbances. These n on-motor symptoms can appearyears or even decades before motor symptoms appear, but areoften unrecognized
+2, resulting in PD patients not receiving timely
+treatment. Although PD has brought great medical and social
+burdens, its speci ﬁc pathogenesis is still unclear. Numerous
+measurements have been used to diagnose PD and mainlyinclude positr on emissi on tomography, cerebrospinal ﬂuid tests,
+and clinical symptoms
+3. However, positr on emissi on tomography
+is quite costly and the reproducibility and reliability of the
+cerebrospinal ﬂuid tests have been suspected. Therefore, it is
+imperative to further explore the pathogenesis of PD and ﬁnd
+reliable and cheap biomarkers. In recent years, it has been proposed that the human
+gastrointestinal microbiota is one of the most important
+pathogenic mechanisms of many neurodegenerative diseases4,5. Gut microbiota encodes millions of genes and producesthousands of metabolites, affecting the metabolism of the
+host
+4,6,7. Substantial evidence suggests a bidirectional interacti on
+between the gastrointestinal microbiota and the central nervoussystem, known as the “gut –microbiota –bra in axis ”8. Multiple
+“gut –microbiota –bra in axis ”pathways exist, including molecules
+with neuroendocrine activity produced by microbes (such as
+gamma-aminobutyric acid and serot on in) and the gut microbialcommunity in ﬂuenced by the central nervous system
+8. These
+connections form a feedback loop between human physiology and the state of the microbial community. In recent years, the gutmicrobiota has been proven to play a vital role in the progressi on of PD in animal models through the gut –microbiota –bra in axis
+9,10. Multiple studies have described prodromal symptoms (gastrointestinal motility disorders) affecting the quality of life of patients
+with PD, including delayed gastric emptying and chronicconstipati on
+11. Intestinal symptoms (e.g., constipati on) often
+precede motor symptoms, indicating a possible pathogen in thegut of PD patients. Based on neuropathology, Braak et al.
+12
+suggested that PD may be caused by an enteric pathogen that
+can cross the intestinal mucosal barrier and enteric neurons,
+and ultimately enter the central nervous system via the vagusnerve. The hallmarks of PD, Lewy bodies and misfolded αsynucle in proteins, were found in both the central and entericnervous systems
+13. The transport of α-synucle in in the
+gut –microbiota –bra in axis and the newly discovered vagal pathway may induce or accelerate the progressi on of PD11. Removing
+the vagus nerve appears to reduce the risk of PD14,15.I na
+landmark study, Samps on et al. demonstrated that the micro-biome itself can trigger or delay the motor symptoms of PD inmice
+9. Microbiota may facilitate α-synucle in diffusi on, since the
+gut microbiota can secrete extracellular amyloid, and proteinssuch as PrPSc, Tau, and α-synucle in can spread in the body like
+1State Key Laboratory of Urban and Regional Ecology, Research Center for Eco-Environmental Sciences, Chinese Academy of Sciences, Beijing 100085, C hina.2University of
+Chinese Academy of Sciences, Beijing 100049, China.3Key Laboratory of Environmental Biotechnology, Research Center for Eco-Environmental Science, Chinese Academy of
+Sciences, Beijing 100085, China.4Institute of Neuroscience, Center for Excellence in Bra in Science and Intelligence Technology, Chinese Academy of Sciences, Shanghai 200031,
+China.✉email: yuange@rcees.ac.cnwww.nature.com/npjbio ﬁlms
+Published in partnership with Nanyang Technological University
+1234567890():,;
+prions16. Aggregati on-prone proteins such as α-synucle in and Tau
+spread throughout the body during microbial colonizati on, bio ﬁlm
+formati on and infection17. In PD patients, several indicators of
+symptom severity were positively correlated with microbial alpha
+and beta diversity indices18. The above evidence suggests that
+dysbiosis of gastrointestinal microbiota may provide an interest-ing clue to explore the pathogenesis of PD and become a new
+diagnostic and therapeutic target. We hypothesized that PD patients in different countries and
+regions share comm on microbial and metabolic characteristics. Inthis study, the bacterial communities and metabolic pathways of
+PD were characterized by collecting massive open-access 16S
+rRNA gene and shotgun metagenomic data from extensivestudies. Our goal is to underst and the underlying microbialcommunity and metabolic patterns in the gut of PD patients, then
+reveal the pathogenesis of PD and construct a model to
+predict PD. RESULTS
+Changes in bacterial communitiesAfter quality control, nine datasets (A1 –9) including 226916S
+rRNA gene amplic on samples (1373 PD and 896 healthy controls)
+and two datasets (M1-2) including 236 shotgun sequencing
+metagenomic samples (122 PD and 114 healthy controls) werecollected by searching the keywords “Parkins on ”and “microbes ”
+in the National Center for Biotechnology Informati on (NCBI) SRA
+database and Google Scholar (Fig. 1and Supplementary Table 1). The resulting merged operational taxonomic unit (OTU) tablecontained 3847 taxa from 226916S rRNA gene samples
+(Supplementary Table 2). To explore whether the compositi on of
+the gut bacteria differed between the PD patients and healthycontrol, ﬁrstly, three α-diversity indexes (Shann on, Simps on,
+Pielou) were calculated, and Principal coordinates analysis (PCoA)
+was performed. The results (Supplementary Fig. 1) showed that
+there was no signi ﬁcant difference in α-diversity (0.89 > p> 0.62,
+Wilcox on rank-sum test) and β-diversity ( p=0.72, analysis of
+similarities) between PD and Healthy control. To explore the potential tax on co-occurrence pattern in PD,
+Spearman ’s correlations between the microbial taxa (OTU) werecalculated and visualized based on the combined dataset (A1 –9). There was an obvious difference in the network structure betweenPD and healthy control (Fig. 2and Supplementary Fig. 2). The
+results revealed a less number of nodes and links in the PD
+network (Supplementary Table 3). After removing nodes with few
+connections (<5), the network of healthy control contained four
+ma in modules while PD had only three (Fig. 2). The nodes in the
+network were dominated by Enterobacteriaceae ,Bacteroidaceae
+and Prevotellaceae . It is worth noting that Prevotellaceae (Prevotella ) did not appear in the PD network (Fig. 2). At the genus level, the relative abundances of 23 genera
+(Fig. 3a) were signi ﬁcantly different between healthy control and
+PD in at least three datasets ( p< 0.05, Wilcox on rank-sum test). Amplic on dataset 7 (A7) can not be analyzed separately for
+difference statistics because it only contains PD samples. These 23genera also share the same variance in the combined dataset
+(A1 –9) except Collinsella ,Ruminococcus ,Dorea ,Shigella,
+and
+Anaerostipes (Supplementary Fig. 3). Five genera ( Roseburia ,
+Faecalibacterium ,Blautia ,Lachnospira, and Prevotella ) are wellknown producers of short-cha in fatty acids (SCFAs) in the gut19,20,
+and their abundances were signi ﬁcantly reduced in PD. These ﬁve
+genera may be associated with anti-in ﬂammati on in PD. Streptococcus21is an opportunistic pathogen, and its relative
+abundance was signi ﬁcantly increased in PD. Three genera
+(Biﬁdobacterium22,Lactobacillus23, and Akkermansia24) are probiotics, but their abundances were signi ﬁcantly increased in PD
+patients. Desulfovibrio25predominates among intestinal sulfatereducing bacteria with the ability to produce hydrogen sul ﬁde
+(H2S), and its abundance was signi ﬁcantly increased in PD. These
+ﬁve genera may be associated with pro-in ﬂammati on in PD. It may
+seem ironic that these probiotics were elevated in PD patients, but
+they may also act as opportunistic pathogens and even cause
+damage in immunocompromised individuals under certa in conditions22–24. SCFAs are anti-in ﬂammatory under certa in conditions,
+while H 2S promotes intestinal in ﬂammati on. Except for these ten
+genera, there seemingly are no reports related to PD in other
+genera. The results above suggested that in ﬂammati on may
+play a key role in the pathogenesis of PD. Previous studies havesimilarly shown a strong link between PD and in ﬂammati on associated bacteria
+26,27. Therefore, metabolic pathways related to
+A1285-483A976-153
+A2107-165A384-118
+A70-56A435-35
+M140-40A883-86M274-82A5128-131
+A698-14616S rRNA
+ (A1 - A9 )Taxonomy
+OTU (97%)
+BinningHUMANn3
+Gut microbiomeParkinsonSample size
+Control Parkins on
+Machine learning
+Biomarke rFuncti on Shotgun
+sequencing
+ (M1 - M2 )Genome
+Fig. 1 Study design. Nine datasets (A1 –9) including 226916S rRNA gene samples and two datasets (M1-M2) including 236 shotgun
+metagenomic samples were collected from 11 studies. Taxonomy was inferred from 16s rRNA gene based on the operational taxonomic unit(OTU), the functi on was inferred from shotgun sequencing, and the genome was obtained by binning (metagenome-assembled genomes).Finally, the biomarker was found using machine learning. S. Nie et al.
+2
+npj Bioﬁlms and Microbiomes (2022) 101 Published in partnership with Nanyang Technological University1234567890():,;
+inﬂammatory metabolism and the ten potential in ﬂammationrelated genera mentioned above were further analyzed. Signi ﬁcant changes in in ﬂammatory metabolic pathways
+Functional annotati on was performed using HUMANn3 based on
+the metagenomic combined dataset (M1 –2), and then potential
+inﬂammatory metabolism-related pathways and genes were
+selected for further analysis. By reviewing the literature on GoogleScholar with “Parkins on ”and “inﬂammati on ”as keywords, four
+commonly reported metabolic pathways (SCFAs, sulfate reducti on,lipopolysaccharide, and glutamate) related to intestinal in ﬂammati on were identi ﬁed
+18,19. SCFAs resist intestinal in ﬂammati on,
+while sulfate reducti on, lipopolysaccharide, and glutamate pro-mote intestinal in ﬂammati on. The genes of these four metabolic
+pathways were determined through the MetaCyc database
+28. Finally, 7958 genes (UniRef90) for these four metabolic pathwayswere extracted from the results of HUMANn3. The transcripts permilli on (TPM) abundances
+29of genes belonging to the same
+metabolic pathway were summed as the abundance of thatmetabolic pathway. The TPM abundances of 63 genes were signi ﬁcantly changed
+(p< 0.01, Wilcox on rank-sum test, Supplementary Fig. 3b) in the
+combined dataset (M1 –2). Among them, 19 SCFAs genes were
+signi ﬁcantly decreased, and all sulfate reducti on (4), lipopolysaccharide (4) metabolism and glutamate metabolism (18) geneswere increased in PD. Moreover, the SCFAs pathway wassigni ﬁcantly decreased, while the sulfate reducti on, lipopolysaccharide and glutamate metabolism pathways were increased inPD ( p< 0.01, Wilcox on rank-sum test, Fig. 3b). HUMANn3 provided the correspondence between genes and
+microorganisms, which allows us to analyze the source of genes
+29. The source of the genes of the four metabolic pathways was
+shown in Fig. 4and Supplementary Table 4 at the genus level in
+the metagenomic combined dataset (M1-2). Bacteroides ,Faecalibacterium ,Prevotella , and Alistipes had the greatest contributi on to
+the four metabolic pathway genes. 128 genera can provide SCFAsmetabolism genes, including Roseburia ,Faecalibacterium ,Blautia ,
+Lachnospira, and Prevotella . 114 genera can provide glutamate
+metabolism genes, 89 genera can provide lipopolysaccharidemetabolism genes, and 73 genera can provide sulfate reductiongenes, including Streptococcus, Bi ﬁdobacterium ,Lactobacillus ,Akkermansia, and Desulfovibrio . It is worth noting that Roseburia
+not only provided a large number of SCFAs genes, but its
+contributi on to SCFAs genes decreased ( p< 0.05, Wilcox on ranksum test) in PD, from 1.5% in healthy control to 0.9% in PD, and
+the contributi on of Desulfovibrio to sulfate reducti on genes was
+signi ﬁcantly increased ( p< 0.05, Wilcox on rank-sum test), from
+0.04% in healthy control to 1% in PD (Fig. 4and Supplementary
+Table 4). Genome reconstructi on
+To further explore the correspondence between genes and
+microorganisms, binning analysis was performed. Binning yielded
+654 metagenome-assembled genomes (MAGs) with high-quality
+(completeness > 80%, contaminate < 5%, 652 bacterial MAGs and2 archaeal MAGs) from the combined dataset (M1-2), including 13
+phyla (Fig. 5a and Supplementary Table 5). Most MAGs are
+Firmicutes_A (318) and Bacteroidota (116), and most Bacteroidota
+MAGs had high relative abundance. For the combined dataset
+(M1-2), the relative abundances of 242 MAGs were signi ﬁcantly
+different between PD and healthy groups ( p< 0.05, Wilcox on ranksum test), and the number of pro-in ﬂammatory and antiinﬂammatory genes contained in each MAG is shown in
+Supplementary Fig. 4 and Supplementary Table 5. As shown in Fig. 5b, 17 MAGs related to in ﬂammati on were
+signi ﬁcantly different between PD and healthy groups ( p<0 . 05 ,
+Wilcox on rank-sum test). The results of MAGs analysis (Fig. 5b)
+were generally consistent with amplic on analysis (Fig. 3a) that
+the relative abundances of potential anti-in ﬂammatory MAGs
+were signi ﬁcantly decreased in PD in at least one dataset (M1
+a n dM 2 )a n dp o t e n t i a lp r o - i n ﬂammatory MAGs were signi ﬁcantly
+increased. Predicting PD with in ﬂammatory microbes and genes
+The above results have demonstrated that the relative abundances of potential in ﬂammati on-related microorganisms and
+genes in PD changed signi ﬁcantly. These differential microorganisms and genes were then used to build classi ﬁcati on models
+through three machine learning methods (logistic regressi on (LR),
+support vector machines (SVM), and random forests (RF)), and thereceiver operating characteristic (ROC) curve and the area under
+the curve (AUC) were used to evaluate the model performance.otu388
+otu228
+otu288otu308
+otu356otu367
+otu404otu437
+otu234otu254
+otu293otu338
+otu372otu238otu260otu330
+otu375
+otu268otu433
+otu612
+otu619
+otu625otu628otu637
+otu642
+otu644
+otu647
+otu650otu618otu1049
+otu1077otu3600otu3615
+otu3616
+otu3617
+otu3618
+otu3624otu3645
+otu3646
+otu3647otu3656
+otu3659otu3674
+otu3679
+otu3683otu3702otu3710
+otu3711otu3716
+otu3717
+otu3736
+otu3605
+otu3607otu3610otu3613
+otu3614otu3622
+otu3627
+otu3628otu3629otu3630
+otu3631
+otu3632
+otu3633otu3634
+otu3638
+otu3641
+otu3648
+otu3651otu3652otu3654otu3660
+otu3670otu3671otu3680otu3681
+otu3687otu3733otu3703
+otu388
+otu228otu288
+otu308otu356
+otu367otu404
+otu437otu234otu254
+otu293otu338otu372
+otu238 otu260otu330
+otu375
+otu268otu433otu1049otu3600otu3615
+otu3616otu3617
+otu3618otu3624
+otu3645otu3646
+otu3647otu3656otu3659
+otu3674otu3679
+otu3683otu3702otu3710
+otu3711
+otu3716otu3717otu3605otu3607
+otu3610
+otu3613otu3614
+otu3622otu3627otu3628
+otu3629
+otu3630otu3631otu3632otu3633otu3634
+otu3638
+otu3641otu3648otu3651
+otu3652otu3654otu3660otu3670
+otu3671
+otu3680otu3681otu3687
+otu3733
+ Enterobacteriaceae
+ Bacteroidaceae
+ Prevotellaceae
+ Othersa b
+Fig. 2 Co-occurrence networks. Co-occurrence networks were calculated based on Spearman correlations at the operational taxonomic unit
+(OTU) level. The more connections, the larger the node (degree). Only strong ( r> 0.7) and signi ﬁcant ( p< 0.05) correlations are shown in the
+ﬁgure and nodes with few connections (<5) were removed. aHealthy controls. bPatients with Parkins on ’s disease (PD). Nodes were colored by
+family.S. Nie et al.
+3
+Published in partnership with Nanyang Technological University npj Bioﬁlms and Microbiomes (2022) 101
+Based on the 32 genera (Supplementary Fig. 3a) which
+signi ﬁcantly changed in PD, the classi ﬁcati on model with high
+accuracy can be obtained (Fig. 6a), and the performance of RF
+(AUC=0.99, Accuracy =97%) was better than that of SVM
+(AUC=0.80, Accuracy =72%) and LR (AUC =0.72, Accuracy =
+66%). Based on the 63 genes (Supplementary Fig. 3b) which
+signi ﬁcantly changed in PD, the classi ﬁcati on model with high
+accuracy also can be obtained (Fig. 6b), and the performance of RF
+(AUC=0.99, Accuracy =99%) was better than that of SVM
+(AUC=0.88, Accuracy =80%) and LR (AUC =0.90, Accuracy =
+82%). Therefore, RF was chosen for further analysis. Considering that it is necessary to minimize the measured
+indicators to reduce the cost in the actual diagnosis process, the
+model was further optimized. Firstly, the MeanDecreaseGiniindex of the 32 genera and the 63 genes was calculated. The
+larger the MeanDecreaseGini, the more important it is to the
+model. Then, the genes were sorted according to MeanDecrea-seGini from large to small (Supplementary Fig. 5), and different
+numbers of genera or genes from the front were selected for
+modeling. Ultimately, the optimal model was obtained based on
+11 genera or 6 genes (Supplementary Fig. 6). The optimized
+models (Fig. 6c, d) had good performance on both the training
+set (AUC =1, Accuracy =100%, based on 11 genera or 6 genes)
+and the test set (AUC =0.869, Accuracy =80.7%, based on 11
+genera; AUC =0.889, Accuracy =91.7%, based on 6 genes).The importance of each variable in the optimal model is shown
+in Supplementary Fig. 7. DISCUSSION
+This study is the largest meta-analysis of the gut microbiome in PD
+to date, which provided for the ﬁrst time an integrative analysis of
+16S rRNA gene and shotgun metagenomic data on PD and adetailed explorati on of how alterations in gut bacterial compositi on and functi on affect PD. Firstly, there was no signi ﬁcant
+difference in bacterial alpha and beta diversity between PDpatients and healthy controls (Supplementary Fig. 1). Since thesamples in this study came from various countries and regions, the
+difference may be masked by some confounding factors such as
+dietary habits, regi on, gender, sampling method, etc
+23. However,
+the co-occurrence networks (Fig. 2and Supplementary Fig. 2)
+showed that the co-occurrence network of PD was obviously
+changed. Of note, Prevotella was only present in the network of
+healthy control after removing the nodes with few connections(<5). In additi on, Fig. 3a and Supplementary Fig. 3a showed that
+the relative abundances of potential anti-in ﬂammatory bacteria
+were decreased and potential pro-in ﬂammatory bacteria were
+increased in PD. Therefore, we hypothesized that in ﬂammati on is a factor
+contributing to PD. Then, the genes of metabolic pathways
+associated with in ﬂammati on were further analyzed. Here, SCFAsShigellaActinomycesCoprobacillusHaemophilusAnaerococcusAnaerostipesPeptoniphilusDesulfovibrioBilophilaRoseburiaDoreaCollinsellaClostridiumLactobacillusStreptococcusLachnospiraParabacteroidesBifidobacteriumAkkermansiaBlautiaRuminococcusPrevotellaFaecalibacterium
+012345
+Relative abundance (%)A1 A2 A3 A4 A5 A6 A8 A9
+GlutamateSCFAsSulfate reductionLipopolysaccharide
+050010001500
+Abundance (TPM) Datasetba
+M1 M2Healthy control
+Increased in PD
+Decreased in PDNo changePD
+Fig. 3 Differences in microorganisms and metabolic pathways between healthy controls and patients with Parkins on ’s disease (PD).
+aGenera with signi ﬁcant differences in relative abundance. Amplic on datasets (A1 –9).bMetabolic pathways (related to in ﬂammati on) with
+signi ﬁcant differences in transcripts per milli on (TPM) abundance. Metagenomic datasets (M1 –2). SCFAs: short-cha in fatty acids. The error bar
+represents the standard error of the mean abundance in each bar plot. S. Nie et al.
+4
+npj Bioﬁlms and Microbiomes (2022) 101 Published in partnership with Nanyang Technological University
+metabolism was a potential anti-in ﬂammatory metabolic pathway,
+and potential pro-in ﬂammatory metabolic pathways include
+lipopolysaccharide, H 2S and Glutamate metabolism. Our results
+showed that (Supplementary Fig. 3b and Fig. 3b) more than half of
+the potential anti-in ﬂammatory genes and pathways were
+signi ﬁcantly decreased in PD, while that of all the potential proinﬂammatory genes and pathways were signi ﬁcantly increased. Furthermore, the gene source and binning analysis (Figs. 4and 5)
+clariﬁed which microorganisms provided these genes at the genus
+and genome level. These results further demonstrated that the
+signi ﬁcantly altered gut microbes mentioned above indeed have
+potential anti- or pro-in ﬂammatory functions. Finally, the optimal
+RF models were obtained with high accuracy (>80%) to
+distinguish PD from healthy control based on the 11 genera or
+the 6 genes related to in ﬂammati on. Interestingly, the model
+based on the 6 genes outperformed the model based on the 11genera (Fig. 6). However, the diagnosis of PD remains a problem
+since many clinical characteristics of PD overlap with other
+neurodegenerative diseases
+30. SCFAs31,32are the most comm on gut microbial metabolites, of
+which over 95% are composed of butyrate, propionate andacetate. SCFAs have numerous physiological functions such as
+manipulating the maturati on of microglia (immune effector cells)
+in the central nervous system, strengthening intestinal epithelialcells, and reducing in ﬂammati on risk
+19. SCFAs also can bind to G
+prote in-coupled receptors such as GPR41, GPR109A and GPR43,and exert anti-in ﬂammatory effects by activating regulatory
+T cells
+33. Previous studies also demonstrated that the SCFAsproducing bacteria were reduced in PD32. A study in Germany
+showed that PD patients had reduced SCFAs in their feces34. Reduced SCFAs (i.e., butyrate, acetate, and propionate) in feces
+were also found using both a targeted gas chromatographyplatform and an untargeted nuclear magnetic resonance metabolomics platform
+35. In this study, ﬁve potential SCFAs producers
+(Roseburia ,Faecalibacterium ,Blautia ,Lachnospira , and Prevotella )
+were decreased in PD, which was consistent with previous
+studies19,20,32. However, the change of Prevotella in PD was
+controversial in previous literature. For example, the previous
+meta-analysis19,32reported that most studies found a decreased
+Prevotella in PD, but opposite results were also obtained in some
+studies. Wallen et al.23claimed that this contradicti on may be due
+to the use of different taxonomic classi ﬁers in different studies
+(Supplementary Table 1). To avoid this contradicti on, the sametaxonomic classi ﬁer was used for the nine amplic on datasets in
+this study. Lipopolysaccharide is a component of the outer wall of Gramnegative bacteria. Bacterial lipopolysaccharide was proven to alter
+miRNA expressi on in macrophages, resulting in a cascade ofRelative contributi on %0255075100
+Others
+MitsuokellaCitrobacter
+Parabacteroides
+RuminococcusBlautia
+Roseburia
+KlebsiellaAnaerostipes
+Eubacterium
+Escherichia
+Gemmiger
+Bifidobacterium
+Alistipes
+PrevotellaFaecalibacteriumunclassified
+Bacteroides
+0255075100
+SCFAs LipopolysaccharideOthers
+Roseburia
+Oscillibacter
+BlautiaParabacteroides
+Ruminococcus
+Firmicutes
+GemmigerKlebsiella
+Anaerostipes
+EubacteriumBifidobacteriumEscherichiaPrevotellaFaecalibacteriumAlistipes
+Bacteroides
+unclassifiedOthersHaemophilusMegamonas
+Anaerostipes
+CitrobacterBlautia
+Dialister
+ParabacteroidesKlebsiella
+Mitsuokella
+Escherichia
+Phascolarctobacterium
+Bifidobacterium
+Faecalibacterium
+AlistipesPrevotellaunclassified
+Bacteroides
+Others
+Eubacterium
+Blautia
+MegasphaeraAkkermansia
+Anaerostipes
+Mitsuokella
+ParabacteroidesDialister
+Bifidobacterium
+PhascolarctobacteriumKlebsiellaFaecalibacteriumPrevotellaEscherichiaAlistipes
+unclassified
+BacteroidesOthersAnaerostipesRuminococcus
+Roseburia
+PhascolarctobacteriumKlebsiella
+Blautia
+EscherichiaFusicatenibacter
+Alistipes
+Eubacterium
+Collinsella
+Gemmiger
+Bifidobacterium
+PrevotellaFaecalibacteriumunclassified
+Bacteroides
+GlutamateOthers
+Ruminococcus
+Phascolarctobacterium
+FirmicutesBlautia
+Anaerostipes
+Collinsella
+OscillibacterKlebsiella
+Gemmiger
+PrevotellaEubacteriumAlistipesEscherichiaBifidobacteriumFaecalibacterium
+unclassified
+BacteroidesOthersLachnospiraMitsuokella
+Lactobacillus
+CoprococcusParabacteroides
+Citrobacter
+AlistipesRuminococcus
+Eubacterium
+Klebsiella
+Escherichia
+Roseburia
+Blautia
+PrevotellaunclassifiedFaecalibacterium
+Bacteroides
+Sulfate reductionOthers
+Enterobacter
+Anaerostipes
+CitrobacterDesulfovibrio
+Intestinimonas
+Ruminococcus
+ParabacteroidesRoseburia
+Eubacterium
+KlebsiellaAlistipesBlautiaEscherichiaPrevotellaunclassified
+Faecalibacterium
+BacteroidesHealthy control PD
+Fig. 4 The contributi on rate of genera to the four in ﬂammati on-related metabolic genes. The value is the mean contributi on rate in two
+Metagenomic datasets (M1 –2). Parkins on ’s disease (PD). SCFAs short-cha in fatty acids.S. Nie et al.
+5
+Published in partnership with Nanyang Technological University npj Bioﬁlms and Microbiomes (2022) 101
+inﬂammatory responses22. This process will lead to mitochondrial
+dysfuncti on, ir on accumulati on, dopamine depleti on, and neuroinﬂammati on that may further drive the development of PD36. Lipopolysaccharide can also lead to toll-like receptor (TLR)activati on, causing gut and bra in in ﬂammati on and barrier
+deﬁciency in PD. PD mouse models indicated that lipopolysaccharide can result in a loss (34%) of dopamine neurons and aheavy pro-in ﬂammatory response through glial activati on and
+increased TNF- α, IL-10, IL-6, and IL-120. Pietrucci et al.37also
+reported a high level of lipopolysaccharide synthesis in PD, which
+is consistent with the ﬁndings of this study. However, it should be
+noted that not all bacteria that produce lipopolysaccharides willpromote in ﬂammati on. Therefore, in this study, these bacteria
+which increased in PD and conta in lipopolysaccharides synthesis
+genes were thought to have the potential to promote in ﬂammati on in PD. However, it is worth noting that these bacteria can not
+be considered as “classical intestinal pro-in ﬂammatory bacteria ”,
+because there was no direct evidence to prove that they have apro-in ﬂammatory effect. Similarly, the other changed bacteria
+mentioned in this paper can not simply be considered as “classic
+inﬂammati on-associated bacteria ”, such as Lactobacillus and
+Biﬁdobacteria . As a gas neurotransmitter, H
+2S is produced by sulfate reducti on
+of certa in gut microbes (such as Desulfovibrio ), which can affect
+neuronal signaling at low concentrations and be severely toxic athigh concentrations25. High concentrations of H 2S can help to
+release mitochondrial cytochrome c in to the cytoplasm, where the
+cytochrome can then form α-synucle in free radicals, ultimately
+triggering the aggregati on of α-synuclein38. In additi on, H 2S can
+increase the level of ir on in the cytoplasm, which will further lead
+toα-synucle in aggregati on. High concentrations of H 2S also can
+inhibit intestinal motility and cause constipati on, serious centralnervous system dysfuncti on and even death
+39.H2S can reduce
+disul ﬁde bonds in the mucosal layer of the enteric epithelium,
+thereby disrupting the intestinal barrier40,41.Desulfovibrio is the
+dominant sulfate reducti on bacteria in the human gut25, also
+producing lipopolysaccharide and Fe 3O4.Desulfovibrio has the
+capacity to reduce ferric ir on to ferrous ir on by the periplasmic
+[FeFe]-hydrogenase, which is present in almost all Desulfovibrio ,
+and thus can produce Fe 3O442. Exposed Fe 3O4nanoparticles have
+been proven to stimulate α-synucle in aggregation43. Of note,
+multiple lines of evidence in this study (Figs. 3,4and 5) have
+repeatedly c on ﬁrmed that Desulfovibrio can provide sulfate
+reducti on genes and its relative abundance is signi ﬁcantly
+increased in PD which was consistent with the previous study25. Glutamate acts as an excitatory neurotransmitter, causing
+excitatory responses44. Glutamate is the richest excitatory
+neurotransmitter in the human bra in, which is 1000 times higher
+than other important excitatory neurotransmitters such asserot on in, dopamine, and norepinephrine
+45. Excessive glutamateRelative abundanceFirmicutes_APhylum
+Proteobacteria
+Desulfobacterota
+Campylobacterota
+Bacteroidota
+Verrucomicrobiota
+Actinobacteriota
+CyanobacteriaFusobacteriotaSynergistotaFirmicutesFirmicutes_BFirmicutes_C
+MAG178MAG202MAG327MAG180MAG86MAG102MAG181MAG218MAG8MAG4MAG651MAG332MAG481MAG476MAG319MAG478MAG840246
+Relative abundance (%) DatasetHealthy control
+Increased in PD
+Decreased in PDNo changePD
+M1 M2Prevotella
+Faecalibacterium
+Lachnospira
+Faecalibacterium
+Faecalibacterium
+Roseburia
+Akkermansia
+Bifidobacterium
+Bifidobacterium
+Streptococcus
+Desulfovibrio
+Prevotella
+Prevotella
+Desulfovibrio
+Lachnospira
+Lactobacillus
+Desulfovibrioa
+b
+Fig. 5 Metagenome-assembled genomes analysis. a The maximum-likelihood phylogenetic tree of the 654 metagenome-assembled
+genomes (MAGs). The tree was based on the 120 bacterial (122 archaeal) concatenated ribosomal proteins, colored by phyla. Bootstrap valueswere calculated based on 1000 replicates, and the value higher than 80% were marked in yellow. bThe 17 MAGs with signi ﬁcant differences
+between Parkins on ’s disease (PD) and healthy groups in at least one Metagenomic dataset (M1 –2). The error bar represents the standard error
+of the mean relative abundance in each bar plot. S. Nie et al.
+6
+npj Bioﬁlms and Microbiomes (2022) 101 Published in partnership with Nanyang Technological University
+induces overstimulati on of glutamate receptors and increases
+intracellular Na+and Ca2+concentrations, which can directly lead
+to neuronal damage and cell death. In ﬂammati on is known to
+induce glutamate excitotoxicity, and a high level of glutamate willcause elevated harmful amino acid metabolite (phenylacetylglu-tamine) that further exacerbate in ﬂammati on
+46. For these reasons,
+glutamate synthesis was de ﬁned as a potential pro-in ﬂammatory
+pathway in the present study. However, this does not imply thatglutamate is a formal in ﬂammatory factor. The combinati on of a mucus layer composed of mucins with
+the gut microbiota is considered as a gut bio ﬁlm. The gut bio ﬁlm
+can prevent intestinal damage, thereby preventing intestinalpermeability. Decreased Blautia ,Roseburia, and Faecalibacterium
+in this study (Fig. 3and Supplementary Fig. 3) are commensal
+bacteria involved in gut bio ﬁlm
+24. Increased Akkermansia (Figs. 3
+and 5) which has been reported47may lead to intestinal
+permeability, as this genus requires mucus for energy, leading to bio ﬁlm disrupti on. Defects in the gut barrier increase the risk
+of systemic exposure to in ﬂammatory microbial products such as
+lipopolysaccharide
+18. In additi on, increased lipopolysaccharide
+and decreased lipopolysaccharide-binding prote in weredetected in the blood, supporting the existence of a defect inthe intestinal barrier
+48. Growing research supported in ﬂammati on as a hallmark of
+PD49,50. Raised numerous in ﬂammatory molecules in the bra in and
+blood were founded in PD patients1,49. Excess in ﬂammatory
+microbial products (such as lipopolysaccharides) may causedamage to the intestinal barrier, further leading to systemicinﬂammati on
+51. Compared with healthy controls, PD patients had
+higher levels of zonul in and alpha-1-antitryps in, markers ofintestinal permeability. Researchers found that the longer thecourse of PD, the less anti-in ﬂammatory bacteria and morepathogenic bacteria
+20. High-level intestinal in ﬂammati on can
+activate glial cells and enteric neurons, and lead to α-synucle in
+misfolding and aggregation31. Based on the above analysis, we proposed a potential model to
+elucidate how in ﬂammati on contributes to PD (Fig. 7). In the gut
+of PD patients, the changed bacteria may lead to a decrease ofanti-in ﬂammatory factors (such as SCFAs) and an increase of proinﬂammatory factors (such as lipopolysaccharide, H
+2S and
+glutamate), causing intestinal in ﬂammati on and intestinal barrier
+damage. Intestinal barrier defect induces leakage of the micro-biota and its metabolites (such as lipopolysaccharide, H
+2S and
+glutamate) in to the body, prompting the producti on of in ﬂammatory cytokines and pathological α-synucle in, further causing
+blood-bra in barrier de ﬁciency. These microorganisms and their
+metabolites can cross the blood-bra in barrier through the humoralsystem, resulting in microglia and astrocytes activati on and brainneuro in ﬂammati on
+9. Pathologic α-synucle in may be transmitted
+to the bra in through the vagus nerve or other pathways14,15,47. These in ﬂammatory factors, pathological α-synucle in, and microbial metabolites lead to the dysfuncti on and even death ofdopaminergic neurons, eventually causing PD. In conclusi on, we presented the largest-to-date meta-analysis of
+the microbial community in the gut of PD, including 16S rRNAgene and shotgun metagenomic data simultaneously. The results
+showed that potential pro-in ﬂammatory bacteria and genes in PD
+were signi ﬁcantly increased, while potential anti-in ﬂammatory
+bacteria and genes were signi ﬁcantly reduced. These changes may
+result in decreased levels of SFCAs, which may have anti-inﬂammatory effects, and increased levels of lipopolysaccharides,
+H
+2S and glutamate, which may have pro-in ﬂammatory effects. Furthermore, RF models can predict PD with high accuracy based on 11 genera (>80%) or 6 genes (>90%) associated withTrue positive rate
+0.00.20.40.60.81.00.00.20.40.60.81.0LR: 0.7280.666
+SVM: 0.8070.722
+RF: 0.9980.979AUC Accuracy
+AUC Accuracy0.00.20.40.60.81.00.00.20.40.60.81.0
+LR: 0.9020.822
+SVM: 0.8820.809
+RF: 0.9990.996AUC Accuracy
+False positive rateTrue positive rateab
+cd
+0.00.20.40.60.81.00.00.20.40.60.81.0Tra in 1.0001.000
+Test 0.8690.807 AUC Accuracy
+Tra in 1.0001.000
+Test 0.8890.917
+False positive rate0.00.20.40.60.81.00.00.20.40.60.81.0
+Fig. 6 The predicti on models constructed by machine learning. The receiver operating characteristic (ROC) curve of models was calculated
+based on 32 genera ( a) and 63 genes ( b) with three different methods (i.e., logistic regressi on (LR), support vector machines (SVM), and
+random forests (RF)). The performance of the optimal model using 11 genera ( c) or 6 genes ( d) on training and test sets.S. Nie et al.
+7
+Published in partnership with Nanyang Technological University npj Bioﬁlms and Microbiomes (2022) 101
+inﬂammati on. Finally, we proposed a potential mechanism to
+clarify how in ﬂammati on contributes to PD. We believe that
+inﬂammati on may be a future therapeutic target for PD. METHODS
+Data collecti on
+After quality control (for details, see below), metadata related to PD
+from 7 countries was collected from 11 studies with 226916S rRNA
+gene amplic on samples (1373 PD and 896 healthy controls) and236 shotgun sequencing metagenomic samples (122 PD and 114
+healthy controls) by searching the keywords “Parkins on ”and
+“microbes ”in the National Center for Bi otechnology Informati on
+(NCBI) SRA database and Google Scholar (Fig. 1). Raw data in this
+study were obtained from two open-access databases: The EuropeanNucleotide Archive and NCBI SRA d atabase. Details of metadata are
+provided in Supplementary Table 1, such as BioProject number,
+country, database, primers, sequen cing platform, etc. For the nine 16S
+rRNA gene studies, four different p rimer pairs (515F:806R; 314F:806 R;
+520F:907R; and 341F:785R) were identi ﬁed from the metadata, using
+the V3-V4, V4, and V4-V5 regions to produce amplicons. However,
+only four of the nine 16S rRNA gene studies we collected provided
+some confounding factors. Therefore, this study did not control forconfounders in our subsequent analysis.
+16S rRNA gene data processing
+According to previous research
+52,53, adapter, barcodes, and lowquality reads (quality score below 20) were screened using Cutadpt
+v3.454and paired-end reads were joined using VSEARCH v2.755.T oavoid the interference caused by di fferent sequencing regions, the V4
+regi on of all 16S rRNA gene data was extracted using Cutadpt v3.4
+with the primer set 520F-785R. Reads <150 bp or samples with fewer
+than 10,000 reads were removed before OTU clustering. After qualitycontrol, all reads were mapped to Greengenes database 13.8 with
+97% identity using VSEARCH v2.7 to create the OTU table and assign
+taxonomy to reference sequences based on the taxonomic informati on in the Greengenes database
+52. The Greengenes database is
+comprised of full-length sequences which can further reduce thebiased result from different 16 S rRNA gene regions. The OTUs that
+only appeared in less than one-tenth of all samples were deleted to
+address PCR biases. Shotgun data processing
+The quality control process of shotgun data was the same as
+above. Besides, human reads were removed using KneadData
+software ( https://huttenhower.sph.harvard.edu/kneaddata ) with
+the default parameters. Functional pro ﬁling was performed with
+HUMANn329using clean reads with default settings based on the
+UniRef90 database. The associations between genes and microorganisms were obtained from the result of HUMANn3. MEGAHIT v1.2.9 was used to assemble the clean reads in to
+contigs with the parameters (--m in-contig-len 500, --presets metasensitive)56. Contigs larger than 1500 bp were automated binned
+by MetaWRAP v1.3.2 (Binning module) with the parameters
+(--metabat2 --maxbin2 --concoct) to MAGs57. dRep v1.4.358was
+used to evaluate the completeness and contaminati on of MAGs. MAGs were ﬁrst dereplicated using dRep v1.4.3 with the
+parameters (-comp 80 -c on 5), and only high-quality MAGs
+Fig. 7 The potential pathogenesis of Parkins on ’s disease based on in ﬂammati on. Changes in bacterial abundance may lead to decreased
+anti-in ﬂammatory substances, such as short-cha in fatty acids (SCFAs), and increased pro-in ﬂammatory substances (Lipopolysaccharide,
+Glutamate, H 2S), resulting in the accumulati on of pathological α-synucle in ( α-syn), increased in ﬂammatory cytokines, intestinal in ﬂammati on
+and intestinal barrier defects. These substances may reach the bra in through the vagus nerve or humoral system, and may eventually causeParkins on ’s disease (PD). S. Nie et al.
+8
+npj Bioﬁlms and Microbiomes (2022) 101 Published in partnership with Nanyang Technological University
+(completeness > 80% and contaminati on < 5%) were selected for
+further analysis. Open reading frames were predicted from MAGs
+using Prodigal v2.6.3 with default parameters59, and genes were
+assigned to the UniRef90 database for functional annotati on usingDiamond v2.0.660with an e-value cutoff of 10−5. The taxonomic
+classi ﬁcations of MAGs were inferred using GTDB-Tk v1.561with
+default parameters. The Maximum-likelihood phylogenetic tree
+was generated using the IQ-TREE v1.6.1262based on the 120
+bacterial (122 archaeal) concatenated ribosomal proteinsextracted by GTDB-Tk v1.5 and visualized using Evolview363. Bootstrap values were calculated based on 1000 replicates. Statistical analysis
+Group differences in taxonomy and gene pro ﬁle were analyzed
+using the Wilcox on rank-sum test. In this study, the results of allmultiple comparisons with p< 0.05 were considered statistically
+signi ﬁcant, using the Benjamini-Hochberg (BH) method for p-value
+correcti on. The correlations among OTUs were calculated using R
+based on Spearman ’s rank correlati on ( r> 0.7 and p< 0.05). The
+OTUs that only appeared in less than one-tenth of all samples
+were removed before the calculati on of correlations. Cooccurrence networks were established using Gephi v0.9.264. PCoA
+was performed using the R package “vegan ”based on the BrayCurtis distance and analysis of similarities (ANOSIM) was used to
+determine whether the difference is signi ﬁcant after PCoA. Model building based on machine-learning
+To better distinguish PD patients from healthy controls, three wellestablished machine-learning algorithms (i.e., LR, SVM, and RF52)
+were performed using tenfold cross-validati on by R to constructmodels using the abundances of genus or genes. In the process of
+model constructi on, the combined amplic on (A1 –9) or metagenomic (M1 –2) data were ﬁrst divided in to ten parts. Then nine
+parts (training set) were randomly selected and used for modelconstructi on, and then the remaining independent part (test set)
+was used for model validati on. After that, the ROC curve and AUC
+were used to evaluate the model performance. The importance ofeach feature in the model was assessed by the R package“randomForest ”. Then, the features were sorted by importance,
+and different numbers of features were selected for modeling to
+determine the most concise model. The detailed code anddocumentati on for model building are available on GitHub
+(https://github.com/Yuange-lab/Shiqing-Nie ). Reporting summary
+Further informati on on research design is available in the Nature
+Research Reporting Summary linked to this article. DATA AVAILABILITY
+654 MAGs have been deposited in to the China National GeneBank DataBase
+(CNGBdb) with accessi on number CNP0002780. CODE AVAILABILITY
+The detailed code and documentati on for model building are available on GitHub(https://github.com/Yuange-lab/Shiqing-Nie ). Received: 15 June 2022; Accepted: 12 December 2022;
+REFERENCES
+1. Armstrong, M. J. & Okun, M. S. Diagnosis and treatment of Parkins on disease: a
+review. Jama-J. Am. Med Assoc. 323, 548 –560 (2020).2. Lubomski, M. et al. Parkins on ’s disease and the gastrointestinal microbiome. J. Neurol. 267, 2507 –2523 (2020).
+3. Adams-Carr, K. L. et al. Constipati on preceding Parkins on ’s disease: a systematic
+review and meta-analysis. J. Neurol. Neurosur Ps. 87, 710 –716 (2016).
+4. Tremlett, H., Bauer, K. C., Appel-Cresswell, S., Finlay, B. B. & Waubant, E. The gut
+microbiome in human neurological disease: A review. Ann. Neurol. 81, 369 –382
+(2017).
+5. Yan, Y. P. et al. Gut microbiota and metabolites of alpha-synucle in transgenic
+monkey models with early stage of Parkins on ’s disease. Npj Bio ﬁlms Microbiol .7,
+69 (2021).
+6. Lubomski, M. et al. Parkins on ’s disease and the gastrointestinal microbiome:
+clinicopathological correlations and controversies. J. Neurol. Neurosur Ps .90,e 7
+(2019).
+7. Stanislawski M. A., Dabelea D., Lange L. A., Wagner B. D. & Lozupone C. A. Gut
+microbiota phenotypes of obesity. Npj Bio ﬁlms Microbiol .5, 18 (2019).
+8. Nichols on, J. K. et al. Host-gut microbiota metabolic interactions. Science 336,
+1262 –1267 (2012).
+9. Samps on, T. R. et al. Gut microbiota regulate motor de ﬁcits and neuroinﬂammati on in a model of Parkins on ’s disease. Cell167, 1469 –1480 (2016).
+10. Yang X. D., Qian Y. W., Xu S. Q., Song Y. Y. & Xiao Q. Longitudinal analysis of fecal
+microbiome and pathologic processes in a rotenone induced mice model ofParkins on ’s disease. Front. Aging Neurosci .9, 441 (2018).
+11. Travagli, R. A., Browning, K. N. & Camilleri, M. Parkins on disease and the gut: new
+insights in to pathogenesis and clinical relevance. Nat. Rev. Gastro Hepat. 17,
+673 –685 (2020).
+12. Braak, H., Rub, U., Gai, W. P. & Del Tredici K. Idiopathic Parkins on ’s disease:
+possible routes by which vulnerable neuronal types may be subject to neu-roinvasi on by an unknown pathogen. J. Neural Transm.
+110, 517 –536 (2003).
+13. Barrenschee, M. et al. Distinct pattern of enteric phospho-alpha-synucle in
+aggregates and gene expressi on pro ﬁles in patients with Parkins on ’s disease. Acta Neuropathol. Com .5, 1 (2017).
+14. Zheng, W. X. et al. Regulati on of immune-driven pathogenesis in Parkins on ’s
+disease by gut microbiota. Bra in Behav. Immun. 87, 890 –897 (2020).
+15. Svenss on, E. et al. Vagotomy and subsequent risk of Parkins on ’s disease. Ann. Neurol. 78, 522 –529 (2015).
+16. Luk, K. C. et al. Pathological alpha-synucle in transmissi on initiates Parkins on-like
+neurodegenerati on in nontransgenic mice. Science 338, 949 –953 (2012).
+17. Hijaz, B. A. & Volpicelli-Daley, L. A. Initiati on and propagati on of alpha-synucle in
+aggregati on in the nervous system. Mol. Neurodegener. 15, 19 (2020).
+18. Aho, V. T. E. et al. Relationships of gut microbiota, short-cha in fatty acids, in ﬂammati on, and the gut barrier in Parkins on ’sd i s e a s e . Mol. Neurodegener .16, 6 (2021).
+19. Romano, S. et al. Meta-analysis of the Parkins on ’s disease gut microbiome suggests alterations linked to intestinal in ﬂammati on. Npj Parkinsons Dis .7, 27 (2021).
+20. Chen, Z. J. et al. Associati on of Parkins on ’s disease with microbes and microbiological therapy. Front. Cell Infect. Microbiol .11, 619354 (2021).
+21. Li, Z. et al. Oral, nasal, and gut microbiota in Parkins on ’s disease. Neuroscience
+480,65 –78 (2022).
+22. Haikal, C., Chen, Q. Q. & Li, J. Y. Microbiome changes: an indicator of Parkins on ’s
+disease? Transl. Neurodegener .8, 38 (2019).
+23. Wallen, Z. D. et al. Characterizing dysbiosis of gut microbiome in pd: evidence for
+overabundance of opportunistic pathogens. Npj Parkinsons Dis .6, 11 (2020).
+24. Lorente-Pic on, M. & Laguna, A. New avenues for Parkins on ’s disease therapeutics:
+disease-modifying strategies based on the gut microbiota. Biomolecules 11, 433
+(2021).
+25. Murros, K. E., Huynh, V. A., Takala, T. M. & Saris, P. E. J. Desulfovibrio bacteria are
+associated with Parkins on ’s disease. Front. Cell Infect. Microbiol .11, 652617 (2021).
+26. Heintz-Buschart, A. et al. The nasal and gut microbiome in Parkins on ’s disease
+and idiopathic rapid eye movement sleep behavior disorder. Mov. Disord. 33,
+88–98 (2018).
+27. Tansey, M. G. et al. In ﬂammati on and immune dysfuncti on in Parkins on disease. Nat Rev Immunol .22, 657 –673 (2022).
+28. Caspi, R. et al. The metacyc database of metabolic pathways and enzymes - a
+2019 update. Nucleic Acids Res. 48, D445 –D453 (2020).
+29. Beghini, F. et al. Integrating taxonomic, functional, and stra in-level pro ﬁling of
+diverse microbial communities with biobakery 3. Elife10, e65088 (2021).
+30. Tolosa, E., Garrido, A., Scholz, S. W. & Poewe, W. Challenges in the diagnosis of
+Parkins on ’s disease. Lancet Neurol. 20, 385 –397 (2021).
+31. Zheng, S. Y. et al. Potential roles of gut microbiota and microbial metabolites in
+Parkins on ’s disease. Ageing Res. Rev .69, 101347 (2021).
+32. Nishiwaki, H. et al. Meta-analysis of gut dysbiosis in Parkins on ’s disease. Mov. Disord. 35, 1626 –1635 (2020).
+33. Koh, A., De Vadder, F., Kovatcheva-Datchary, P. & Backhed, F. From dietary ﬁber to
+host physiology: short-cha in fatty acids as key bacterial metabolites. Cell165,
+1332 –1345 (2016).S. Nie et al.
+9
+Published in partnership with Nanyang Technological University npj Bioﬁlms and Microbiomes (2022) 10134. Unger, M. M. et al. Short cha in fatty acids and gut microbiota differ between
+patients with Parkins on ’s disease and age-matched controls. Parkinsonism Relat. D.32,66 –72 (2016).
+35. Toh, T. S. et al. Gut microbiome in Parkins on ’s disease: new insights from metaanalysis. Parkinsonism Relat. D. 94,1–9 (2022).
+36. Chu, C. Q., Yu, L. L., Chen, W., Tian, F. W. & Zhai, Q. X. Dietary patterns affect
+Parkins on ’s disease via the microbiota-gut-bra in axis. Trends Food Sci. Tech. 116,
+90–101 (2021).
+37. Pietrucci, D. et al. Dysbiosis of gut microbiota in a selected populati on of Parkins on ’s patients. Parkinsonism Relat. D. 65, 124 –130 (2019).
+38. Kumar, A., Ganini, D. & Mas on, R. P. Role of cytochrome c in alpha-synucle in
+radical formati on: Implications of alpha-synucle in in neuronal death in maneb-and paraquat-induced model of Parkins on ’s disease. Mol. Neurodegener. 11,70
+(2016).
+39. Haouzi, P., Sonobe, T. & Judenherc-Haouzi, A. Hydrogen sul ﬁde intoxicati on
+induced bra in injury and methylene blue. Neurobiol. Dis .133, 104474 (2020).
+40. Mao, L. W. et al. Cross-sectional study on the gut microbiome of Parkins on ’s
+disease patients in central China. Front. Microbiol .12, 728479 (2021).
+41. Ijssennagger, N., van der Meer, R. & van Mil, S. W. C. Sul ﬁde as a mucus barrierbreaker in in ﬂammatory bowel disease? Trends Mol. Med. 22, 190 –199 (2016).
+42. Pereira, I. A. C. et al. A comparative genomic analysis of energy metabolism in
+sulfate reducing bacteria and archaea. Front. Microbiol .2, 69 (2011).
+43. Murros, K. et al. Magnetic nanoparticles in human cervical sk in. Front. MedLausanne .6, 123 (2019).
+44. Reiner, A. & Levitz, J. Glutamatergic signaling in the central nervous system:
+Ionotropic and metabotropic receptors in concert. Neur on 98, 1080 –1098 (2018).
+45. Wang, J., Wang, F. S., Mai, D. M. & Qu, S. G. Molecular mechanisms of glutamate
+toxicity in Parkins on ’s disease. Front. Neurosci-Switz .14, 585584 (2020).
+46. Cirstea, M. S. et al. Microbiota compositi on and metabolism are associated with
+gut functi on in Parkins on ’s disease. Mov. Disord. 35, 1208 –1217 (2020).
+47. Yemula, N., Dietrich, C., Dostal, V. & Hornberger, M. Parkins on ’s disease and the
+gut: Symptoms, nutriti on, and microbiota. J. Parkins on Dis. 11, 1491 –1505 (2021).
+48. de Waal, G. M. et al. Correlative light-electr on microscopy detects lipopolysaccharide and its associati on with ﬁbrinﬁbres in Parkins on ’s disease, alzheimer ’s
+disease and type 2 diabetes mellitus. Sci Rep-Uk .8, 16798 (2018).
+49. Lin, C. H. et al. Altered gut microbiota and in ﬂammatory cytokine responses in
+patients with Parkins on ’s disease. J. Neuro in ﬂamm .16, 129 (2019).
+50. Houser, M. C. & Tansey, M. G. The gut-bra in axis: Is intestinal in ﬂammati on a silent
+driver of Parkins on ’s disease pathogenesis? Npj Parkinsons Dis .3, 3 (2017).
+51. Brown, G. C. The endotox in hypothesis of neurodegenerati on. J. Neuro in ﬂamm .
+16, 180 (2019).
+52. Yuan, J. et al. Predicting disease occurrence with high accuracy based on soil
+macroecological patterns of fusarium wilt. Isme J. 14, 2936 –2950 (2020).
+53. Lin, T. Y., Wu, P. H., Lin, Y. T. & Hung, S. C. Gut dysbiosis and mortality in
+hemodialysis patients. Npj Bio ﬁlms Microbiol .7, 20 (2021).
+54. Mart in, M. Cutadapt removes adapter sequences from high-throughput
+sequencing reads. EMBnetjournal 17, 3 (2011).
+55. Rognes, T., Flouri, T., Nichols, B., Quince, C. & Mahe, F. Vsearch: a versatile open
+source tool for metagenomics. Peerj .4, e2584 (2016).
+56. Li, D. H., Liu, C. M., Luo, R. B., Sadakane, K. & Lam, T. W. Megahit: An ultra-fast
+single-node soluti on for large and complex metagenomics assembly via succinctde bruijn graph. Bioinformatics 31, 1674 –1676 (2015).
+57. Uritskiy, G. V., DiRuggiero, J. & Taylor, J. Metawrap-a ﬂexible pipeline for genomeresolved metagenomic data analysis. Microbiome 6, 158 (2018).
+58. Olm, M. R., Brown, C. T., Brooks, B. & Ban ﬁeld, J. F. Drep: A tool for fast and
+accurate genomic comparisons that enables improved genome recovery from
+metagenomes through de-replicati on. Isme J. 11, 2864 –2868 (2017).
+59. Hyatt, D. et al. Prodigal: prokaryotic gene recogniti on and translati on initiati on
+site identi ﬁcati on. BMC Bioinformatics 11, 119 (2010).60. Buch ﬁnk, B., Xie, C. & Hus on, D. H. Fast and sensitive prote in alignment using
+diamond. Nat. Methods 12,59 –60 (2015).
+61. Parks, D. H. et al. A standardized bacterial taxonomy based on genome phylogeny substantially revises the tree of life. Nat. Biotechnol. 36, 996 –1004 (2018).
+62. Chernomor, O., v on Haeseler, A. & Minh, B. Q. Terrace aware data structure for
+phylogenomic inference from supermatrices. Syst. Biol. 65, 997 –1008 (2016).
+63. Subramanian, B., Gao, S. H., Lercher, M. J., Hu, S. N. & Chen, W. H. Evolview v3: A
+webserver for visualizati on, annotati on, and management of phylogenetic trees.Nucleic Acids Res. 47, W270 –W275 (2019).
+64. Bastian, M., Heymann, S. & Jacomy, M. Gephi: An open source software for
+exploring and manipulating networks. ICWSM. 361 –362 (2009). ACKNOWLEDGEMENTS
+This work was supported by the National Natural Science Foundati on of China
+(42177274, 31961133025), and State Key Laboratory of Urban and Regional Ecology(SKLURE2022-1-3). AUTHOR CONTRIBUTIONS
+S.N. and Y.G. designed the research and wrote the manuscript. S.N. analyzed the data.J.W., Y.D., and Z.Y. provided advice on data analysis and manuscript writing. Y.G.supervised the project. All authors revised the manuscript and approved the ﬁnal
+manuscript. COMPETING INTERESTS
+The authors declare no competing interests. ADDITIONAL INFORMATION
+Supplementary informati on The online versi on contains supplementary material
+available at https://doi.org/10.1038/s41522-022-00367-z . Correspondence and requests for materials should be addressed to Yuan Ge. Reprints and permissi on informati on is available at http://www.nature.com/
+reprints
+Publisher ’s note Springer Nature remains neutral with regard to jurisdictional claims
+in published maps and institutional af ﬁliations. Open Access This article is licensed under a Creative Commons
+Attributi on 4.0 International License, which permits use, sharing,
+adaptati on, distributi on and reproducti on in any medium or format, as long as you giveappropriate credit to the original author(s) and the source, provide a link to the CreativeCommons license, and indicate if changes were made. The images or other third partymaterial in this article are included in the article ’s Creative Commons license, unless
+indicated otherwise in a credit line to the material. If material is not included in the
+article ’s Creative Commons license and your intended use is not permitted by statutory
+regulati on or exceeds the permitted use, you will need to obta in permissi on directlyfrom the copyright holder. To view a copy of this license, visit http://
+creativecommons.org/licenses/by/4.0/ .
+© The Author(s) 2022
+S. Nie et al.
+10
+npj Bioﬁlms and Microbiomes (2022) 101 Published in partnership with Nanyang Technological University

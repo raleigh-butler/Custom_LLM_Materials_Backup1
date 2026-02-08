@@ -1,0 +1,133 @@
+{
+  "document_metadata": {
+    "source_file": "Summary_Romano_33692356_16S_InteractivePlotStats.txt",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_InteractivePlotStats.txt",
+    "document_id": "Summary_Romano_33692356_16S_InteractivePlotStats",
+    "content_type": "summary",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "InteractivePlotStats",
+    "file_extension": ".txt",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "Summaries"
+    ],
+    "parent_directory": "Summaries",
+    "collection_type": "Summaries",
+    "project_phase": null,
+    "data_category": "Analysis Summaries",
+    "organization_level": null,
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 410,
+    "total_words": 51,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:05.317980"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Interactive Ranking Scatterplot Statistics                                               Overall Dataset (ranks 1-700): Total biomarkers: 486 Spearman ρ: 0.678 (p   8.98e-67) Pearson r: 0.656 By Consistency Category: All Three Datasets: 429 biomarkers Spearman ρ: 0.620 (p   6.69e-47) Pearson r: 0.563 Two Datasets: 57 biomarkers Spearman ρ: 0.550 (p   9.28e-06) Pearson r: 0.",
+      "char_count": 376,
+      "word_count": 47,
+      "start_pos": 0,
+      "end_pos": 376,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "Summary_Romano_33692356_16S_InteractivePlotStats.txt",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_InteractivePlotStats.txt",
+      "document_id": "Summary_Romano_33692356_16S_InteractivePlotStats",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "summary",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "content_classification": {
+        "content_type": "summary",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "Summaries",
+        "project_phase": null,
+        "organization_level": null,
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "summary",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "consistency": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_SMG_Ext16S_CorrectedRankings.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_SMG_Ext16S_CorrectedRankings.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"SMG\", \"analysis_phase\": \"Ext16S_CorrectedRankings\"}",
+  "file_title": "",
+  "column_names": "Biomarker, N_Studies, Total_Samples, Avg_Effect_Size, Predominant_Direction, Traditional_Consistency, Weighted_Consistency, Combined_P_Value, Impact_Score, Weighted_Robustness, Studies, Rank",
+  "row_names": "g__Actinobacteria, g__Hungatella, g__Prevotella, g__Methanobrevibacter, g__Haemophilus, g__Faecalicatena, g__Alloscardovia, g__Micrococcales, g__Bifidobacterium, g__Collinsella",
+  "data_dimensions": "89 rows x 12 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Robustness, Impact Score, Effect Size",
+  "study_reference": "MultiStudy"
+}

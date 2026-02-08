@@ -1,0 +1,131 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_TestSave.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_TestSave.tsv",
+    "document_id": "TSV_MultiStudy_TestSave",
+    "content_type": "unknown",
+    "study_authors": [
+      "unknown"
+    ],
+    "pubmed_id": null,
+    "data_types": [
+      "unknown"
+    ],
+    "status": "unknown",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part6"
+    ],
+    "parent_directory": "Romano_part6",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part6",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 6",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 5,
+    "total_words": 1,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:37.386185"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "test",
+      "char_count": 4,
+      "word_count": 1,
+      "start_pos": 0,
+      "end_pos": 4,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_TestSave.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_TestSave.tsv",
+      "document_id": "TSV_MultiStudy_TestSave",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "unknown"
+        ],
+        "lead_author": "",
+        "content_type": "unknown",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "unknown"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "unknown",
+        "data_types": [
+          "unknown"
+        ],
+        "study_authors": [
+          "unknown"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part6",
+        "organization_level": "Analysis Phase 6",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "unknown",
+          "study_authors": [
+            "unknown"
+          ],
+          "pubmed_id": null
+        },
+        "data_sector_filters": [
+          "unknown"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {}
+      }
+    }
+  ]
+}

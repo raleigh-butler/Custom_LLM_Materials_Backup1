@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_BiomarkerImpact.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_BiomarkerImpact.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"BiomarkerImpact\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Impact_Score, Direction, N_Studies, Weighted_Consistency",
+  "row_names": "g__Ruthenibacterium, g__Alistipes, g__Akkermansia, g__Agathobacter, g__Parabacteroides, g__Alistipes_A, g__Bifidobacterium, g__Ruminococcus_D, g__Fusicatenibacter, g__CAG-83",
+  "data_dimensions": "678 rows x 5 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Impact Score, Weighted Consistency, Biomarker Analysis",
+  "study_reference": "Romano"
+}

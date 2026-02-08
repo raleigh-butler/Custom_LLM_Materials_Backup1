@@ -1,0 +1,16 @@
+{
+  "source_file": "Paper_Bedarf_28449715_SMG_Cleaned.txt",
+  "filename_info": "{\"original_filename\": \"Paper_Bedarf_28449715_SMG_Cleaned.txt\", \"file_type\": \"paper\", \"author\": \"Bedarf\", \"ncbi_id\": \"28449715\", \"data_type\": \"SMG\", \"analysis_phase\": \"\"}",
+  "title": "Functional Implications of Microbial and Viral Gut Metagenome Changes in Early Stage L-DOPA-Na\u00efve Parkinson\u2019s Disease Patients",
+  "lead_author": "Functional Implications",
+  "other_authors": "",
+  "publication_date": "",
+  "paper_summary": "**Background:** Parkinson\u2019s disease (PD) is currently understood as a protein aggregation disease affecting both the enteric and central nervous systems, potentially spreading via the vagus nerve. Gastrointestinal dysfunction often precedes or coincides with motor symptoms, suggesting that the enteric system, with its diverse microorganisms, may play a role in PD pathogenesis. Changes in the gut microbiome of L-DOPA-na\u00efve PD patients may serve as biomarkers.",
+  "key_findings": "Our results demonstrate a significantly altered microbial composition in early-stage L-DOPA-na\u00efve PD participants. Compared to earlier studies investigating microbiota in PD patients using 16S-based techniques, our methods allowed for detection of changes at the species level and a decreased virus load in PD.",
+  "methodology_types": "Machine Learning, Statistical Analysis, Microbiome Analysis",
+  "project_focus": "Parkinson Disease, Gut Microbiome, Biomarker Discovery",
+  "sample_information": "",
+  "geographic_region": "",
+  "data_type": "SMG",
+  "ncbi_id": "28449715"
+}

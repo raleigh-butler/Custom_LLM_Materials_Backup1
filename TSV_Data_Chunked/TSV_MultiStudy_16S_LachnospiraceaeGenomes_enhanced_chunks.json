@@ -1,0 +1,133 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_LachnospiraceaeGenomes.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_16S_LachnospiraceaeGenomes.tsv",
+    "document_id": "TSV_MultiStudy_16S_LachnospiraceaeGenomes",
+    "content_type": "unknown",
+    "study_authors": [
+      "unknown"
+    ],
+    "pubmed_id": null,
+    "data_types": [
+      "unknown"
+    ],
+    "status": "unknown",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part6"
+    ],
+    "parent_directory": "Romano_part6",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part6",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 6",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "roseburia"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 852,
+    "total_words": 94,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:37.061488"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "genome_id genome_name genus RepGen.100 RepGen.200 2049040.8 Roseburia sp. strain UBA10760 Roseburia 515619.6 301301.604 33043.1533 Coprococcus eutactus strain MGYG-HGUT-00231 Coprococcus 33043.1533 411474.92 411461.4 Dorea formicigenerans ATCC 27755 Dorea 411461.4 411461.4 411490.6 Anaerostipes caccae DSM 14662 Anaerostipes 245018.3 105841.11 470146.3 Coprococcus comes ATCC 27758 Coprococcus 290055.14 657313.3 511680.4 Butyrivibrio crossotus DSM 2876 Butyrivibrio 511680.4 511680.4 515622.3 Butyrivibrio proteoclasticus B316 Butyrivibrio 831.24 1410650.3 592026.3 Catonella morbi ATCC 51271 Catonella 2058294.3 592026.3 608534.3 Oribacterium sp. oral taxon 078 str. F0262 Oribacterium 608534.3 608534.3 626523.3 Shuttleworthia satelles DSM 14600 Shuttleworthia 301302.4 626523.3 718255.3 Roseburia intestinalis XB6B4 Roseburia 301302.4 166486.",
+      "char_count": 847,
+      "word_count": 94,
+      "start_pos": 0,
+      "end_pos": 847,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_LachnospiraceaeGenomes.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_16S_LachnospiraceaeGenomes.tsv",
+      "document_id": "TSV_MultiStudy_16S_LachnospiraceaeGenomes",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "unknown"
+        ],
+        "lead_author": "",
+        "content_type": "unknown",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "unknown"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "unknown",
+        "data_types": [
+          "unknown"
+        ],
+        "study_authors": [
+          "unknown"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part6",
+        "organization_level": "Analysis Phase 6",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "unknown",
+          "study_authors": [
+            "unknown"
+          ],
+          "pubmed_id": null
+        },
+        "data_sector_filters": [
+          "unknown"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {}
+      }
+    }
+  ]
+}

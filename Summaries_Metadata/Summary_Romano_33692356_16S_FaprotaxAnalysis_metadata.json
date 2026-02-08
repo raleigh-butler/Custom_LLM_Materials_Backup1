@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_FaprotaxAnalysis.md",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_FaprotaxAnalysis.md\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"FaprotaxAnalysis\"}",
+  "file_title": "# FAPROTAX Functional Analysis Report: PD vs HC",
+  "content_summary": "# FAPROTAX Functional Analysis Report: PD vs HC Analysis Date: 2025-08-08 10:38:24 ## Overview - Total functional groups analyzed: 50 - Upregulated in PD (>1.2x, effect >0.2): 0 - Downregulated in PD (<0.8x, effect <-0.2): 0",
+  "analysis_strategy": "Statistical Analysis",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "FaprotaxAnalysis"
+}

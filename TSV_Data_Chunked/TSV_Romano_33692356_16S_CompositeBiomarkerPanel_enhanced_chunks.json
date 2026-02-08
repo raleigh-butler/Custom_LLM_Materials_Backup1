@@ -1,0 +1,135 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_Romano_33692356_16S_CompositeBiomarkerPanel.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_CompositeBiomarkerPanel.tsv",
+    "document_id": "TSV_Romano_33692356_16S_CompositeBiomarkerPanel",
+    "content_type": "tsv",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "CompositeBiomarkerPanel",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part3"
+    ],
+    "parent_directory": "Romano_part3",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part3",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 3",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "bifidobacterium"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 3736,
+    "total_words": 234,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:10.463845"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Panel_Size Biomarkers LR_Multiplicative LR_Additive_Log LR_Average LR_Weighted LR_Geometric AUC_Combined_Avg AUC_Max Posterior_Prob_Mult Posterior_Prob_Geom Diagnostic_Category_Mult Diagnostic_Category_Geom Individual_LRs Individual_Effects Mean_Individual_LR Max_Individual_LR Min_Individual_LR 1 Ruthenibacterium 1.54567786 1.54567786 1.54567786 1.54567786 1.54567786 0.58176251004951 0.58176251004951 0.6071773197571825 0.6071773197571825 Weak Weak [np.float64(1.54567786)] [np.float64(0.2919)] 1.54567786 1.54567786 1.54567786 2 Ruthenibacterium, Alistipes 2.3859083446960003 2.3859083446960003 1.54463893 1.5446759754018096 1.5446385806058325 0.578983228183195 0.58176251004951 0.7046582783120835 0.6070168834106421 Moderate Weak [np.float64(1.54567786), np.float64(1.5436)] [np.float64(0.2919), np.float64(0.2718)] 1.54463893 1.54567786 1.5436 3 Ruthenibacterium, Alistipes, Parabacteroides 3.4495462847614773 3.449546284761477 1.51169262 1.5166573446910756 1.510963565625611 0.5735286702787242 0.58176251004951 0.7752579845219868 0.6017465113035807 Moderate Weak [np.float64(1.54567786), np.float64(1.5436), np.float64(1.4458)] [np.float64(0.2919), np.float64(0.2718), np.float64(0.2229)] 1.51169262 1.54567786 1.4458 4 Ruthenibacterium, Alistipes, Parabacteroides, Bifidobacterium 4.86823428620276 4.86823428620276 1.486586465 1.49362371084244 1.4853981123436657 0.5705993647339775 0.58176251004951 0.829590989175198 0.597649972037266 Moderate Minimal [np.float64(1.54567786), np.float64(1.5436), np.float64(1.4458), np.float64(1.411268)] [np.float64(0.2919), np.float64(0.2718), np.float64(0.2229), np.float64(0.22)] 1.486586465 1.54567786 1.411268 5 Ruthenibacterium, Alistipes, Parabacteroides, Bifidobacterium, CAG-83 6.903156217835514 6.903156217835514 1.472869172 1.480621608534057 1.4716669618691685 0.5682282720656792 0.58176251004951 0.8734682736318382 0.595414748254044 Strong Minimal [np.float64(1.54567786), np.float64(1.5436), np.float64(1.4458), np.float64(1.411268), np.float64(1.418)] [np.float64(0.2919), np.float64(0.2718), np.float64(0.2229), np.float64(0.22), np.float64(0.209)] 1.472869172 1.54567786 1.411268 10 Ruthenibacterium, Alistipes, Parabacteroides, Bifidobacterium, CAG-83   5 more 33.4525959395767 33.452595939576696 1.422066554 1.4326976595022625 1.4205057057347004 0.5608382906272172 0.58176251004951 0.9709746109769548 0.5868631924185165 Excellent Minimal [np.float64(1.54567786), np.float64(1.5436), np.float64(1.4458), np.float64(1.411268), np.float64(1.418), np.float64(1.3892), np.float64(1.38), np.float64(1.3788), np.float64(1.33331968), np.float64(1.375)] [np.float64(0.2919), np.float64(0.2718), np.float64(0.2229), np.float64(0.22), np.float64(0.209), np.float64(0.1946), np.float64(0.19), np.float64(0.1894), np.float64(-0.1887), np.float64(0.1875)] 1.422066554 1.54567786 1.33331968 15 Ruthenibacterium, Alistipes, Parabacteroides, Bifidobacterium, CAG-83   10 more 148.0797800570961 148.07978005709612 1.396969448 1.407774504214519 1.3954032089698418 0.5572933495096687 0.58176251004951 0.9932921822153412 0.5825337478653306 Excellent Minimal [np.float64(1.54567786), np.float64(1.5436), np.float64(1.4458), np.float64(1.411268), np.float64(1.418), np.float64(1.3892), np.float64(1.38), np.float64(1.3788), np.float64(1.33331968), np.float64(1.375), np.float64(1.3672), np.float64(1.367), np.float64(1.358), np.float64(1.29767618), np.float64(1.344)] [np.float64(0.2919), np.float64(0.2718), np.float64(0.2229), np.float64(0.22), np.float64(0.209), np.float64(0.1946), np.float64(0.19), np.float64(0.1894), np.float64(-0.1887), np.float64(0.1875), np.float64(-0.1836), np.float64(0.1835), np.float64(0.179), np.float64(0.1741), np.float64(0.172)] 1.396969448 1.54567786 1.",
+      "char_count": 3727,
+      "word_count": 232,
+      "start_pos": 0,
+      "end_pos": 3727,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_Romano_33692356_16S_CompositeBiomarkerPanel.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_CompositeBiomarkerPanel.tsv",
+      "document_id": "TSV_Romano_33692356_16S_CompositeBiomarkerPanel",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part3",
+        "organization_level": "Analysis Phase 3",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

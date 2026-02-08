@@ -1,0 +1,135 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_WS_tp_metrics_based_composite_results.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_metrics_based_composite_results.tsv",
+    "document_id": "TSV_MultiStudy_16S_WS_tp_metrics_based_composite_results",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "WS",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part3"
+    ],
+    "parent_directory": "Romano_part3",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part3",
+    "additional_info": "metrics_based_composite_results",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 3",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "lactobacillus",
+        "bifidobacterium",
+        "akkermansia",
+        "faecalibacterium",
+        "roseburia",
+        "desulfovibrio"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 21975,
+    "total_words": 1664,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:10.260130"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Combination_Name Panel_Size Biomarkers Signature_Description Total_Impact_Score Abs_Total_Impact_Score Weighted_Effect_Size Mean_Consistency Min_P_Value Theoretical_LR Post_Test_Probability Probability_Confidence Positive_Biomarkers Negative_Biomarkers Selection_Method Top_20_Impact 20 Ruthenibacterium, Alistipes, Parabacteroides, Agathobacter, Akkermansia, Anaerotruncus, Bifidobacterium, Clostridium_AQ, CAG-83, Alistipes_A, Limosilactobacillus, Lactobacillus, Copromorpha, Scatomorpha, Faecalibacterium, Dysosmobacter, Clostridium_A, Butyricimonas, Fusicatenibacter, Desulfovibrio  Ruthenibacterium,  Alistipes,  Parabacteroides,  Akkermansia,  Anaerotruncus,  Bifidobacterium,  Clostridium_AQ,  CAG-83,  Alistipes_A,  Limosilactobacillus,  Lactobacillus,  Copromorpha,  Scatomorpha,  Dysosmobacter,  Clostridium_A,  Butyricimonas,  Desulfovibrio,  Agathobacter,  Faecalibacterium,  Fusicatenibacter 4067.12 5617.08 0.1482663415867318 0.95309 0.0 15.20899997935112 0.9383058793710956 Very High Confidence 17 3 Top_15_Effect 15 Ruthenibacterium, Alistipes, Parabacteroides, Bifidobacterium, CAG-83, Akkermansia, Limosilactobacillus, Bacteroides, Agathobacter, Anaerotruncus, Faecalibacterium, Lactobacillus, Clostridium_AQ, Alistipes_A, Copromorpha  Ruthenibacterium,  Alistipes,  Parabacteroides,  Bifidobacterium,  CAG-83,  Akkermansia,  Limosilactobacillus,  Bacteroides,  Anaerotruncus,  Lactobacillus,  Clostridium_AQ,  Alistipes_A,  Copromorpha,  Agathobacter,  Faecalibacterium 3305.72 4404.92 0.1635825674473088 0.9738333333333332 0.0 8.382692571443688 0.8934207859433113 High Confidence 13 2 Top_15_Impact 15 Ruthenibacterium, Alistipes, Parabacteroides, Agathobacter, Akkermansia, Anaerotruncus, Bifidobacterium, Clostridium_AQ, CAG-83, Alistipes_A, Limosilactobacillus, Lactobacillus, Copromorpha, Scatomorpha, Faecalibacterium  Ruthenibacterium,  Alistipes,  Parabacteroides,  Akkermansia,  Anaerotruncus,  Bifidobacterium,  Clostridium_AQ,  CAG-83,  Alistipes_A,  Limosilactobacillus,  Lactobacillus,  Copromorpha,  Scatomorpha,  Agathobacter,  Faecalibacterium 3350.6099999999997 4449.8099999999995 0.1623561763311242 0.9738333333333332 0.0 8.217575664984405 0.8915116038809656 High Confidence 13 2 Bidirectional_Mix_15 15 Ruthenibacterium, Alistipes, Parabacteroides, Akkermansia, Anaerotruncus, Bifidobacterium, Clostridium_AQ, CAG-83, Alistipes_A, Agathobacter, Faecalibacterium, Fusicatenibacter, Roseburia, Ruminococcus_D, Haemophilus_D  Ruthenibacterium,  Alistipes,  Parabacteroides,  Akkermansia,  Anaerotruncus,  Bifidobacterium,  Clostridium_AQ,  CAG-83,  Alistipes_A,  Agathobacter,  Faecalibacterium,  Fusicatenibacter,  Roseburia,  Ruminococcus_D,  Haemophilus_D 1474.809999999999 4230.19 0.0992124720166233 0.93678 0.0 7.337444140737231 0.8800591664399954 High Confidence 9 6 Top_10_Effect 10 Ruthenibacterium, Alistipes, Parabacteroides, Bifidobacterium, CAG-83, Akkermansia, Limosilactobacillus, Bacteroides, Agathobacter, Anaerotruncus  Ruthenibacterium,  Alistipes,  Parabacteroides,  Bifidobacterium,  CAG-83,  Akkermansia,  Limosilactobacillus,  Bacteroides,  Anaerotruncus,  Agathobacter 2483.12 3074.6000000000004 0.1874907796136082 0.97526 0.0 4.258895436024549 0.8098460005213666 High Confidence 9 1 Top_10_Impact 10 Ruthenibacterium, Alistipes, Parabacteroides, Agathobacter, Akkermansia, Anaerotruncus, Bifidobacterium, Clostridium_AQ, CAG-83, Alistipes_A  Ruthenibacterium,  Alistipes,  Parabacteroides,  Akkermansia,  Anaerotruncus,  Bifidobacterium,  Clostridium_AQ,  CAG-83,  Alistipes_A,  Agathobacter 2556.76 3148.24 0.1852476443981399 0.96075 0.0 4.176470427784389 0.8068181758302798 High Confidence 9 1 Bidirectional_Mix_10 10 Ruthenibacterium, Alistipes, Parabacteroides, Akkermansia, Anaerotruncus, Bifidobacterium, Agathobacter, Faecalibacterium, Fusicatenibacter, Roseburia  Ruthenibacterium,  Alistipes,  Parabacteroides,  Akkermansia,  Anaerotruncus,  Bifidobacterium,  Agathobacter,  Faecalibacterium,  Fusicatenibacter,  Roseburia 1053.97 3009.37 0.1066086373559914 0.93789 0.0 3.904579268147568 0.796108912645285 Moderate Confidence 6 4 Top_10_Consistent 10 Alistipes, Parabacteroides, Akkermansia, Anaerotruncus, Clostridium_AQ, CAG-83, Limosilactobacillus, Lactobacillus, Copromorpha, Scatomorpha  Alistipes,  Parabacteroides,  Akkermansia,  Anaerotruncus,  Clostridium_AQ,  CAG-83,  Limosilactobacillus,  Lactobacillus,  Copromorpha,  Scatomorpha 2855.45 2855.45 0.2003767150536693 1.0 0.0 3.695479730587796 0.7870292158891257 Moderate Confidence 10 0 Optimal_14_1 14 Dysosmobacter, Agathobacter, CAG-83, Fusicatenibacter, Lachnoclostridium_B, Choladocola, Clostridium_AQ, Haemophilus_D, Eubacterium, Christensenella, Scatosoma, Ruminiclostridium_E, Fimivivens, Schaedlerella  Dysosmobacter,  CAG-83,  Lachnoclostridium_B,  Clostridium_AQ,  Eubacterium,  Christensenella,  Scatosoma,  Ruminiclostridium_E,  Fimivivens,  Schaedlerella,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 1131.98 2913.44 0.0509946077489153 0.9152071428571428 0.0 3.6072765497204182 0.7829520348500282 Moderate Confidence 10 4 Metrics_Optimal_14 Optimal_14_2 14 CAG-83, Ligilactobacillus, Hydrogenoanaerobacterium, Haemophilus_D, Dysosmobacter, Agathobacter, Scatosoma, Fusicatenibacter, Clostridium_AQ, Lachnoclostridium_B, Ruminiclostridium_E, Fimivivens, Eubacterium, Schaedlerella  CAG-83,  Ligilactobacillus,  Hydrogenoanaerobacterium,  Dysosmobacter,  Scatosoma,  Clostridium_AQ,  Lachnoclostridium_B,  Ruminiclostridium_E,  Fimivivens,  Eubacterium,  Schaedlerella,  Haemophilus_D,  Agathobacter,  Fusicatenibacter 1332.1 2772.1000000000004 0.0615384394502362 0.9246428571428572 0.0 3.5100453220510395 0.7782727381672455 Moderate Confidence 11 3 Metrics_Optimal_14 Optimal_13_1 13 Dysosmobacter, Agathobacter, CAG-83, Fusicatenibacter, Lachnoclostridium_B, Choladocola, Clostridium_AQ, Haemophilus_D, Eubacterium, Christensenella, Scatosoma, Ruminiclostridium_E, Fimivivens  Dysosmobacter,  CAG-83,  Lachnoclostridium_B,  Clostridium_AQ,  Eubacterium,  Christensenella,  Scatosoma,  Ruminiclostridium_E,  Fimivivens,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 970.12 2751.58 0.0466471685358957 0.9226923076923078 0.0 3.292786987362226 0.7670511015468608 Moderate Confidence 9 4 Metrics_Optimal_13 Optimal_13_2 13 Fimivivens, CAG-83, Ligilactobacillus, Haemophilus_D, Dysosmobacter, Agathobacter, Hydrogenoanaerobacterium, Fusicatenibacter, Clostridium_AQ, Lachnoclostridium_B, Ruminiclostridium_E, Schaedlerella, Eubacterium  Fimivivens,  CAG-83,  Ligilactobacillus,  Dysosmobacter,  Hydrogenoanaerobacterium,  Clostridium_AQ,  Lachnoclostridium_B,  Ruminiclostridium_E,  Schaedlerella,  Eubacterium,  Haemophilus_D,  Agathobacter,  Fusicatenibacter 1154.4 2594.4 0.056958845205057 0.918846153846154 0.0 3.196679427820958 0.7617163719080563 Moderate Confidence 10 3 Metrics_Optimal_13 Optimal_14_3 14 Fusicatenibacter, Scatosoma, Christensenella, Hydrogenoanaerobacterium, Clostridium_AQ, Ruminiclostridium_E, Lachnoclostridium_B, Choladocola, Angelakisella, Haemophilus_D, Butyricicoccus_A, Schaedlerella, Agathobacter, CAG-83  Scatosoma,  Christensenella,  Hydrogenoanaerobacterium,  Clostridium_AQ,  Ruminiclostridium_E,  Lachnoclostridium_B,  Angelakisella,  Schaedlerella,  CAG-83,  Fusicatenibacter,  Choladocola,  Haemophilus_D,  Butyricicoccus_A,  Agathobacter 627.91 2573.27 0.029179562579908 0.9266642857142856 0.0 3.096937464929608 0.7559152394782327 Moderate Confidence 9 5 Metrics_Optimal_14 Optimal_12_1 12 Dysosmobacter, Agathobacter, CAG-83, Fusicatenibacter, Lachnoclostridium_B, Choladocola, Clostridium_AQ, Haemophilus_D, Eubacterium, Christensenella, Scatosoma, Ruminiclostridium_E  Dysosmobacter,  CAG-83,  Lachnoclostridium_B,  Clostridium_AQ,  Eubacterium,  Christensenella,  Scatosoma,  Ruminiclostridium_E,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 807.18 2588.64 0.042483228258854 0.91625 0.0 3.0345449890656955 0.7521405752792024 Moderate Confidence 8 4 Metrics_Optimal_12 Optimal_12_2 12 Fimivivens, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter, Choladocola, Clostridium_AQ, Haemophilus_D, Lachnoclostridium_B, Eubacterium, Christensenella, Scatosoma  Fimivivens,  CAG-83,  Dysosmobacter,  Clostridium_AQ,  Lachnoclostridium_B,  Eubacterium,  Christensenella,  Scatosoma,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 794.47 2575.93 0.0403360867725442 0.9283416666666668 0.0 2.977397005842784 0.7485792847606102 Moderate Confidence 8 4 Metrics_Optimal_12 Optimal_12_3 12 Eubacterium, Choladocola, Christensenella, Agathobacter, CAG-83, Haemophilus_D, Schaedlerella, Clostridium_AQ, Lachnoclostridium_B, Dysosmobacter, Ruminiclostridium_E, Fimivivens  Eubacterium,  Christensenella,  CAG-83,  Schaedlerella,  Clostridium_AQ,  Lachnoclostridium_B,  Dysosmobacter,  Ruminiclostridium_E,  Fimivivens,  Choladocola,  Agathobacter,  Haemophilus_D 1179.66 2510.36 0.0649791480106438 0.9186083333333334 0.0 2.913695332162303 0.7444870090468939 Moderate Confidence 9 3 Metrics_Optimal_12 Optimal_13_3 13 Scatosoma, Schaedlerella, Clostridium_AQ, Fusicatenibacter, Hydrogenoanaerobacterium, Choladocola, Campylobacter_A, Eubacterium, Lachnoclostridium_B, CAG-83, Ruminiclostridium_E, Ligilactobacillus, Agathobacter  Scatosoma,  Schaedlerella,  Clostridium_AQ,  Hydrogenoanaerobacterium,  Eubacterium,  Lachnoclostridium_B,  CAG-83,  Ruminiclostridium_E,  Ligilactobacillus,  Fusicatenibacter,  Choladocola,  Campylobacter_A,  Agathobacter 894.9700000000003 2386.4700000000003 0.049343427740554 0.9012692307692308 0.0 2.86912418315257 0.7415435761006777 Moderate Confidence 9 4 Metrics_Optimal_13 Optimal_11_1 11 Dysosmobacter, Agathobacter, CAG-83, Fusicatenibacter, Lachnoclostridium_B, Choladocola, Clostridium_AQ, Haemophilus_D, Eubacterium, Christensenella, Scatosoma  Dysosmobacter,  CAG-83,  Lachnoclostridium_B,  Clostridium_AQ,  Eubacterium,  Christensenella,  Scatosoma,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 631.53 2412.99 0.0354428754366988 0.9218272727272728 0.0 2.746369419869688 0.733074908551121 Moderate Confidence 7 4 Metrics_Optimal_11 Optimal_11_2 11 Fimivivens, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter, Choladocola, Clostridium_AQ, Haemophilus_D, Lachnoclostridium_B, Eubacterium, Christensenella  Fimivivens,  CAG-83,  Dysosmobacter,  Clostridium_AQ,  Lachnoclostridium_B,  Eubacterium,  Christensenella,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 616.77 2398.23 0.0338108755206965 0.9218272727272728 0.0 2.716028450956216 0.7308954941551435 Moderate Confidence 7 4 Metrics_Optimal_11 Optimal_11_3 11 Campylobacter_A, Fimivivens, CAG-83, Ligilactobacillus, Dysosmobacter, Agathobacter, Haemophilus_D, Fusicatenibacter, Clostridium_AQ, Lachnoclostridium_B, Ruminiclostridium_E  Fimivivens,  CAG-83,  Ligilactobacillus,  Dysosmobacter,  Clostridium_AQ,  Lachnoclostridium_B,  Ruminiclostridium_E,  Campylobacter_A,  Agathobacter,  Haemophilus_D,  Fusicatenibacter 702.79 2250.59 0.0465064147623512 0.931009090909091 0.0 2.6769188688675967 0.7280331615508351 Moderate Confidence 7 4 Metrics_Optimal_11 Optimal_10_2 10 Fimivivens, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter, Choladocola, Clostridium_AQ, Haemophilus_D, Lachnoclostridium_B, Eubacterium  Fimivivens,  CAG-83,  Dysosmobacter,  Clostridium_AQ,  Lachnoclostridium_B,  Eubacterium,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 437.8299999999999 2219.29 0.0289175484051205 0.92352 0.0 2.5401101887453557 0.7175229168913502 Moderate Confidence 6 4 Metrics_Optimal_10 Optimal_10_1 10 Dysosmobacter, Agathobacter, CAG-83, Fusicatenibacter, Lachnoclostridium_B, Choladocola, Clostridium_AQ, Haemophilus_D, Eubacterium, Christensenella  Dysosmobacter,  CAG-83,  Lachnoclostridium_B,  Clostridium_AQ,  Eubacterium,  Christensenella,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 453.83 2235.29 0.0280530150450277 0.91401 0.0 2.507553869320149 0.7149010286779074 Moderate Confidence 6 4 Metrics_Optimal_10 Optimal_10_3 10 Fimivivens, CAG-83, Ligilactobacillus, Haemophilus_D, Dysosmobacter, Agathobacter, Hydrogenoanaerobacterium, Fusicatenibacter, Clostridium_AQ, Lachnoclostridium_B  Fimivivens,  CAG-83,  Ligilactobacillus,  Dysosmobacter,  Hydrogenoanaerobacterium,  Clostridium_AQ,  Lachnoclostridium_B,  Haemophilus_D,  Agathobacter,  Fusicatenibacter 636.97 2076.97 0.040478051199584 0.94326 0.0 2.454686109411857 0.710538101486087 Moderate Confidence 7 3 Metrics_Optimal_10 Optimal_9_3 9 Fimivivens, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter, Choladocola, Clostridium_AQ, Haemophilus_D, Lachnoclostridium_B  Fimivivens,  CAG-83,  Dysosmobacter,  Clostridium_AQ,  Lachnoclostridium_B,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 257.90999999999997 2039.37 0.0221347229781746 0.9328444444444444 0.0 2.35830958486357 0.702231144946506 Moderate Confidence 5 4 Metrics_Optimal_9 Optimal_9_1 9 Dysosmobacter, Agathobacter, CAG-83, Fusicatenibacter, Lachnoclostridium_B, Choladocola, Clostridium_AQ, Haemophilus_D, Eubacterium  Dysosmobacter,  CAG-83,  Lachnoclostridium_B,  Clostridium_AQ,  Eubacterium,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 274.89000000000004 2056.35 0.0222709139981034 0.9150222222222224 0.0 2.3468152653215246 0.7012084860608728 Moderate Confidence 5 4 Metrics_Optimal_9 Optimal_9_2 9 Christensenella, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter, Choladocola, Clostridium_AQ, Haemophilus_D, Lachnoclostridium_B  Christensenella,  CAG-83,  Dysosmobacter,  Clostridium_AQ,  Lachnoclostridium_B,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 273.90999999999997 2055.37 0.0212473121627736 0.9222777777777778 0.0 2.328395438382091 0.6995549301419267 Weak Confidence 5 4 Metrics_Optimal_9 Optimal_8_2 8 Eubacterium, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter, Choladocola, Clostridium_AQ, Haemophilus_D  Eubacterium,  CAG-83,  Dysosmobacter,  Clostridium_AQ,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 90.52999999999992 1871.99 0.0158173847082516 0.9162875 0.0 2.2079799337366284 0.6882773518987669 Weak Confidence 4 4 Metrics_Optimal_8 Optimal_8_3 8 Christensenella, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter, Choladocola, Clostridium_AQ, Haemophilus_D  Christensenella,  CAG-83,  Dysosmobacter,  Clostridium_AQ,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 89.54999999999995 1871.01 0.0146895420120683 0.92445 0.0 2.1908095223278488 0.6865999073268241 Weak Confidence 4 4 Metrics_Optimal_8 Optimal_8_1 8 Dysosmobacter, Agathobacter, CAG-83, Fusicatenibacter, Lachnoclostridium_B, Choladocola, Clostridium_AQ, Haemophilus_D  Dysosmobacter,  CAG-83,  Lachnoclostridium_B,  Clostridium_AQ,  Agathobacter,  Fusicatenibacter,  Choladocola,  Haemophilus_D 94.97000000000006 1876.43 0.0142617939384895 0.92445 0.0 2.180701895925922 0.685603985308754 Weak Confidence 4 4 Metrics_Optimal_8 Top_5_Effect 5 Ruthenibacterium, Alistipes, Parabacteroides, Bifidobacterium, CAG-83  Ruthenibacterium,  Alistipes,  Parabacteroides,  Bifidobacterium,  CAG-83 1723.9699999999998 1723.9699999999998 0.2502079363329988 0.97388 0.0 2.151146276371282 0.6826551634564058 Weak Confidence 5 0 Top_5_Impact 5 Ruthenibacterium, Alistipes, Parabacteroides, Agathobacter, Akkermansia  Ruthenibacterium,  Alistipes,  Parabacteroides,  Akkermansia,  Agathobacter 1160.06 1751.54 0.1782205693275632 0.96358 0.0 2.0846905807020635 0.6758183766449587 Weak Confidence 4 1 Bidirectional_Mix_5 5 Ruthenibacterium, Alistipes, Parabacteroides, Agathobacter, Faecalibacterium  Ruthenibacterium,  Alistipes,  Parabacteroides,  Agathobacter,  Faecalibacterium 616.62 1715.8200000000002 0.121923915095989 0.96358 0.0 2.069054204553556 0.6741667193377361 Weak Confidence 3 2 Optimal_7_2 7 Eubacterium, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter, Choladocola, Clostridium_AQ  Eubacterium,  CAG-83,  Dysosmobacter,  Clostridium_AQ,  Agathobacter,  Fusicatenibacter,  Choladocola 289.4100000000001 1673.11 0.0334714167030261 0.9043285714285714 0.0 2.015809628932828 0.6684140834334231 Weak Confidence 4 3 Metrics_Optimal_7 Optimal_7_3 7 Christensenella, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter, Choladocola, Clostridium_AQ  Christensenella,  CAG-83,  Dysosmobacter,  Clostridium_AQ,  Agathobacter,  Fusicatenibacter,  Choladocola 288.43000000000006 1672.13 0.0322197771704353 0.9136571428571428 0.0 2.0003686084550996 0.6667076181299926 Weak Confidence 4 3 Metrics_Optimal_7 Optimal_7_1 7 Dysosmobacter, Agathobacter, CAG-83, Fusicatenibacter, Lachnoclostridium_B, Choladocola, Clostridium_AQ  Dysosmobacter,  CAG-83,  Lachnoclostridium_B,  Clostridium_AQ,  Agathobacter,  Fusicatenibacter,  Choladocola 293.85 1677.55 0.0316846794432356 0.9136571428571428 0.0 1.9912790145870356 0.6656948432013601 Weak Confidence 4 3 Metrics_Optimal_7 Top_5_Consistent 5 Alistipes, Parabacteroides, Akkermansia, Anaerotruncus, Clostridium_AQ  Alistipes,  Parabacteroides,  Akkermansia,  Anaerotruncus,  Clostridium_AQ 1537.89 1537.89 0.2145200580015476 1.0 0.0 1.9289979253742957 0.6585863064849353 Weak Confidence 5 0 Rut_Alistipes_Para_Bifido 4 Ruthenibacterium, Alistipes, Parabacteroides, Bifidobacterium  Ruthenibacterium,  Alistipes,  Parabacteroides,  Bifidobacterium 1454.12 1454.12 0.257855146755426 0.96735 0.0 1.8661260030684403 0.6510969863399544 Weak Confidence 4 0 Optimal_6_2 6 Eubacterium, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter, Choladocola  Eubacterium,  CAG-83,  Dysosmobacter,  Agathobacter,  Fusicatenibacter,  Choladocola 6.360000000000042 1390.06 0.0038382602189833 0.8883833333333332 1e-06 1.786887570073839 0.6411767698352091 Weak Confidence 3 3 Metrics_Optimal_6 Optimal_6_3 6 Christensenella, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter, Choladocola  Christensenella,  CAG-83,  Dysosmobacter,  Agathobacter,  Fusicatenibacter,  Choladocola 5.380000000000024 1389.08 0.0023106703717568 0.8992666666666667 0.0 1.773506679192681 0.6394456132007288 Weak Confidence 3 3 Metrics_Optimal_6 Optimal_6_1 6 Dysosmobacter, Agathobacter, CAG-83, Fusicatenibacter, Lachnoclostridium_B, Choladocola  Dysosmobacter,  CAG-83,  Lachnoclostridium_B,  Agathobacter,  Fusicatenibacter,  Choladocola 10.80000000000004 1394.5 0.0017832083183936 0.8992666666666667 0.0 1.765629812253865 0.6384187082561695 Weak Confidence 3 3 Metrics_Optimal_6 Optimal_5_2 5 Eubacterium, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter  Eubacterium,  CAG-83,  Dysosmobacter,  Agathobacter,  Fusicatenibacter 177.09000000000003 1219.33 0.0192737683809961 0.90248 1e-06 1.6655606215296404 0.6248443978639859 Weak Confidence 3 2 Metrics_Optimal_5 Optimal_5_3 5 Christensenella, Agathobacter, CAG-83, Dysosmobacter, Fusicatenibacter  Christensenella,  CAG-83,  Dysosmobacter,  Agathobacter,  Fusicatenibacter 176.11 1218.35 0.0175445298969918 0.91554 0.0 1.6532715836520917 0.6231068066452694 Weak Confidence 3 2 Metrics_Optimal_5 Optimal_5_1 5 Dysosmobacter, Agathobacter, CAG-83, Fusicatenibacter, Lachnoclostridium_B  Dysosmobacter,  CAG-83,  Lachnoclostridium_B,  Agathobacter,  Fusicatenibacter 181.53000000000003 1223.77 0.0168760110151417 0.91554 0.0 1.6460374527539887 0.6220763999545046 Weak Confidence 3 2 Metrics_Optimal_5 Rut_Alistipes_Para 3 Ruthenibacterium, Alistipes, Parabacteroides  Ruthenibacterium,  Alistipes,  Parabacteroides 1166.22 1166.22 0.2672002932551319 0.9782333333333332 0.0 1.6133814303450076 0.6173539811722072 Weak Confidence 3 0 Optimal_4_1 4 Dysosmobacter, Agathobacter, CAG-83, Fusicatenibacter  Dysosmobacter,  CAG-83,  Agathobacter,  Fusicatenibacter -2.829999999999984 1039.41 0.0042962334401246 0.9182 1e-06 1.5547358295713836 0.6085700962013856 Weak Confidence 2 2 Metrics_Optimal_4 Optimal_4_3 4 Eubacterium, Agathobacter, CAG-83, Dysosmobacter  Eubacterium,  CAG-83,  Dysosmobacter,  Agathobacter 402.47 993.95 0.0612395875044016 0.9307 1e-06 1.4959311130212076 0.5993479167822277 Minimal Confidence 3 1 Metrics_Optimal_4 Optimal_4_2 4 Lachnoclostridium_B, Agathobacter, CAG-83, Dysosmobacter  Lachnoclostridium_B,  CAG-83,  Dysosmobacter,  Agathobacter 406.91 998.39 0.0581139234167008 0.947025 0.0 1.4788331060961015 0.5965843777296916 Minimal Confidence 3 1 Metrics_Optimal_4 Rut_Alistipes 2 Ruthenibacterium, Alistipes  Ruthenibacterium,  Alistipes 855.55 855.55 0.2832867547191865 0.96735 0.0 1.3988729416684649 0.5831375715528812 Minimal Confidence 2 0 Optimal_3_1 3 Dysosmobacter, Agathobacter, CAG-83  Dysosmobacter,  CAG-83,  Agathobacter 222.55 814.0300000000001 0.0513906760193113 0.9610666666666666 1e-06 1.3988729416684649 0.5831375715528812 Minimal Confidence 2 1 Metrics_Optimal_3 Optimal_3_3 3 Christensenella, Agathobacter, CAG-83  Christensenella,  CAG-83,  Agathobacter 153.05 744.53 0.0235079070017326 0.9293666666666668 0.0 1.3377812866730334 0.5722439880493996 Minimal Confidence 2 1 Metrics_Optimal_3 Optimal_3_2 3 Lachnoclostridium_B, Agathobacter, CAG-83  Lachnoclostridium_B,  CAG-83,  Agathobacter 158.47000000000003 749.95 0.0223739182612174 0.9293666666666668 0.0 1.332233659897975 0.5712264953573538 Minimal Confidence 2 1 Metrics_Optimal_3 Optimal_2_1 2 Dysosmobacter, Agathobacter  Dysosmobacter,  Agathobacter -47.30000000000001 544.1800000000001 -0.0267652210665588 0.9416 1e-06 1.2296799015736553 0.5515051289226657 Minimal Confidence 1 1 Metrics_Optimal_2 Ruthenibacterium_Only 1 Ruthenibacterium  Ruthenibacterium 488.93 488.93 0.2919 0.9347 0.0 1.1841266618800526 0.5421510952394949 Minimal Confidence 1 0 Optimal_2_3 2 Christensenella, Agathobacter  Christensenella,  Agathobacter -116.8 474.68 -0.0819421673548495 0.89405 0.0 1.1779945049736726 0.540862018835953 Minimal Confidence 1 1 Metrics_Optimal_2 Optimal_2_2 2 Lachnoclostridium_B, Agathobacter  Lachnoclostridium_B,  Agathobacter -111.38 480.1 -0.0825230785253072 0.89405 0.0 1.1733010441388163 0.5398704644729714 Minimal Confidence 1 1 Metrics_Optimal_2",
+      "char_count": 21958,
+      "word_count": 1664,
+      "start_pos": 0,
+      "end_pos": 21958,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_WS_tp_metrics_based_composite_results.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_metrics_based_composite_results.tsv",
+      "document_id": "TSV_MultiStudy_16S_WS_tp_metrics_based_composite_results",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part3",
+        "organization_level": "Analysis Phase 3",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "impact_score": true,
+          "consistency": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

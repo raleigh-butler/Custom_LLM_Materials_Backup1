@@ -1,0 +1,146 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_Romano_33692356_16S_Top50_biomarkers_comparison.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_Top50_biomarkers_comparison.tsv",
+    "document_id": "TSV_Romano_33692356_16S_Top50_biomarkers_comparison",
+    "content_type": "tsv",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "Top50",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part4.2"
+    ],
+    "parent_directory": "Romano_part4.2",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part4.2",
+    "additional_info": "biomarkers_comparison",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 4.2",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "biomarker"
+      ],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "prevotella",
+        "desulfovibrio",
+        "faecalibacterium",
+        "lactobacillus",
+        "roseburia",
+        "akkermansia",
+        "bifidobacterium"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 5096,
+    "total_words": 725,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:15.385989"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Overall_Rank Biomarker Datasets_Count Datasets_Present Original_Rank Original_Evidence First_Half_Rank First_Half_Evidence Second_Half_Rank Second_Half_Evidence 1 Ruthenibacterium 3 Original;First_Half;Second_Half 1 519.4 1 374.5 9 287.3 2 Alistipes 3 Original;First_Half;Second_Half 2 412.2 5 253.0 6 295.1 3 Akkermansia 3 Original;First_Half;Second_Half 3 387.1 11 224.6 15 252.5 4 Alistipes_A 3 Original;First_Half;Second_Half 6 353.8 29 179.6 2 327.7 5 Bifidobacterium 3 Original;First_Half;Second_Half 7 321.8 4 256.1 19 236.1 6 Fusicatenibacter 3 Original;First_Half;Second_Half 9 294.7 26 186.8 31 200.1 7 CAG-83 3 Original;First_Half;Second_Half 10 328.8 2 317.2 12 265.6 8 Fimimonas 3 Original;First_Half;Second_Half 14 203.8 49 155.3 42 191.5 9 Scatomorpha 3 Original;First_Half;Second_Half 15 230.3 27 185.7 17 247.5 10 Cloacibacillus 3 Original;First_Half;Second_Half 16 251.1 15 207.8 48 176.9 11 Desulfovibrio 3 Original;First_Half;Second_Half 20 250.0 3 295.7 3 314.1 12 Butyricimonas 3 Original;First_Half;Second_Half 24 257.0 35 168.6 11 275.8 13 Faecalibacterium 3 Original;First_Half;Second_Half 26 257.1 17 200.8 1 334.6 14 Limiplasma 3 Original;First_Half;Second_Half 27 237.2 19 198.9 21 235.5 15 BX7 3 Original;First_Half;Second_Half 29 203.4 6 241.5 34 198.3 16 Copromorpha 3 Original;First_Half;Second_Half 31 168.0 32 176.2 4 307.1 17 Clostridium_A 3 Original;First_Half;Second_Half 32 220.0 30 178.5 28 208.5 18 Hungatella 3 Original;First_Half;Second_Half 36 160.0 21 198.0 33 198.5 19 CAG-302 3 Original;First_Half;Second_Half 39 163.6 16 203.5 47 178.1 20 Lactobacillus 3 Original;First_Half;Second_Half 40 213.4 42 159.8 40 192.1 21 NSJ-63 3 Original;First_Half;Second_Half 46 125.2 18 200.7 27 209.2 22 GCA-900199385 3 Original;First_Half;Second_Half 48 153.6 14 217.4 26 209.7 23 Agathobacter 2 Original;Second_Half 4 352.3 104.4 8 288.0 24 Parabacteroides 2 Original;Second_Half 5 378.9 137.4 14 254.6 25 Clostridium_AQ 2 Original;Second_Half 11 249.6 138.6 18 241.1 26 Anaerotruncus 2 Original;Second_Half 12 270.8 112.2 5 303.8 27 Enterocloster 2 Original;First_Half 17 233.8 38 165.1 141.5 28 Dysosmobacter 2 Original;Second_Half 18 262.2 137.2 10 278.2 29 Gabonibacter 2 Original;Second_Half 19 132.4 151.6 29 206.6 30 Fimivivens 2 Original;Second_Half 28 197.9 109.7 22 228.5 31 CAG-313 2 Original;First_Half 30 204.3 41 161.0 149.6 32 Anaerofustis 2 Original;Second_Half 33 113.9 136.0 20 235.8 33 Blautia_A 2 Original;First_Half 37 228.7 8 226.4 78.5 34 Spyradocola 2 Original;First_Half 38 207.4 13 219.3 160.8 35 CAG-41 2 Original;First_Half 41 187.7 37 165.3 55.3 36 Lachnoclostridium_B 2 Original;Second_Half 42 190.0 151.2 43 190.7 37 Agathobaculum 2 Original;First_Half 43 134.5 7 227.1 71.2 38 CAG-1427 2 Original;Second_Half 50 229.5 45.7 25 214.9 39 Christensenella 2 First_Half;Second_Half 94.2 43 159.6 7 289.7 40 Ligilactobacillus 2 First_Half;Second_Half 114.3 12 223.7 46 179.4 41 Merdibacter 2 First_Half;Second_Half 179.2 28 185.4 45 184.7 42 Pararuminococcus 2 First_Half;Second_Half 158.9 39 162.4 32 199.6 43 Parachristensenella 2 First_Half;Second_Half 109.5 40 161.6 39 192.3 44 Eubacterium 2 First_Half;Second_Half 121.4 23 195.7 38 193.6 45 Faecousia 2 First_Half;Second_Half 192.4 22 197.9 30 202.7 46 Ruminococcus_D 1 Original 8 313.3 92.5 43.6 47 Roseburia 1 Original 13 327.3 107.4 155.9 48 Limosilactobacillus 1 Original 21 197.0 149.8 156.7 49 Haemophilus_D 1 Original 22 244.6 79.8 130.8 50 Phil1 1 Original 25 230.4 120.0 119.8 51 Bilophila 1 Original 34 263.5 84.6 168.0 52 UBA1774 1 Original 35 227.7 126.6 161.7 53 Schaedlerella 1 Original 44 203.1 135.8 85.6 54 Scatosoma 1 Original 45 169.5 137.5 163.4 55 Choladocola 1 Original 47 216.4 109.9 170.1 56 Scatomonas 1 First_Half 71.4 10 224.8 145.6 57 Anaerococcus 1 First_Half 100.7 36 166.9 95.8 58 UBA1685 1 First_Half 146.1 34 172.3 142.5 59 Raoultibacter 1 First_Half 82.6 25 189.1 118.0 60 UBA4285 1 First_Half 46.5 24 191.3 95.1 61 Massilistercora 1 First_Half 123.8 20 198.8 144.5 62 GCA-900066905 1 First_Half 100.9 9 224.9 170.5 63 CAG-452 1 First_Half 62.0 44 159.5 133.1 64 QALW01 1 Second_Half 123.7 108.6 23 226.4 65 CAG-273 1 First_Half 75.9 45 158.2 121.5 66 Coprobacter 1 Second_Half 133.4 85.9 49 176.6 67 Pseudobutyricicoccus 1 Second_Half 169.5 80.5 41 191.8 68 Bariatricus 1 First_Half 210.4 31 177.8 145.4 69 Mediterraneibacter 1 Second_Half 38.0 30.9 44 187.2 70 Prevotella 1 Second_Half 115.3 121.0 13 260.4 71 Copromonas 1 Second_Half 107.5 50.5 36 194.0 72 Anaeromassilibacillus 1 Second_Half 42.1 121.6 37 193.8 73 Peptoniphilus_C 1 First_Half 63.9 50 154.9 10.5 74 Ruminococcus 1 First_Half 50.5 33 172.6 9.1 75 Weissella 1 First_Half 124.0 47 157.2 8.7 76 Limivicinus 1 First_Half 80.2 48 156.0 99.0 77 Emergencia 1 Second_Half 82.1 137.2 24 223.0 78 Actinomyces 1 Second_Half 17.6 64.8 35 196.3 79 Peptoniphilus_A 1 First_Half 131.2 46 157.6 102.6 80 Angelakisella 1 Second_Half 123.8 104.5 16 251.4 81 Slackia_A 1 Second_Half 37.0 57.0 50 175.",
+      "char_count": 4999,
+      "word_count": 725,
+      "start_pos": 0,
+      "end_pos": 4999,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_Romano_33692356_16S_Top50_biomarkers_comparison.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_Top50_biomarkers_comparison.tsv",
+      "document_id": "TSV_Romano_33692356_16S_Top50_biomarkers_comparison",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part4.2",
+        "organization_level": "Analysis Phase 4.2",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "biomarker"
+        ],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source_file": "Paper_Hertel_31722195_Clinical_Cleaned.txt",
+  "filename_info": "{\"original_filename\": \"Paper_Hertel_31722195_Clinical_Cleaned.txt\", \"file_type\": \"paper\", \"author\": \"Hertel\", \"ncbi_id\": \"31722195\", \"data_type\": \"Clinical\", \"analysis_phase\": \"\"}",
+  "title": "Integrated Analyses of Microbiome and Longitudinal Metabolome Data Reveal Microbial-Host Interactions on Sulfur Metabolism in Parkinson\u2019s Disease",
+  "lead_author": "Maik Pietzner",
+  "other_authors": "Isobel D. Stewart, Nicholas J. Wareham",
+  "publication_date": "",
+  "paper_summary": "## Highlights - Longitudinal metabolomics reveal disturbed transsulfuration in Parkinson\u2019s disease. - Metabolic modeling of gut microbiomes shows altered microbial sulfur metabolism. - Changed microbial sulfur metabolism is linked to *B. wadsworthia* and *A. muciniphila*. - Taurine-conjugated bile acids are associated with incident Parkinson\u2019s disease.",
+  "key_findings": "We obtained EDTA-plasma samples taken from the well-defined longitudinal DeNoPa cohort of initially drug-naive PD patients (n = 30) and matched healthy controls (n = 30; Table S1), each followed for four years, with samples taken every two years (Mollenhauer et al., 2013, 2016). Both groups remained comparable in basic physiological traits over time, such as BMI, basic blood indicators of kidney function, serum \u03b3-glutamyl-transferase levels, and lipid status, while PD-related traits changed over time in the PD group (Tables S1 and S2). Using a targeted metabolomic analysis, we measured 271 metabolites (Figure 1C), which were selected based on biomarkers and pathways implicated in neurodegeneration and PD (e.g., Fujita et al., 2014). Of those, 141 (52%) could be mapped onto human (Brunk et ...",
+  "methodology_types": "Statistical Analysis, Microbiome Analysis",
+  "project_focus": "Parkinson Disease, Gut Microbiome, Biomarker Discovery",
+  "sample_information": "n=1",
+  "geographic_region": "",
+  "data_type": "Clinical",
+  "ncbi_id": "31722195"
+}

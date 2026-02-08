@@ -1,0 +1,128 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios.tsv",
+    "document_id": "TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "WS",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part3"
+    ],
+    "parent_directory": "Romano_part3",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part3",
+    "additional_info": "composite_likelihood_ratios",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 3",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "bifidobacterium"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 2813,
+    "total_words": 239,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:10.151588"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Panel_Type Panel_Size Active_Panel_Size Biomarkers Best_Method Median_AUC Std_AUC Median_LR Std_LR Mean_Correlation Diagnostic_Category CV_Folds LDA_AUC LR_AUC LDA_LR LR_LR Specific_1 1 1 Ruthenibacterium LDA 0.5186333757421544 0.0224847670064728 1.0021542168251474 0.001147521665494 0.0 Minimal 5 0.5186333757421544 0.5186333757421544 1.0021542168251474 1.0021912607105312 Specific_2 2 2 Ruthenibacterium   Alistipes LDA 0.5176625427744144 0.0243536274333653 1.0014832151592867 0.004943604885496 0.1264934773115723 Minimal 5 0.5176625427744144 0.5176098973414056 1.0014832151592867 1.001471550951069 Specific_3 3 3 Ruthenibacterium   Alistipes   Parabacteroides LR 0.5393787838904975 0.0154330592557517 1.0046259773607071 0.005376256326968 0.164039530298062 Minimal 5 0.5382732297973151 0.5393787838904975 1.0045944066620898 1.0046259773607071 Specific_4 4 4 Ruthenibacterium   Alistipes   Parabacteroides   Bifidobacterium LR 0.5831008160042116 0.0229394210954436 1.084979058082748 0.0097338216912085 0.0904755361710803 Minimal 5 0.5812055804158989 0.5831008160042116 1.0789464203045256 1.084979058082748 Specific_5 5 5 Ruthenibacterium   Alistipes   Parabacteroides   Bifidobacterium   CAG-83 LR 0.5959463016583312 0.0172638557936812 1.1315993867509957 0.0132575718323351 0.0678576571879358 Minimal 5 0.5958936562253224 0.5959463016583312 1.1243494516873784 1.1315993867509957 Top_3 3 1 1-14-0-10-45-20, 12-FULL-67-14b, 13-2-20CM-66-19 LDA 0.5 0.0 1.0000000000000004 3.8459253727671276e-16 0.0 Minimal 5 0.5 0.5 1.0000000000000004 0.9999999999999996 Top_4 4 2 1-14-0-10-45-20, 12-FULL-67-14b, 13-2-20CM-66-19   1 more LDA 0.503448275862069 0.0061063957447302 1.004897334790455 0.005368702832247 -0.0014991466679269 Minimal 5 0.503448275862069 0.503448275862069 1.004897334790455 1.002351801366084 Top_5 5 3 1-14-0-10-45-20, 12-FULL-67-14b, 13-2-20CM-66-19   2 more LDA 0.5018162674387997 0.007577758553387 1.0007417404355532 0.0090629918257588 0.0250745365751073 Minimal 5 0.5018162674387997 0.5018162674387997 1.0007417404355532 0.9971223011029862 Top_10 10 7 1-14-0-10-45-20, 12-FULL-67-14b, 13-2-20CM-66-19   7 more LDA 0.4749670966043695 0.0389131712858425 0.995684304729751 0.0156639706795817 0.0185527088879609 Minimal 5 0.4749670966043695 0.4749670966043695 0.995684304729751 0.989945577413238 Top_15 15 8 1-14-0-10-45-20, 12-FULL-67-14b, 13-2-20CM-66-19   12 more LR 0.4960771840542832 0.0503222704228862 1.0059131998175035 0.0304742487889626 0.0161710647032525 Minimal 5 0.4957591178965225 0.4960771840542832 1.0094756610415736 1.0059131998175035 Top_20 20 11 1-14-0-10-45-20, 12-FULL-67-14b, 13-2-20CM-66-19   17 more LR 0.5010002632271651 0.0533329741695816 0.997135371954968 0.0331082722092131 0.0239193291165499 Minimal 5 0.4940510660700184 0.5010002632271651 1.0012980189006506 0.",
+      "char_count": 2797,
+      "word_count": 224,
+      "start_pos": 0,
+      "end_pos": 2797,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios.tsv",
+      "document_id": "TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part3",
+        "organization_level": "Analysis Phase 3",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

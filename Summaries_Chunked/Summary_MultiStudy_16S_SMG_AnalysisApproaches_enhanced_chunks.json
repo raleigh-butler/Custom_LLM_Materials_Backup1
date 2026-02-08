@@ -1,0 +1,156 @@
+{
+  "document_metadata": {
+    "source_file": "Summary_MultiStudy_16S_SMG_AnalysisApproaches.txt",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_AnalysisApproaches.txt",
+    "document_id": "Summary_MultiStudy_16S_SMG_AnalysisApproaches",
+    "content_type": "summary",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "SMG",
+    "file_extension": ".txt",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "Summaries"
+    ],
+    "parent_directory": "Summaries",
+    "collection_type": "Summaries",
+    "project_phase": null,
+    "data_category": "Analysis Summaries",
+    "organization_level": null,
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "taxa",
+        "pd",
+        "microbiome",
+        "parkinson",
+        "genera",
+        "species"
+      ],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "lachnospiraceae",
+        "akkermansia",
+        "bifidobacterium"
+      ],
+      "statistical_measures": [
+        "accuracy"
+      ],
+      "data_sectors": [
+        "metagenomics",
+        "16s rrna",
+        "shotgun metagenomics"
+      ]
+    },
+    "population": "Parkinson's disease"
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": true,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": [
+      "methods"
+    ]
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 4571,
+    "total_words": 601,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:04.894718"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "MICROBIOME ANALYSIS APPROACHES: TAXONOMIC VS FUNCTIONAL VS GENE ANALYSIS     TAXONOMIC FEATURE ANALYSIS     Definition: Identifies and quantifies \"who is there\" - the bacterial species, genera, and families present in microbiome samples. Key Characteristics: - Features represent bacterial identity (e.g., Bifidobacterium, Akkermansia, Lachnospiraceae) - Based on 16S rRNA gene sequences or shotgun metagenomics taxonomic classification - Answers: Which bacteria are present and at what abundances? - Example features: \"g__Faecalibacterium\", \"s__Akkermansia_muciniphila\" Data Types: - 16S rRNA: Genus-level resolution typically (130 features in our dataset) - Shotgun metagenomics: Species-level resolution (289 features in our dataset)     FUNCTIONAL ANALYSIS     Definition: Identifies and quantifies \"what they can do\" - the metabolic capabilities and biochemical functions encoded by the microbiome. Key Characteristics: - Features represent metabolic pathways and functional modules - Based on gene annotation to functional databases (KEGG, COG, etc.) - Answers: What metabolic processes can the microbiome perform? - Example features: \"ko00643 Styrene degradation\", \"M00001 Glycolysis core module\" Data Types: - KEGG Pathways: High-level metabolic pathways (146 features in our dataset) - KEGG Modules: Specific functional units (497 features in our dataset) - Predicted functions: Computational inference from taxonomic data (19 features)     GENE ANALYSIS     Definition: Identifies and quantifies individual genes and their expression levels in the microbiome. Key Characteristics: - Features represent specific genes or gene families - Based on direct gene sequencing, metatranscriptomics, or gene family databases - Answers: Which specific genes are present/active and at what levels? - Example features: Individual enzyme genes, antibiotic resistance genes, virulence factors Data Types: - Gene families (e.g., CAZymes, antibiotic resistance genes) - Individual gene sequences - Gene expression levels (if using metatranscriptomics)     RELATIONSHIP AND HIERARCHY     Genes   Functions   Taxa - Multiple genes contribute to a single function - Multiple functions are performed by a single taxon - Taxonomic analysis tells you WHO, functional analysis tells you WHAT, gene analysis tells you HOW     PROJECT RELEVANCE AND UTILITY     Taxonomic Analysis (Current Work - 69.2  accuracy): Benefits: - Identifies specific bacterial biomarkers for Parkinson's Disease - Clinically interpretable (doctors understand bacterial names) - Enables probiotic/prebiotic therapeutic strategies - Cross-validates findings across different sequencing methods Limitations: - Performance ceiling around 69  accuracy - Doesn't explain WHY bacteria are important - Missing mechanistic insights into disease pathways Functional Analysis (Next Priority - Higher Effect Sizes): Benefits: - Dramatic effect sizes (Module M00416: 20.36x upregulation in PD) - Mechanistic insights into gut-brain axis dysfunction - Direct therapeutic targets (restore butyrate production, reduce inflammation) - More stable biomarkers across populations - Explains HOW microbiome contributes to disease Potential: - May break 70  accuracy barrier due to larger effect sizes - Better biological interpretability than taxonomic features - More universal across different populations Gene Analysis (Future Direction): Benefits: - Highest resolution mechanistic understanding - Direct drug targets (specific enzymes, metabolic genes) - Precision medicine applications - Understanding of strain-level differences Requirements: - More complex data processing - Higher computational requirements - Requires deeper sequencing or specialized techniques     PROJECT STRATEGY IMPLICATIONS     Current Status: Completed comprehensive taxonomic analysis with 69.2  peak accuracy Next Phase: Transition to functional analysis using existing KEGG pathway/module data - Expected benefits: Higher effect sizes, better biological interpretation - Available datasets: 146 pathways, 497 modules, 19 predicted functions - Goal: Break 70  accuracy barrier through mechanistic features Future Directions: Gene-level analysis for precision therapeutic targets - Requires additional data generation or deeper analysis of existing shotgun data - Highest potential for personalized medicine applications The progression from taxonomic   functional   gene analysis represents increasing mechanistic resolution and therapeutic precision, with our project currently transitioning from the first to second phase.",
+      "char_count": 4549,
+      "word_count": 585,
+      "start_pos": 0,
+      "end_pos": 4549,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "Summary_MultiStudy_16S_SMG_AnalysisApproaches.txt",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_AnalysisApproaches.txt",
+      "document_id": "Summary_MultiStudy_16S_SMG_AnalysisApproaches",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "summary",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "content_classification": {
+        "content_type": "summary",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "Summaries",
+        "project_phase": null,
+        "organization_level": null,
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "summary",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "taxa",
+          "pd",
+          "microbiome",
+          "parkinson",
+          "genera",
+          "species"
+        ],
+        "analysis_methods": [],
+        "statistical_measures": [
+          "accuracy"
+        ],
+        "priority_terms": {
+          "effect_size": true,
+          "16s_data": true,
+          "smg_data": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

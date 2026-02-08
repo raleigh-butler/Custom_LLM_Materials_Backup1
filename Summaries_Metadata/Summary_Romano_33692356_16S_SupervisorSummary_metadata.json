@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_SupervisorSummary.txt",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_SupervisorSummary.txt\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"SupervisorSummary\"}",
+  "file_title": "MICROBIOME DATA ANALYSIS PROJECT SUMMARY",
+  "content_summary": "MICROBIOME DATA ANALYSIS PROJECT SUMMARY ========================================= Date: August 2025 Project: Parkinson's Disease Classification using Microbiome Data BACKGROUND ---------- I have been working with microbiome data from the paper \"Meta-analysis of the gut microbiome of Parkinson\u2019s disease patients suggests alterations linked to intestinal inflammation.\" This paper contains 16S data as well as SMG (WGS) data.",
+  "analysis_strategy": "Cross-study Validation, Performance Comparison, Feature Selection",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "SupervisorSummary"
+}

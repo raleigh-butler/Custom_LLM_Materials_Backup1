@@ -1,0 +1,16 @@
+{
+  "source_file": "Paper_Nie_36564391_16S_SMG_Cleaned.txt",
+  "filename_info": "{\"original_filename\": \"Paper_Nie_36564391_16S_SMG_Cleaned.txt\", \"file_type\": \"paper\", \"author\": \"Nie\", \"ncbi_id\": \"36564391\", \"data_type\": \"16S\", \"analysis_phase\": \"\"}",
+  "title": "Inflammatory Microbes and Genes as Potential Biomarkers of Parkinson\u2019s Disease",
+  "lead_author": "Inflammatory Microbes",
+  "other_authors": "",
+  "publication_date": "2269",
+  "paper_summary": "",
+  "key_findings": "This study is the largest meta-analysis of the gut microbiome in PD to date, providing an integrative analysis of 16S rRNA gene and shotgun metagenomic data on PD and a detailed exploration of how alterations in gut bacterial composition and function affect PD. There was no significant difference in bacterial alpha and beta diversity between PD patients and healthy controls. However, the co-occurrence networks showed that the co-occurrence network of PD was significantly altered. Notably, Prevotella was only present in the network of healthy controls. The relative abundances of potential anti-inflammatory bacteria were decreased, and potential pro-inflammatory bacteria were increased in PD.",
+  "methodology_types": "Meta-analysis, Random Forest, Machine Learning, Microbiome Analysis",
+  "project_focus": "Parkinson Disease, Gut Microbiome, Biomarker Discovery",
+  "sample_information": "n=2269",
+  "geographic_region": "",
+  "data_type": "16S",
+  "ncbi_id": "36564391"
+}

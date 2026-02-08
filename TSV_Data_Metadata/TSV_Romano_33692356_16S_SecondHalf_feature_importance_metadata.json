@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_SecondHalf_feature_importance.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_SecondHalf_feature_importance.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"SecondHalf_feature_importance\"}",
+  "file_title": "",
+  "column_names": "biomarker, importance",
+  "row_names": "g__Lachnoclostridium_B, g__Scatomorpha, g__Anaerofustis, g__Ruthenibacterium, g__Clostridium_AQ, g__Bifidobacterium, g__Scatomonas, g__Clostridium_A, g__Fimivivens, g__Faecalibacterium",
+  "data_dimensions": "20 rows x 2 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Biomarker Analysis",
+  "study_reference": "Romano"
+}

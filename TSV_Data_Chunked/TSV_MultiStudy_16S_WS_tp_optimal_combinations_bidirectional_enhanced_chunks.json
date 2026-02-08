@@ -1,0 +1,130 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional.tsv",
+    "document_id": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "WS",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part3"
+    ],
+    "parent_directory": "Romano_part3",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part3",
+    "additional_info": "optimal_combinations_bidirectional",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 3",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "prevotella",
+        "akkermansia",
+        "bifidobacterium"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 11616,
+    "total_words": 933,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:10.285318"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Combination_Type Panel_Size Biomarkers Best_Method Median_AUC Std_AUC Median_LR Std_LR Mean_Correlation Diagnostic_Category CV_Folds Feature_Indices Signature_Description Positive_Count Negative_Count Bidirectional_1pos_1neg 2 Scatomonas, Prevotella LR 0.6525664648591736 0.0405100234704124 1.3298881830683869 0.088500012089279 -0.1517522586967512 Minimal 5 [np.int64(652), np.int64(579)]  Scatomonas,  Prevotella 1 1 Bidirectional_1pos_1neg 2 Scatomonas, UBA4285 LDA 0.5839694656488551 0.0388020224336593 1.2138984948763665 0.0509042088324242 -0.1233055037233735 Minimal 5 [np.int64(652), np.int64(745)]  Scatomonas,  UBA4285 1 1 Bidirectional_1pos_1neg 2 Scatomonas, Agathobacter LDA 0.6579198473282443 0.0420432756130567 1.2161100005749053 0.0478225730236632 -0.0742035534567435 Minimal 5 [np.int64(652), np.int64(20)]  Scatomonas,  Agathobacter 1 1 Bidirectional_1pos_1neg 2 Scatomonas, Enterocloster LR 0.6295604106343775 0.0276417796019368 1.2573399199023785 0.0632434848988694 -0.1058902000797638 Minimal 5 [np.int64(652), np.int64(246)]  Scatomonas,  Enterocloster 1 1 Bidirectional_1pos_1neg 2 Copromorpha, Prevotella LR 0.6462753356146353 0.0521009094692452 1.309322964077688 0.0970345512877587 -0.1966025500003436 Minimal 5 [np.int64(210), np.int64(579)]  Copromorpha,  Prevotella 1 1 Bidirectional_1pos_1neg 2 Copromorpha, UBA4285 LR 0.6169688295165395 0.0498274503645747 1.20865956798986 0.0681930558974429 -0.1965283083415729 Minimal 5 [np.int64(210), np.int64(745)]  Copromorpha,  UBA4285 1 1 Bidirectional_1pos_1neg 2 Copromorpha, Agathobacter LDA 0.66793893129771 0.0350809411679593 1.2112530278972495 0.0567632587034186 -0.0491961308546381 Minimal 5 [np.int64(210), np.int64(20)]  Copromorpha,  Agathobacter 1 1 Bidirectional_1pos_1neg 2 Copromorpha, Enterocloster LR 0.6282705975256646 0.0376010906039067 1.252758568571958 0.0789804558769705 -0.128606447239575 Minimal 5 [np.int64(210), np.int64(246)]  Copromorpha,  Enterocloster 1 1 Bidirectional_1pos_1neg 2 Anaerofustis, Prevotella LR 0.6345617267702026 0.0257429038934213 1.3157278220275677 0.047517064732527 -0.1406026033361413 Minimal 5 [np.int64(42), np.int64(579)]  Anaerofustis,  Prevotella 1 1 Bidirectional_1pos_1neg 2 Anaerofustis, UBA4285 LR 0.6158290924512299 0.0382271817976024 1.315158443629029 0.0299292417351739 -0.0982942499268419 Minimal 5 [np.int64(42), np.int64(745)]  Anaerofustis,  UBA4285 1 1 Bidirectional_1pos_1neg 2 Anaerofustis, Agathobacter LDA 0.6456435904185311 0.0314794464604871 1.160322563079769 0.0521219736887653 -0.0758748290508359 Minimal 5 [np.int64(42), np.int64(20)]  Anaerofustis,  Agathobacter 1 1 Bidirectional_1pos_1neg 2 Anaerofustis, Enterocloster LDA 0.611323155216285 0.022043116936162 1.171951235271945 0.0140107506094727 -0.0928600171267621 Minimal 5 [np.int64(42), np.int64(246)]  Anaerofustis,  Enterocloster 1 1 Bidirectional_1pos_1neg 2 Bifidobacterium, Prevotella LR 0.6536456962358516 0.0432604242243371 1.2741102183202542 0.0887525748195185 -0.2446887107752735 Minimal 5 [np.int64(75), np.int64(579)]  Bifidobacterium,  Prevotella 1 1 Bidirectional_1pos_1neg 2 Bifidobacterium, UBA4285 LR 0.6024216899183996 0.0416229073913487 1.1897644608562543 0.0548295212928769 -0.1793437500556839 Minimal 5 [np.int64(75), np.int64(745)]  Bifidobacterium,  UBA4285 1 1 Bidirectional_1pos_1neg 2 Bifidobacterium, Agathobacter LDA 0.6751484308736218 0.049609403791775 1.238920553607591 0.0588374999130495 -0.0151554616351242 Minimal 5 [np.int64(75), np.int64(20)]  Bifidobacterium,  Agathobacter 1 1 Bidirectional_1pos_1neg 2 Bifidobacterium, Enterocloster LR 0.6461173993156094 0.0421155617970995 1.23875152693658 0.0703987653158697 -0.0727480191927088 Minimal 5 [np.int64(75), np.int64(246)]  Bifidobacterium,  Enterocloster 1 1 Bidirectional_1pos_1neg 2 Alistipes, Prevotella LR 0.6201105554093183 0.0235085164497986 1.1899721625794433 0.0371488192018496 -0.1553822615055818 Minimal 5 [np.int64(27), np.int64(579)]  Alistipes,  Prevotella 1 1 Bidirectional_1pos_1neg 2 Alistipes, UBA4285 LDA 0.6294529262086513 0.0265149100473804 1.22014565376227 0.0533198329057335 0.0043848538903568 Minimal 5 [np.int64(27), np.int64(745)]  Alistipes,  UBA4285 1 1 Bidirectional_1pos_1neg 2 Alistipes, Agathobacter LR 0.631060805475125 0.0265107790109011 1.1897485117642137 0.0640184471260503 -0.0135897901703092 Minimal 5 [np.int64(27), np.int64(20)]  Alistipes,  Agathobacter 1 1 Bidirectional_1pos_1neg 2 Alistipes, Enterocloster LDA 0.6268754935509345 0.0164491313607544 1.164101384167687 0.0140773084321842 -0.0737973103013536 Minimal 5 [np.int64(27), np.int64(246)]  Alistipes,  Enterocloster 1 1 Bidirectional_1pos_1neg 2 Lachnoclostridium_B, Prevotella LDA 0.6332719136614899 0.0390580679963434 1.221082083347582 0.0692312472087712 -0.1628826602128023 Minimal 5 [np.int64(386), np.int64(579)]  Lachnoclostridium_B,  Prevotella 1 1 Bidirectional_1pos_1neg 2 Lachnoclostridium_B, UBA4285 LR 0.5996607294317218 0.0397291742394085 1.180568581875418 0.0552609463062926 -0.1538380503484666 Minimal 5 [np.int64(386), np.int64(745)]  Lachnoclostridium_B,  UBA4285 1 1 Bidirectional_1pos_1neg 2 Lachnoclostridium_B, Agathobacter LDA 0.6508958863443597 0.042365015681036 1.1718830807263043 0.0493780309398357 -0.0671984661186276 Minimal 5 [np.int64(386), np.int64(20)]  Lachnoclostridium_B,  Agathobacter 1 1 Bidirectional_1pos_1neg 2 Lachnoclostridium_B, Enterocloster LR 0.610421967769296 0.0321718019091774 1.1755766005521122 0.0540710445107877 -0.0986595686931938 Minimal 5 [np.int64(386), np.int64(246)]  Lachnoclostridium_B,  Enterocloster 1 1 Bidirectional_1pos_1neg 2 Ruthenibacterium, Prevotella LR 0.6608317978415372 0.0334131142630939 1.2776368651530927 0.0581146996153166 -0.1215262154290336 Minimal 5 [np.int64(644), np.int64(579)]  Ruthenibacterium,  Prevotella 1 1 Bidirectional_1pos_1neg 2 Ruthenibacterium, UBA4285 LR 0.6492790500424088 0.0199553368368925 1.2440057768908614 0.0609740055047556 -0.0730911142081441 Minimal 5 [np.int64(644), np.int64(745)]  Ruthenibacterium,  UBA4285 1 1 Bidirectional_1pos_1neg 2 Ruthenibacterium, Agathobacter LDA 0.6860226375361937 0.0382447708201266 1.1556841892234913 0.0349156087741983 -0.0704596094382729 Minimal 5 [np.int64(644), np.int64(20)]  Ruthenibacterium,  Agathobacter 1 1 Bidirectional_1pos_1neg 2 Ruthenibacterium, Enterocloster LR 0.6781170483460559 0.0291989398860839 1.253077937901929 0.0390140565367833 -0.0556610971243083 Minimal 5 [np.int64(644), np.int64(246)]  Ruthenibacterium,  Enterocloster 1 1 Bidirectional_1pos_1neg 2 Akkermansia, Prevotella LR 0.6383057675996606 0.0301709984913809 1.241090252694061 0.0544054860100274 -0.0968295301641694 Minimal 5 [np.int64(24), np.int64(579)]  Akkermansia,  Prevotella 1 1 Bidirectional_1pos_1neg 2 Akkermansia, UBA4285 LDA 0.6184266327396098 0.0246520558602536 1.1658768653564822 0.0450156758194898 -0.0766295721692329 Minimal 5 [np.int64(24), np.int64(745)]  Akkermansia,  UBA4285 1 1 Bidirectional_1pos_1neg 2 Akkermansia, Agathobacter LDA 0.6814161621479337 0.0431734574982576 1.1631060337854973 0.0477924184496543 -0.0890349868678877 Minimal 5 [np.int64(24), np.int64(20)]  Akkermansia,  Agathobacter 1 1 Bidirectional_1pos_1neg 2 Akkermansia, Enterocloster LR 0.6332192682284812 0.0202755967906286 1.2010036846370271 0.024914254576054 -0.0802778717923102 Minimal 5 [np.int64(24), np.int64(246)]  Akkermansia,  Enterocloster 1 1 Bidirectional_1pos_1neg 2 Raoultibacter, Prevotella LDA 0.6040273756251646 0.0347246388770673 1.2048682119969023 0.0545464964630587 -0.0863847419841878 Minimal 5 [np.int64(612), np.int64(579)]  Raoultibacter,  Prevotella 1 1 Bidirectional_1pos_1neg 2 Raoultibacter, UBA4285 LR 0.5924190576467492 0.0321879314215233 1.192203595807141 0.0496868283476618 -0.0794128244011515 Minimal 5 [np.int64(612), np.int64(745)]  Raoultibacter,  UBA4285 1 1 Bidirectional_1pos_1neg 2 Raoultibacter, Agathobacter LR 0.6573897370653095 0.0410904111570546 1.209038538220324 0.0522331860922197 -0.069598305451506 Minimal 5 [np.int64(612), np.int64(20)]  Raoultibacter,  Agathobacter 1 1 Bidirectional_1pos_1neg 2 Raoultibacter, Enterocloster LR 0.5878389049749934 0.0292092445619458 1.1756667830769003 0.0321705324173401 -0.0791311649760045 Minimal 5 [np.int64(612), np.int64(246)]  Raoultibacter,  Enterocloster 1 1 Bidirectional_1pos_1neg 2 GCA-900066905, Prevotella LDA 0.6126875493550935 0.0355625801659158 1.2038182580531422 0.0742260583835083 -0.0940108529652134 Minimal 5 [np.int64(316), np.int64(579)]  GCA-900066905,  Prevotella 1 1 Bidirectional_1pos_1neg 2 GCA-900066905, UBA4285 LR 0.5936174724342664 0.0311859110694487 1.1878975914982126 0.0421455909274488 -0.0883702527508217 Minimal 5 [np.int64(316), np.int64(745)]  GCA-900066905,  UBA4285 1 1 Bidirectional_1pos_1neg 2 GCA-900066905, Agathobacter LR 0.644327454593314 0.0475875983325375 1.212108203882985 0.0812798819564558 -0.0636958013082235 Minimal 5 [np.int64(316), np.int64(20)]  GCA-900066905,  Agathobacter 1 1 Bidirectional_1pos_1neg 2 GCA-900066905, Enterocloster LR 0.6042991942324003 0.0259250291836836 1.2028539075973923 0.0572512812767593 -0.0879901793664231 Minimal 5 [np.int64(316), np.int64(246)]  GCA-900066905,  Enterocloster 1 1 Bidirectional_1pos_1neg 2 Christensenella, Prevotella LR 0.6110555409318241 0.0298848219614252 1.2344497620091124 0.0641484375181632 -0.1226866172440996 Minimal 5 [np.int64(183), np.int64(579)]  Christensenella,  Prevotella 1 1 Bidirectional_1pos_1neg 2 Christensenella, UBA4285 LDA 0.6042991942324004 0.0434795447104189 1.1307041332251753 0.0592943012645617 -0.0977928930116398 Minimal 5 [np.int64(183), np.int64(745)]  Christensenella,  UBA4285 1 1 Bidirectional_1pos_1neg 2 Christensenella, Agathobacter LDA 0.6397473019215584 0.0381706760207302 1.1603479909891272 0.0472960339118818 -0.0799386191127366 Minimal 5 [np.int64(183), np.int64(20)]  Christensenella,  Agathobacter 1 1 Bidirectional_1pos_1neg 2 Christensenella, Enterocloster LR 0.6105810008481765 0.0265217445060623 1.166786587952474 0.0403024779544434 -0.1040560993066554 Minimal 5 [np.int64(183), np.int64(246)]  Christensenella,  Enterocloster 1 1 Bidirectional_1pos_2neg 3 Scatomonas, Prevotella, UBA4285 LR 0.6330613319294551 0.0460748539352374 1.357323443984935 0.0955011304600335 -0.109736085424867 Minimal 5 [np.int64(652), np.int64(579), np.int64(745)]  Scatomonas,  Prevotella,  UBA4285 1 2 Bidirectional_1pos_2neg 3 Scatomonas, Prevotella, Agathobacter LR 0.6619110292182153 0.0422298457119544 1.4199616918588254 0.0946290876774795 -0.0950992410412818 Minimal 5 [np.int64(652), np.int64(579), np.int64(20)]  Scatomonas,  Prevotella,  Agathobacter 1 2 Bidirectional_1pos_2neg 3 Scatomonas, Prevotella, Enterocloster LR 0.6662279547249277 0.0371070079852488 1.3771203995644226 0.1009343152097443 -0.0736841546074906 Minimal 5 [np.int64(652), np.int64(579), np.int64(246)]  Scatomonas,  Prevotella,  Enterocloster 1 2 Bidirectional_1pos_2neg 3 Scatomonas, UBA4285, Agathobacter LDA 0.650365776081425 0.0305131948118702 1.320112568406915 0.0481840181583041 -0.0852535815061248 Minimal 5 [np.int64(652), np.int64(745), np.int64(20)]  Scatomonas,  UBA4285,  Agathobacter 1 2 Bidirectional_1pos_2neg 3 Scatomonas, UBA4285, Enterocloster LDA 0.6129664970313825 0.0301760532591007 1.2427793122676818 0.0612735871968387 -0.0277306990531873 Minimal 5 [np.int64(652), np.int64(745), np.int64(246)]  Scatomonas,  UBA4285,  Enterocloster 1 2 Bidirectional_1pos_2neg 3 Scatomonas, Agathobacter, Enterocloster LR 0.6562234944868532 0.03171230656964 1.3330026887290467 0.0628609039331725 -0.0013091552347958 Minimal 5 [np.int64(652), np.int64(20), np.int64(246)]  Scatomonas,  Agathobacter,  Enterocloster 1",
+      "char_count": 11613,
+      "word_count": 932,
+      "start_pos": 0,
+      "end_pos": 11613,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional.tsv",
+      "document_id": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part3",
+        "organization_level": "Analysis Phase 3",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

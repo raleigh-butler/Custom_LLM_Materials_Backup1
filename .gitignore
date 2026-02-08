@@ -1,0 +1,6 @@
+# Large ChromaDB directories
+chromadb/
+chroma_db/
+
+# OS files
+.DS_Store

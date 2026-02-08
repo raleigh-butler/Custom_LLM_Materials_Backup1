@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_BayesianLikelihood.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_BayesianLikelihood.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"BayesianLikelihood\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Effect_Size, Abs_Effect_Size, Impact_Score, Geometric_Mean_LR, LR_from_AUC, LR_Weighted, LR_Standardized, LR_Confidence_Adjusted, Posterior_Probability, AUC_Estimate, Diagnostic_Value, Consistency, N_Studies, Total_Samples",
+  "row_names": "g__Ruthenibacterium, g__Alistipes, g__Parabacteroides, g__CAG-83, g__Bifidobacterium, g__Akkermansia, g__Limosilactobacillus, g__Bacteroides, g__Anaerotruncus, g__Faecalibacterium",
+  "data_dimensions": "1293 rows x 15 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "threshold: 0.116",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Impact Score, Effect Size, Weighted Consistency",
+  "study_reference": "MultiStudy"
+}

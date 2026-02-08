@@ -1,0 +1,129 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet2.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet2.tsv",
+    "document_id": "TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet2",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "SMG",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part5"
+    ],
+    "parent_directory": "Romano_part5",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part5",
+    "additional_info": "biomarkers_comprehensive_comparison_sheet2",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 5",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 2680,
+    "total_words": 357,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:17.990795"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Comparison_Rank 16S_OG_Biomarker 16S_OG_Robustness 16S_OG_Direction SMG_EXT_16S_Biomarker SMG_EXT_16S_Robustness SMG_EXT_16S_Direction 1 g__Alistipes 1983.9   g__Eisenbergiella 563.5   2 g__Ruthenibacterium 1653.9   g__Actinobacteria 434.6   3 g__Anaerofustis 1267.3   g__Hungatella 337.5   4 g__Parabacteroides 1128.5   g__Faecalicatena 311.5   5 g__Cloacibacillus 948.7   g__Methanobrevibacter 246.7   6 g__Fusicatenibacter 808.6   g__Alloscardovia 235.1   7 g__Bilophila 766.6   g__Akkermansia 210.2   8 g__Alistipes_A 731.9   g__Acidaminococcus 192.6   9 g__Faecalibacterium 695.8   g__Bifidobacterium 188.5   10 g__Fimivivens 608.5   g__Collinsella 186.8   11 g__Dysosmobacter 602.5   g__Intestinimonas 177.8   12 g__Scatomorpha 583.1   g__Pseudoflavonifractor 177.6   13 g__Spyradocola 574.9   g__Haemophilus 172.1   14 g__Butyricimonas 573.0   g__Prevotella 170.3   15 g__Limiplasma 566.0   g__Oscillibacter 138.4   16 g__BX7 563.5   g__Lactobacillus 131.4   17 g__CAG-41 558.5   g__Rikenellaceae 131.1   18 g__Desulfovibrio 526.5   g__Dialister 120.6   19 g__Agathobaculum 497.5   g__Actinomyces 119.1   20 g__UBA1774 497.1   g__Micrococcales 118.1   21 g__Blautia_A 481.4   g__Veillonella 112.3   22 g__Eisenbergiella 447.3   g__Enterococcus 104.6   23 g__Akkermansia 442.6   g__Alistipes 100.9   24 g__Copromorpha 413.8   g__Escherichia 94.9   25 g__Anaerotruncus 386.4   g__Faecalitalea 87.9   26 g__CAG-83 364.0   g__Clostridiales 84.2   27 g__UBA3857 356.9   g__Barnesiella 80.7   28 g__Haemophilus_D 351.1   g__Odoribacter 76.2   29 g__Agathobacter 339.5   g__Parabacteroides 74.8   30 g__Limosilactobacillus 327.6   g__Parascardovia 72.9   31 g__CAG-177 322.3   g__Porphyromonas 72.3   32 g__Enterocloster 317.1   g__Atopobium 70.4   33 g__Lachnoclostridium_B 308.1   g__Blautia 65.3   34 g__Lawsonibacter 271.8   g__Dorea 65.0   35 g__Bariatricus 264.7   g__Flavonifractor 63.6   36 g__Clostridium_AQ 261.8   g__Pseudomonas 59.1   37 g__Christensenella 254.6   g__Anaerotruncus 52.6   38 g__Ventricola 232.5   g__Anaerostipes 50.6   39 g__Pseudobutyricicoccus 232.2   g__Weissella 50.4   40 g__Bifidobacterium 221.7   g__Fusicatenibacter 43.7   41 g__Peptoniphilus_A 221.2   g__Coprobacter 41.8   42 g__Lactobacillus 220.9   g__Pediococcus 41.4   43 g__GCA-900066905 218.1   g__Megasphaera 36.1   44 g__Campylobacter_A 217.3   g__Acinetobacter 35.1   45 g__Oliverpabstia 216.7   g__Lactococcus 32.1   46 g__GCA-900199385 214.0   g__Bacteroides 30.2   47 g__UBA1685 210.6   g__Erysipelatoclostridium 29.9   48 g__Formimonas 206.6   g__Butyrivibrio 28.9   49 g__Angelakisella 196.4   g__Sutterella 26.5   50 g__Massilistercora 193.7   g__Phascolarctobacterium 26.4",
+      "char_count": 2678,
+      "word_count": 257,
+      "start_pos": 0,
+      "end_pos": 2678,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet2.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet2.tsv",
+      "document_id": "TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet2",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part5",
+        "organization_level": "Analysis Phase 5",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "robustness": true,
+          "16s_data": true,
+          "smg_data": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

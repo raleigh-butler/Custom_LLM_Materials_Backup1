@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"true_composite_analysis_from_raw_data\"}",
+  "file_title": "",
+  "column_names": "Panel_Size, Active_Panel_Size, Biomarkers, Mean_AUC, Std_AUC, Mean_LR, Median_LR, Std_LR, Mean_Correlation, Diagnostic_Category, CV_Folds",
+  "row_names": "2, 3, 4, 5, 10, 15",
+  "data_dimensions": "6 rows x 11 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Effect Size, Biomarker Analysis",
+  "study_reference": "Romano"
+}

@@ -1,0 +1,138 @@
+{
+  "document_metadata": {
+    "source_file": "Summary_Romano_33692356_16S_InteractiveNormalizedStats.txt",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_InteractiveNormalizedStats.txt",
+    "document_id": "Summary_Romano_33692356_16S_InteractiveNormalizedStats",
+    "content_type": "summary",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "InteractiveNormalizedStats",
+    "file_extension": ".txt",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "Summaries"
+    ],
+    "parent_directory": "Summaries",
+    "collection_type": "Summaries",
+    "project_phase": null,
+    "data_category": "Analysis Summaries",
+    "organization_level": null,
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "bifidobacterium",
+        "desulfovibrio",
+        "akkermansia",
+        "faecalibacterium"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 1206,
+    "total_words": 134,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:05.297016"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Interactive Normalized Ranking Scatterplot Statistics                                                         Dataset Coverage: Biomarkers in all three datasets: 623 Original rank range: 1-678 First Half rank range: 1-995 Second Half rank range: 1-987 Overall Normalized Rankings Correlation: Spearman ρ: 0.579 (p   5.90e-57) Pearson r: 0.486 By Consistency Category: Variable Consistency: 156 biomarkers Spearman ρ: 0.425 (p   3.16e-08) Pearson r: 0.103 Mean CV: 0.790 Moderate Consistency: 311 biomarkers Spearman ρ: 0.418 (p   1.36e-14) Pearson r: 0.284 Mean CV: 0.430 High Consistency: 156 biomarkers Spearman ρ: 0.840 (p   1.02e-42) Pearson r: 0.854 Mean CV: 0.172 Performance Analysis: Consistent top performers (both  0.1): 63 biomarkers Top consistent performers: Ruthenibacterium: First 1, Second 9 Alistipes: First 5, Second 6 CAG-83: First 2, Second 12 Desulfovibrio: First 3, Second 3 Akkermansia: First 11, Second 15 Bifidobacterium: First 4, Second 19 Faecalibacterium: First 17, Second 1 Alistipes_A: First 29, Second 2 Limiplasma: First 19, Second 21 Butyricimonas: First 35, Second",
+      "char_count": 1098,
+      "word_count": 148,
+      "start_pos": 0,
+      "end_pos": 1098,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "Summary_Romano_33692356_16S_InteractiveNormalizedStats.txt",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_InteractiveNormalizedStats.txt",
+      "document_id": "Summary_Romano_33692356_16S_InteractiveNormalizedStats",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "summary",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "content_classification": {
+        "content_type": "summary",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "Summaries",
+        "project_phase": null,
+        "organization_level": null,
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "summary",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "consistency": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"Top20_hc_associated_biomarkers\"}",
+  "file_title": "",
+  "column_names": "Rank, Biomarker, Association, Mean_Effect_Size, Impact_Score, LR_Display, AUC_Display, Weighted_Consistency, N_Studies, Total_Samples",
+  "row_names": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10",
+  "data_dimensions": "20 rows x 10 columns",
+  "biomarker_types": "Decreased in",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Impact Score, Effect Size, Weighted Consistency",
+  "study_reference": "Romano"
+}

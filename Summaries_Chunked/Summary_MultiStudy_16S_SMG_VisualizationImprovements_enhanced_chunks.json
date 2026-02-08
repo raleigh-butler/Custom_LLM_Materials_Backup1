@@ -1,0 +1,141 @@
+{
+  "document_metadata": {
+    "source_file": "Summary_MultiStudy_16S_SMG_VisualizationImprovements.txt",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_VisualizationImprovements.txt",
+    "document_id": "Summary_MultiStudy_16S_SMG_VisualizationImprovements",
+    "content_type": "summary",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "SMG",
+    "file_extension": ".txt",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "Summaries"
+    ],
+    "parent_directory": "Summaries",
+    "collection_type": "Summaries",
+    "project_phase": null,
+    "data_category": "Analysis Summaries",
+    "organization_level": null,
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "biomarker"
+      ],
+      "analysis_methods": [
+        "impact score",
+        "effect size",
+        "weighted consistency"
+      ],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": true,
+    "has_bibliography": false,
+    "special_sections": [
+      "references"
+    ]
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 2806,
+    "total_words": 379,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:05.033858"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "VISUALIZATION IMPROVEMENTS SUMMARY     Updated Comprehensive Comparison Visualizations (5 Charts)    CHANGES IMPLEMENTED     1. Top Performers Comparison (Chart 1)     Horizontal bars with left/right directionality  : Negative values (decreased) go left (blue), positive values (increased) go right (red)     Enhanced color coding  : - Cross-validated   Increased: Red - Cross-validated   Decreased: Blue - Non-cross-validated   Increased: Light coral (pale red) - Non-cross-validated   Decreased: Light blue (pale blue)     Added center line  : Black vertical line at zero for reference     Updated legend  : 4-category legend explaining all color combinations     2. WS_TP_DM Biomarkers Directionality (Chart 2)     Color-coded directionality  : Blue for decreased biomarkers, red for increased biomarkers     Matching pie chart colors  : Pie chart now uses same blue/red scheme as bar chart     Consistent with overall color scheme  : Matches other visualizations     3. Weighted Consistency Comparison (Chart 4)     Fixed height and spacing  : Reduced figure height from 8 to 6 inches     Eliminated empty space  : Adjusted margins and positioning     Repositioned elements  : Legend and interpretation box optimally placed     Improved layout  : Top margin adjustment (0.9) for better proportions     4. Impact Score   Effect Size Table (Chart 5)     Clustered columns  : Impact Scores grouped on left (columns 2-4), Effect Sizes grouped on right (columns 5-7)     Bold vertical separator  : Black line between IS and ES column clusters     Enhanced color coding  : - Cross-validated biomarkers: Gold highlighting in biomarker column - Impact Score cells: Light red/blue for cross-validated, pale red/blue for non-cross-validated - Header differentiation: Green for Impact Score columns, blue for Effect Size columns     Clustered headers  : Clear IS vs ES section separation     Improved table width  : Increased from 18 to 20 inches for better readability     5. All Three Biomarkers Directionality (Chart 3)     Maintained existing functionality  : No changes requested, kept original format    COLOR SCHEME STANDARDIZATION -   Blue family  : Decreased biomarkers (blue   cross-validated, light blue   non-cross-validated) -   Red family  : Increased biomarkers (red   cross-validated, light coral   non-cross-validated) -   Gold  : Cross-validated biomarkers in table highlighting -   Consistent across all charts  : Unified visual language throughout analysis    TECHNICAL IMPROVEMENTS - Fixed matplotlib axvline transform error - Improved figure sizing and proportions - Enhanced readability with better font sizes and spacing - Optimized color contrast for publication quality All 5 visualization files successfully updated with requested improvements!",
+      "char_count": 2764,
+      "word_count": 364,
+      "start_pos": 0,
+      "end_pos": 2764,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "Summary_MultiStudy_16S_SMG_VisualizationImprovements.txt",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_VisualizationImprovements.txt",
+      "document_id": "Summary_MultiStudy_16S_SMG_VisualizationImprovements",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "summary",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "content_classification": {
+        "content_type": "summary",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "Summaries",
+        "project_phase": null,
+        "organization_level": null,
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "summary",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "biomarker"
+        ],
+        "analysis_methods": [
+          "impact score",
+          "effect size",
+          "weighted consistency"
+        ],
+        "statistical_measures": [],
+        "priority_terms": {
+          "impact_score": true,
+          "effect_size": true,
+          "consistency": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

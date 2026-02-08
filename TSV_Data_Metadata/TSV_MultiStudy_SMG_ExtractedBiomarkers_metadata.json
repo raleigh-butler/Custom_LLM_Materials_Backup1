@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_SMG_ExtractedBiomarkers.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_SMG_ExtractedBiomarkers.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"SMG\", \"analysis_phase\": \"ExtractedBiomarkers\"}",
+  "file_title": "",
+  "column_names": "Dataset, Biomarker",
+  "row_names": "SMG_EXT_16S",
+  "data_dimensions": "15 rows x 2 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S, SMG",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Biomarker Analysis",
+  "study_reference": "MultiStudy"
+}

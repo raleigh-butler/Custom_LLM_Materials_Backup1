@@ -1,0 +1,141 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_Romano_33692356_16S_SMG_SeparateResults.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano/TSV_Romano_33692356_16S_SMG_SeparateResults.tsv",
+    "document_id": "TSV_Romano_33692356_16S_SMG_SeparateResults",
+    "content_type": "tsv",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "SMG",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano"
+    ],
+    "parent_directory": "Romano",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Core",
+    "additional_info": "SeparateResults",
+    "data_category": "Tabular Data",
+    "organization_level": "Core Analysis",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [
+        "random forest"
+      ],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": [
+        "smg"
+      ]
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 412,
+    "total_words": 40,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:07.424967"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Dataset Algorithm Samples Features Selected_Features CV_AUC_Mean CV_AUC_Std Test_AUC Test_Accuracy SMG-extracted_16S Random Forest 1323 89 44 0.6495318352059926 0.014590376935733524 0.676085176085176 0.6339622641509434 Original_16S Random Forest 3164 130 50 0.6469996079877852 0.02065990972200173 0.6486314611314611 0.6445497630331753 Ensemble_Estimate Random Forest Random Forest - - 7 0.6482681944157003 - - -",
+      "char_count": 411,
+      "word_count": 41,
+      "start_pos": 0,
+      "end_pos": 411,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_Romano_33692356_16S_SMG_SeparateResults.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano/TSV_Romano_33692356_16S_SMG_SeparateResults.tsv",
+      "document_id": "TSV_Romano_33692356_16S_SMG_SeparateResults",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Core",
+        "organization_level": "Core Analysis",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [
+          "random forest"
+        ],
+        "statistical_measures": [],
+        "priority_terms": {
+          "16s_data": true,
+          "smg_data": true
+        }
+      }
+    }
+  ]
+}

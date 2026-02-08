@@ -1,0 +1,23 @@
+Biomarker	Dataset	Direction	Frequency_Rank	Max_Frequency_Pct	Appears_In_Patterns	Biological_Category	Potential_Misclassification_Target	Notes
+Ruthenibacterium	16S_OG	↑	1	81%	9	Questionable/Artifact	Blautia/Anaerostipes	#2 overall biomarker in 16S, absent in SMG - likely misclassification
+Hungatella	SMG_EXT_16S	↑	1	82%	6	Strict Anaerobe	None	Most frequent SMG biomarker - missed by 16S amplification bias
+Scatomorpha	16S_OG	↑	2	80%	7	Questionable/Artifact	Unknown	Rare genus, no gut-brain relevance
+Eisenbergiella	SMG_EXT_16S	↑	2	69%	6	Strict Anaerobe	Desulfovibrio	Recently described anaerobe, better resolved by SMG
+Limiplasma	16S_OG	↑	3	80%	7	Questionable/Artifact	Unknown	Obscure genus, likely technical artifact
+NSJ-63	16S_OG	↑	4	78%	8	Technical Artifact	Unknown	Uncultured taxon - clear technical designation
+Anaerotruncus	16S_OG	↑	5	74%	8	Butyrate Producer	Anaerostipes	Lachnospiraceae - likely misclassified Anaerostipes
+Methanobrevibacter	SMG_EXT_16S	↑	3	58%	5	Archaea/Methanogen	None	Archaea missed by 16S primers
+Alistipes_A	16S_OG	↑	6	73%	7	Valid Genus	Alistipes	16S subspecies designation - same genus as SMG
+Faecalicatena	SMG_EXT_16S	↑	4	65%	5	Recently Described	None	New genus, 16S databases outdated
+Spyradocola	16S_OG	↑	7	75%	6	Questionable/Artifact	Unknown	Very rare genus, unlikely real biomarker
+Bifidobacterium	SMG_EXT_16S	↑	5	54%	5	Beneficial Bacteria	None	Well-known probiotic, consistent across methods
+Desulfovibrio	16S_OG	↑	8	78%	6	Sulfate Reducer	Eisenbergiella	Inflammatory bacteria, may be misclassified anaerobe
+Actinomyces	SMG_EXT_16S	↑	6	48%	5	Actinobacteria	None	Difficult to amplify by 16S
+Pararuminococcus	16S_OG	↑	9	77%	6	Valid Genus	Ruminococcus	Subspecies-level designation
+Alistipes	16S_OG	↑	10	71%	3	Valid Genus	None	Appears in both datasets (as Alistipes vs Alistipes_A)
+Parabacteroides	16S_OG	↑	11	-	1	Valid Genus	None	Appears only in Top_3_Biomarkers pattern
+Eggerthella	SMG_EXT_16S	↓	7	90%	2	Actinobacteria	None	Depleted biomarker, difficult 16S target
+Flavonifractor	SMG_EXT_16S	↓	8	80%	2	Bile-Tolerant	None	Depleted biomarker, specialized niche
+Blautia	SMG_EXT_16S	↓	9	97%	2	Butyrate Producer	Ruthenibacterium	Key butyrate producer - likely misclassified as Ruthenibacterium in 16S
+Anaerostipes	SMG_EXT_16S	↓	10	77%	2	Butyrate Producer	Anaerotruncus	Key butyrate producer - likely misclassified as Anaerotruncus in 16S
+Odoribacter	SMG_EXT_16S	↑	11	-	1	Bile-Tolerant	None	Minor biomarker, appears in one depleted pattern

@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_RankingComparison.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_RankingComparison.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"RankingComparison\"}",
+  "file_title": "",
+  "column_names": "Biomarker, First_Rank, Second_Rank, Original_Rank",
+  "row_names": "g__Alloscardovia, g__Faecalibacterium, g__Olsenella_H, g__Caecibacter, g__51-20, g__Dubosiella, g__Pediococcus, g__Muribaculum, g__Ruminococcus_F, g__Bacillus",
+  "data_dimensions": "678 rows x 4 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "threshold: 3954",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Biomarker Analysis, Ranking Analysis",
+  "study_reference": "Romano"
+}

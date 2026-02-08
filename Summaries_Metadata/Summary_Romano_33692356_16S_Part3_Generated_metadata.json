@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_Part3_Generated.md",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_Part3_Generated.md\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"Part3_Generated\"}",
+  "file_title": "# Romano Part 3 Dataset Summary",
+  "content_summary": "# Romano Part 3 Dataset Summary ## Overview This folder contains advanced biomarker combination analysis and within-study performance optimization results. The focus shifts from individual biomarkers to composite biomarker panels and within-study top performer (WS_TP) analysis for enhanced discrimination power. ## Keywords and Search Terms **Primary Keywords**: composite biomarkers, biomarker combinations, within-study optimization, WS_TP, biomarker panels, multi-biomarker, combination analysis, panel development, synergistic effects",
+  "analysis_strategy": "Cross-study Validation, Performance Comparison, Feature Selection",
+  "key_metrics": "",
+  "study_references": "Romano",
+  "processing_stage": "Part3",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "Part3_Generated"
+}

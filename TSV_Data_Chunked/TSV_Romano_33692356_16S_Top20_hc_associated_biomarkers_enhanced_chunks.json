@@ -1,0 +1,142 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers.tsv",
+    "document_id": "TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers",
+    "content_type": "tsv",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "Top20",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part3"
+    ],
+    "parent_directory": "Romano_part3",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part3",
+    "additional_info": "hc_associated_biomarkers",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 3",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "pd",
+        "biomarker"
+      ],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 2258,
+    "total_words": 270,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:10.509903"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Rank Biomarker Association Mean_Effect_Size Impact_Score LR_Display AUC_Display Weighted_Consistency N_Studies Total_Samples 1 g__Agathobacter HC (Decreased in PD) -0.1887 -295.74 0.750007680078644 0.4469262454553493 0.8832 8 1378 2 g__Faecalibacterium HC (Decreased in PD) -0.1836 -253.86 0.7314218841427735 0.448352518711886 1.0 8 1378 3 g__Fusicatenibacter HC (Decreased in PD) -0.1658 -225.38 0.7924989279074504 0.4533356068715365 0.7896 8 1378 4 g__Ruminococcus_D HC (Decreased in PD) -0.1415 -201.11 0.8120404815172684 0.4601500884366275 0.8179 8 1378 5 g__Haemophilus_D HC (Decreased in PD) -0.1327 -198.88 0.790263948158685 0.4626208808080196 1.0 8 1378 6 g__Roseburia HC (Decreased in PD) -0.1218 -202.72 0.8306888906292744 0.4656832843226861 0.8367 8 1378 7 g__Choladocola HC (Decreased in PD) -0.1064 -170.73 0.8517531191539924 0.4700134065722571 0.8179 8 1378 8 g__Prevotella HC (Decreased in PD) -0.103 -112.46 0.9018516637990788 0.4709699037374115 0.5283 8 1378 9 g__Bariatricus HC (Decreased in PD) -0.1022 -145.6 0.8395934258760074 0.4711949864398181 0.9347 8 1378 10 g__Blautia_A HC (Decreased in PD) -0.0946 -147.33 0.8700249537077123 0.4733337209127126 0.7896 8 1378 11 g__Copromonas HC (Decreased in PD) -0.0909 -144.14 0.870553697049159 0.4743752290258627 0.8179 8 1378 12 g__Faecalibacillus HC (Decreased in PD) -0.0859 -118.13 0.8847397034745339 0.4757829493859966 0.7583 8 1378 13 g__Enterocloster HC (Decreased in PD) -0.0858 -152.53 0.8683894030371675 0.47581110693549 0.8832 8 1378 14 g__Ventrimonas HC (Decreased in PD) -0.083 -123.77 0.8864836420719464 0.4765995668519475 0.7714 8 1378 15 g__Mesosutterella HC (Decreased in PD) -0.0804 -143.16 0.8934431777643864 0.4773317903097966 0.7417 8 1378 16 g__CAG-266 HC (Decreased in PD) -0.0745 -130.96 0.9121229716893448 0.4789936543344013 0.6466 8 1378 17 g__Coprococcus HC (Decreased in PD) -0.0687 -97.35 0.8989738088116082 0.4806277073726034 0.8179 8 1378 18 g__Ruminococcus_C HC (Decreased in PD) -0.0668 -124.32 0.906569787959854 0.48116307274401 0.7714 8 1378 19 g__Agathobaculum HC (Decreased in PD) -0.0652 -143.44 0.9193541779609328 0.4816139331324262 0.6727 8 1378 20 g__Butyricicoccus_A HC (Decreased in PD) -0.0624 -81.95 0.8890469416785206 0.4824029950546542 1.0 8",
+      "char_count": 2252,
+      "word_count": 269,
+      "start_pos": 0,
+      "end_pos": 2252,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers.tsv",
+      "document_id": "TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part3",
+        "organization_level": "Analysis Phase 3",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "pd",
+          "biomarker"
+        ],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "impact_score": true,
+          "consistency": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source_file": "Paper_Wallen_34408160_16S_Cleaned.txt",
+  "filename_info": "{\"original_filename\": \"Paper_Wallen_34408160_16S_Cleaned.txt\", \"file_type\": \"paper\", \"author\": \"Wallen\", \"ncbi_id\": \"34408160\", \"data_type\": \"16S\", \"analysis_phase\": \"\"}",
+  "title": "Exploring Human-Genome Gut-Microbiome Interaction in Parkinson\u2019s Disease",
+  "lead_author": "Eric Molho",
+  "other_authors": "Cyrus P. Zabetian, David G. Standaert",
+  "publication_date": "",
+  "paper_summary": "",
+  "key_findings": "Numerous studies have been performed on the association of genetic variants with PD and separately of gut microbiome and PD, but none to our knowledge has explored the interaction between the two. Here we have used a candidate taxa, candidate gene strategy: we used prior knowledge of the association of PD with elevated abundances of certain opportunistic pathogens in the gut and searched for genetic modifiers of these associations in the *SNCA* gene region. Through statistical interaction tests, we identified specific variants in the *SNCA* region as candidate interacting variants, and through genotype-stratified analyses, we found evidence suggesting that the increases in the relative abundance of opportunistic pathogens in the PD gut are modulated by host genotype.",
+  "methodology_types": "Meta-analysis, Statistical Analysis, Microbiome Analysis",
+  "project_focus": "Parkinson Disease, Gut Microbiome, Biomarker Discovery",
+  "sample_information": "",
+  "geographic_region": "",
+  "data_type": "16S",
+  "ncbi_id": "34408160"
+}

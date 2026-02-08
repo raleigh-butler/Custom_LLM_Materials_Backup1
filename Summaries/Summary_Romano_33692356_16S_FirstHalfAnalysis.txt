@@ -1,0 +1,29 @@
+Romano_part4.2 First Half Analysis Summary
+==================================================
+
+Dataset: /Users/raleigh/Desktop/FIG/Romano_part4.2/romano_within_study_high_performers_first_half.csv
+Total biomarkers analyzed: 362
+Samples with elevated patterns: 424
+Machine Learning ROC AUC: 0.734
+
+Top 20 Biomarkers by Impact Score:
+295. g__Ruthenibacterium: Impact=4.03, p=2.74e-13
+110. g__Copromorpha: Impact=3.70, p=4.16e-11
+40. g__Bifidobacterium: Impact=3.42, p=1.46e-08
+298. g__Scatomonas: Impact=3.14, p=1.45e-08
+310. g__Spyradocola: Impact=2.41, p=2.12e-08
+165. g__GCA-900066905: Impact=2.41, p=9.75e-08
+81. g__CAG-83: Impact=2.11, p=5.76e-08
+281. g__Raoultibacter: Impact=2.05, p=8.56e-07
+205. g__Limosilactobacillus: Impact=1.94, p=1.28e-08
+50. g__BX7: Impact=1.93, p=1.52e-08
+200. g__Ligilactobacillus: Impact=1.78, p=1.48e-06
+336. g__UBA4285: Impact=1.78, p=9.23e-05
+24. g__Anaerofustis: Impact=1.78, p=2.41e-06
+13. g__Alistipes: Impact=1.60, p=5.65e-06
+66. g__CAG-313: Impact=1.57, p=1.40e-07
+114. g__Desulfovibrio: Impact=1.51, p=1.02e-05
+201. g__Limiplasma: Impact=1.51, p=1.30e-05
+330. g__UBA1774: Impact=1.46, p=4.12e-06
+189. g__Lachnoclostridium_B: Impact=1.44, p=2.11e-05
+358. g__VUNI01: Impact=1.40, p=1.39e-06

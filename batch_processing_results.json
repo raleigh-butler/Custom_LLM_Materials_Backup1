@@ -1,0 +1,2034 @@
+{
+  "successful": 202,
+  "failed": 0,
+  "timeout": 0,
+  "total_chunks": 202,
+  "failed_files": [],
+  "file_details": [
+    {
+      "file": "Paper_Bedarf_28449715_Research.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Papers/Paper_Bedarf_28449715_Research.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Papers_Chunked/Paper_Bedarf_28449715_Research_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "Paper_Hertel_31722195_Research.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Papers/Paper_Hertel_31722195_Research.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Papers_Chunked/Paper_Hertel_31722195_Research_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 24
+      }
+    },
+    {
+      "file": "Paper_Lisko_28212267_Research.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Papers/Paper_Lisko_28212267_Research.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Papers_Chunked/Paper_Lisko_28212267_Research_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Paper_Nie_36564391_Research.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Papers/Paper_Nie_36564391_Research.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Papers_Chunked/Paper_Nie_36564391_Research_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 24
+      }
+    },
+    {
+      "file": "Paper_Romano_40335465_Research.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Papers/Paper_Romano_40335465_Research.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Papers_Chunked/Paper_Romano_40335465_Research_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 24
+      }
+    },
+    {
+      "file": "Paper_Wallen_34408160_Research.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Papers/Paper_Wallen_34408160_Research.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Papers_Chunked/Paper_Wallen_34408160_Research_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 24
+      }
+    },
+    {
+      "file": "Summary_MultiStudy_16S_CrossStudyAnalysis.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_CrossStudyAnalysis.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_MultiStudy_16S_CrossStudyAnalysis_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 23
+      }
+    },
+    {
+      "file": "Summary_MultiStudy_16S_SMG_Analysis.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_Analysis.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_MultiStudy_16S_SMG_Analysis_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Summary_MultiStudy_16S_SMG_AnalysisApproaches.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_AnalysisApproaches.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_MultiStudy_16S_SMG_AnalysisApproaches_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Summary_MultiStudy_16S_SMG_Comparison.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_Comparison.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_MultiStudy_16S_SMG_Comparison_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 23
+      }
+    },
+    {
+      "file": "Summary_MultiStudy_16S_SMG_ComparisonSummary.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_ComparisonSummary.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_MultiStudy_16S_SMG_ComparisonSummary_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Summary_MultiStudy_16S_SMG_CorrectedComparison.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_CorrectedComparison.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_MultiStudy_16S_SMG_CorrectedComparison_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "Summary_MultiStudy_16S_SMG_LayersExplanation.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_LayersExplanation.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_MultiStudy_16S_SMG_LayersExplanation_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Summary_MultiStudy_16S_SMG_ModelSpecs.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_ModelSpecs.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_MultiStudy_16S_SMG_ModelSpecs_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "Summary_MultiStudy_16S_SMG_VisualizationImprovements.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_VisualizationImprovements.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_MultiStudy_16S_SMG_VisualizationImprovements_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "Summary_MultiStudy_SMG_Metadata.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_SMG_Metadata.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_MultiStudy_SMG_Metadata_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_AccuracyStrategies.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_AccuracyStrategies.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_AccuracyStrategies_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_All1293BiomarkersList.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_All1293BiomarkersList.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_All1293BiomarkersList_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_BiomarkerAnalysis.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_BiomarkerAnalysis.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_BiomarkerAnalysis_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 23
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Dataset.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Dataset.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Dataset_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 23
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_FaprotaxAnalysis.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_FaprotaxAnalysis.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_FaprotaxAnalysis_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_FirstHalfAnalysis.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_FirstHalfAnalysis.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_FirstHalfAnalysis_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Generated.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Generated.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Generated_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 23
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_HighPerformerAnalysis.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_HighPerformerAnalysis.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_HighPerformerAnalysis_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_InteractiveImpactStats.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_InteractiveImpactStats.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_InteractiveImpactStats_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_InteractiveNormalizedStats.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_InteractiveNormalizedStats.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_InteractiveNormalizedStats_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_InteractivePlotStats.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_InteractivePlotStats.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_InteractivePlotStats_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_InteractiveRankingStats.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_InteractiveRankingStats.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_InteractiveRankingStats_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_LachnospiraceaeImpact.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_LachnospiraceaeImpact.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_LachnospiraceaeImpact_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Part2_Dataset.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part2_Dataset.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Part2_Dataset_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Part2_Generated.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part2_Generated.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Part2_Generated_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Part3_Dataset.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part3_Dataset.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Part3_Dataset_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 23
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Part3_Generated.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part3_Generated.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Part3_Generated_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 23
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Part4_2_Dataset.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part4_2_Dataset.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Part4_2_Dataset_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Part4_2_Generated.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part4_2_Generated.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Part4_2_Generated_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Part4_Dataset.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part4_Dataset.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Part4_Dataset_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Part4_Generated.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part4_Generated.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Part4_Generated_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Part5_Dataset.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part5_Dataset.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Part5_Dataset_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 24
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Part5_Generated.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part5_Generated.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Part5_Generated_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 23
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Part6_Dataset.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part6_Dataset.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Part6_Dataset_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_Part6_Generated.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part6_Generated.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_Part6_Generated_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_ProjectCursory.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_ProjectCursory.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_ProjectCursory_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 23
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_ProjectDetailed.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_ProjectDetailed.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_ProjectDetailed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 23
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_ResearchDiscussion.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_ResearchDiscussion.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_ResearchDiscussion_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_ResearchRecommendations.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_ResearchRecommendations.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_ResearchRecommendations_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_SMG_ComprehensiveReport.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_SMG_ComprehensiveReport.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_SMG_ComprehensiveReport_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_SMG_EnhancedAnalysis.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_SMG_EnhancedAnalysis.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_SMG_EnhancedAnalysis_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_SecondHalfAnalysis.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_SecondHalfAnalysis.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_SecondHalfAnalysis_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_SupervisorSummary.txt",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_SupervisorSummary.txt",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_SupervisorSummary_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 23
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_16S_TaxonomicAnalysis.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_TaxonomicAnalysis.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_16S_TaxonomicAnalysis_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_SMG_FunctionalAnalysis.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_SMG_FunctionalAnalysis.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_SMG_FunctionalAnalysis_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 23
+      }
+    },
+    {
+      "file": "Summary_Romano_33692356_SMG_FunctionalData.md",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_SMG_FunctionalData.md",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries_Chunked/Summary_Romano_33692356_SMG_FunctionalData_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_BiomarkerDirections.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano/TSV_Romano_33692356_16S_BiomarkerDirections.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_BiomarkerDirections_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_Formatted.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano/TSV_Romano_33692356_16S_Formatted.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_Formatted_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_IndividualBiomarkers.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano/TSV_Romano_33692356_16S_IndividualBiomarkers.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_IndividualBiomarkers_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_SMG_SeparateResults.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano/TSV_Romano_33692356_16S_SMG_SeparateResults.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_SMG_SeparateResults_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_UnifiedTaxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano/TSV_Romano_33692356_16S_UnifiedTaxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_UnifiedTaxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_Extracted16S.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano/TSV_Romano_33692356_SMG_Extracted16S.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_Extracted16S_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_Formatted.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano/TSV_Romano_33692356_SMG_Formatted.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_Formatted_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_FunctionalAnnotations.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano/TSV_Romano_33692356_SMG_FunctionalAnnotations.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_FunctionalAnnotations_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_BiomarkerImpact.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part2/TSV_Romano_33692356_16S_BiomarkerImpact.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_BiomarkerImpact_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_HighPerformerEnhanced.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part2/TSV_Romano_33692356_16S_HighPerformerEnhanced.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_HighPerformerEnhanced_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_HighPerformerImpact.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part2/TSV_Romano_33692356_16S_HighPerformerImpact.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_HighPerformerImpact_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_BayesianLikelihood.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_BayesianLikelihood.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_BayesianLikelihood_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_BiomarkerInformation.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_BiomarkerInformation.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_BiomarkerInformation_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_IndividualStudyResults.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_IndividualStudyResults.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_IndividualStudyResults_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_WS_tp_actual_cooccurrence_results.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_actual_cooccurrence_results.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_WS_tp_actual_cooccurrence_results_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_WS_tp_corrected_composite_likelihood_ratios.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_corrected_composite_likelihood_ratios.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_WS_tp_corrected_composite_likelihood_ratios_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_WS_tp_individual_biomarker_associations.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_individual_biomarker_associations.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_WS_tp_individual_biomarker_associations_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_WS_tp_metrics_based_composite_results.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_metrics_based_composite_results.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_WS_tp_metrics_based_composite_results_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_forward_selection.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_forward_selection.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_WS_tp_optimal_combinations_forward_selection_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_synergistic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_synergistic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_WS_tp_optimal_combinations_synergistic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_WithinStudyHighPerformers.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WithinStudyHighPerformers.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_WithinStudyHighPerformers_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_CompositeBiomarkerPanel.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_CompositeBiomarkerPanel.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_CompositeBiomarkerPanel_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_RealisticComposite.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_RealisticComposite.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_RealisticComposite_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_Top20_hc_associated_biomarkers_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_Top20_pd_associated_biomarkers.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_Top20_pd_associated_biomarkers.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_Top20_pd_associated_biomarkers_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_BiomarkerWeighted.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_BiomarkerWeighted.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_BiomarkerWeighted_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_ComprehensiveComparison.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_ComprehensiveComparison.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_ComprehensiveComparison_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_FirstHalf_biomarker_metrics.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_FirstHalf_biomarker_metrics.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_FirstHalf_biomarker_metrics_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_FirstHalf_elevated_patterns.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_FirstHalf_elevated_patterns.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_FirstHalf_elevated_patterns_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_FirstHalf_feature_importance.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_FirstHalf_feature_importance.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_FirstHalf_feature_importance_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_FirstHalf_romano_within_study_high_performers_first_half.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_FirstHalf_romano_within_study_high_performers_first_half.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_FirstHalf_romano_within_study_high_performers_first_half_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_FirstHalf_weighted_directions.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_FirstHalf_weighted_directions.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_FirstHalf_weighted_directions_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_FirstHalf_weighted_rankings.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_FirstHalf_weighted_rankings.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_FirstHalf_weighted_rankings_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_InverseRank.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_InverseRank.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_InverseRank_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_RankCorrelation.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_RankCorrelation.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_RankCorrelation_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_RankingComparison.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_RankingComparison.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_RankingComparison_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_SecondHalf_biomarker_metrics.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_biomarker_metrics.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_SecondHalf_biomarker_metrics_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_SecondHalf_elevated_patterns.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_elevated_patterns.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_SecondHalf_elevated_patterns_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_SecondHalf_feature_importance.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_feature_importance.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_SecondHalf_feature_importance_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_SecondHalf_romano_within_study_high_performers_second_half.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_romano_within_study_high_performers_second_half.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_SecondHalf_romano_within_study_high_performers_second_half_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_SecondHalf_weighted_directions.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_weighted_directions.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_SecondHalf_weighted_directions_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_SecondHalf_weighted_rankings.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_weighted_rankings.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_SecondHalf_weighted_rankings_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_StratifiedSplit.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_StratifiedSplit.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_StratifiedSplit_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_Top50_biomarkers_comparison.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_Top50_biomarkers_comparison.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_Top50_biomarkers_comparison_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_Top50_overlap_all_three.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlap_all_three.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_Top50_overlap_all_three_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_Top50_overlap_firsthalf_secondhalf.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlap_firsthalf_secondhalf.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_Top50_overlap_firsthalf_secondhalf_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_Top50_overlap_original_firsthalf.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlap_original_firsthalf.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_Top50_overlap_original_firsthalf_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_Top50_overlap_original_secondhalf.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlap_original_secondhalf.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_Top50_overlap_original_secondhalf_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_Top50_overlaps_comprehensive.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlaps_comprehensive.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_Top50_overlaps_comprehensive_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_WStp_actual_cooccurrence_results.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_WStp_actual_cooccurrence_results.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_WStp_actual_cooccurrence_results_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_WStp_metrics_based_composite_results.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_WStp_metrics_based_composite_results.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_WStp_metrics_based_composite_results_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_WeightedRankings.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_WeightedRankings.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_WeightedRankings_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_ComprehensiveBiomarkers.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4/TSV_Romano_33692356_16S_ComprehensiveBiomarkers.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_ComprehensiveBiomarkers_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_DetailedMetrics.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4/TSV_Romano_33692356_16S_DetailedMetrics.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_DetailedMetrics_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_EmpiricalResults.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4/TSV_Romano_33692356_16S_EmpiricalResults.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_EmpiricalResults_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_analysis_comparison_summary.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4/TSV_Romano_33692356_16S_analysis_comparison_summary.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_analysis_comparison_summary_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 22
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_metrics_informed_thresholds.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4/TSV_Romano_33692356_16S_metrics_informed_thresholds.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_metrics_informed_thresholds_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Bedarf_28449715_SMG_Ext16S_TaxonomicFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Bedarf_28449715_SMG_Ext16S_TaxonomicFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Bedarf_28449715_SMG_Ext16S_TaxonomicFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Bedarf_28449715_SMG_Extracted16S.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Bedarf_28449715_SMG_Extracted16S.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Bedarf_28449715_SMG_Extracted16S_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Bedarf_28449715_SMG_Extracted16S_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Bedarf_28449715_SMG_Extracted16S_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Bedarf_28449715_SMG_Extracted16S_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Boktor_MultiStudy_SMG_Ext16S_1_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Boktor_MultiStudy_SMG_Ext16S_1_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Boktor_MultiStudy_SMG_Ext16S_1_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Boktor_MultiStudy_SMG_Ext16S_1_TaxonomicFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Boktor_MultiStudy_SMG_Ext16S_1_TaxonomicFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Boktor_MultiStudy_SMG_Ext16S_1_TaxonomicFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Boktor_MultiStudy_SMG_Ext16S_2_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Boktor_MultiStudy_SMG_Ext16S_2_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Boktor_MultiStudy_SMG_Ext16S_2_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Boktor_MultiStudy_SMG_Ext16S_2_TaxonomicFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Boktor_MultiStudy_SMG_Ext16S_2_TaxonomicFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Boktor_MultiStudy_SMG_Ext16S_2_TaxonomicFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Boktor_MultiStudy_SMG_Extracted16S_1.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Boktor_MultiStudy_SMG_Extracted16S_1.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Boktor_MultiStudy_SMG_Extracted16S_1_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Boktor_MultiStudy_SMG_Extracted16S_2.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Boktor_MultiStudy_SMG_Extracted16S_2.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Boktor_MultiStudy_SMG_Extracted16S_2_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Jo_MultiStudy_SMG_Ext16S_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Jo_MultiStudy_SMG_Ext16S_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Jo_MultiStudy_SMG_Ext16S_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Jo_MultiStudy_SMG_Ext16S_TaxonomicFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Jo_MultiStudy_SMG_Ext16S_TaxonomicFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Jo_MultiStudy_SMG_Ext16S_TaxonomicFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Jo_MultiStudy_SMG_Extracted16S.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Jo_MultiStudy_SMG_Extracted16S.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Jo_MultiStudy_SMG_Extracted16S_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Mao_MultiStudy_SMG_Ext16S_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Mao_MultiStudy_SMG_Ext16S_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Mao_MultiStudy_SMG_Ext16S_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Mao_MultiStudy_SMG_Ext16S_TaxonomicFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Mao_MultiStudy_SMG_Ext16S_TaxonomicFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Mao_MultiStudy_SMG_Ext16S_TaxonomicFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Mao_MultiStudy_SMG_Extracted16S.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Mao_MultiStudy_SMG_Extracted16S.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Mao_MultiStudy_SMG_Extracted16S_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_IndividualPerformance.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_IndividualPerformance.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_IndividualPerformance_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_Top50Comparison.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_Top50Comparison.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_Top50Comparison_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_combinations_detailed_table.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_combinations_detailed_table.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_combinations_detailed_table_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_weighted_directions.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_weighted_directions.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_weighted_directions_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_smg_ext_16s_detailed_metrics_weighted_results.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_smg_ext_16s_detailed_metrics_weighted_results.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_smg_ext_16s_detailed_metrics_weighted_results_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet1.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet1.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet1_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet2.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet2.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_top50_biomarkers_comprehensive_comparison_sheet2_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_Top8BiomarkerDirections.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_Top8BiomarkerDirections.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_Top8BiomarkerDirections_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_Top8ComprehensiveRankings.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_Top8ComprehensiveRankings.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_Top8ComprehensiveRankings_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_BiomarkerRankings.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_BiomarkerRankings.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_BiomarkerRankings_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_Composition.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_Composition.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_Composition_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_CorrectedLOSO.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_CorrectedLOSO.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_CorrectedLOSO_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_Corrected_smg_within_study_results.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_Corrected_smg_within_study_results.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_Corrected_smg_within_study_results_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_Corrected_top50_biomarkers_comprehensive_comparison.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_Corrected_top50_biomarkers_comprehensive_comparison.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_Corrected_top50_biomarkers_comprehensive_comparison_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_Ext16S_CorrectedRankings.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_Ext16S_CorrectedRankings.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_Ext16S_CorrectedRankings_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_Recomputed_smg_ext_16s_detailed_metrics.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_Recomputed_smg_ext_16s_detailed_metrics.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_Recomputed_smg_ext_16s_detailed_metrics_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_Recomputed_top50_biomarkers_comprehensive_comparison.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_Recomputed_top50_biomarkers_comprehensive_comparison.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_Recomputed_top50_biomarkers_comprehensive_comparison_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_StudyComposition.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_StudyComposition.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_StudyComposition_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Qian_MultiStudy_SMG_Ext16S_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Qian_MultiStudy_SMG_Ext16S_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Qian_MultiStudy_SMG_Ext16S_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Qian_MultiStudy_SMG_Ext16S_TaxonomicFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Qian_MultiStudy_SMG_Ext16S_TaxonomicFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Qian_MultiStudy_SMG_Ext16S_TaxonomicFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Qian_MultiStudy_SMG_Extracted16S.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Qian_MultiStudy_SMG_Extracted16S.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Qian_MultiStudy_SMG_Extracted16S_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_All1293Biomarkers.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Romano_33692356_16S_All1293Biomarkers.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_All1293Biomarkers_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_16S_AllBiomarkersOnly.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Romano_33692356_16S_AllBiomarkersOnly.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_16S_AllBiomarkersOnly_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_Ext16S_Enhanced.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Romano_33692356_SMG_Ext16S_Enhanced.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_Ext16S_Enhanced_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_Ext16S_Raw.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Romano_33692356_SMG_Ext16S_Raw.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_Ext16S_Raw_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_Ext16S_WithStudy.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Romano_33692356_SMG_Ext16S_WithStudy.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_Ext16S_WithStudy_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_Extracted16S_Aligned.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Romano_33692356_SMG_Extracted16S_Aligned.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_Extracted16S_Aligned_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_Formatted.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Romano_33692356_SMG_Formatted.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_Formatted_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_Formatted_Aligned.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Romano_33692356_SMG_Formatted_Aligned.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_Formatted_Aligned_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_ModulesAligned.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Romano_33692356_SMG_ModulesAligned.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_ModulesAligned_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_modules_formatted.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Romano_33692356_SMG_modules_formatted.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_modules_formatted_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_pathways_ALIGNED.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Romano_33692356_SMG_pathways_ALIGNED.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_pathways_ALIGNED_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Romano_33692356_SMG_pathways_formatted.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Romano_33692356_SMG_pathways_formatted.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Romano_33692356_SMG_pathways_formatted_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Wallen_34408160_SMG_Ext16S_TaxonomicFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Wallen_34408160_SMG_Ext16S_TaxonomicFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Wallen_34408160_SMG_Ext16S_TaxonomicFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Wallen_34408160_SMG_Extracted16S.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Wallen_34408160_SMG_Extracted16S.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Wallen_34408160_SMG_Extracted16S_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Wallen_34408160_SMG_Extracted16S_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_Wallen_34408160_SMG_Extracted16S_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Wallen_34408160_SMG_Extracted16S_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Bedarf_28449715_SMG_Ext16S_Raw.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Bedarf_28449715_SMG_Ext16S_Raw.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Bedarf_28449715_SMG_Ext16S_Raw_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Bedarf_28449715_SMG_Ext16S_TaxFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Bedarf_28449715_SMG_Ext16S_TaxFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Bedarf_28449715_SMG_Ext16S_TaxFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Bedarf_28449715_SMG_Ext16S_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Bedarf_28449715_SMG_Ext16S_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Bedarf_28449715_SMG_Ext16S_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Boktor_MultiStudy_SMG_Ext16S_1_Raw.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Boktor_MultiStudy_SMG_Ext16S_1_Raw.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Boktor_MultiStudy_SMG_Ext16S_1_Raw_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Boktor_MultiStudy_SMG_Ext16S_1_TaxFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Boktor_MultiStudy_SMG_Ext16S_1_TaxFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Boktor_MultiStudy_SMG_Ext16S_1_TaxFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Boktor_MultiStudy_SMG_Ext16S_1_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Boktor_MultiStudy_SMG_Ext16S_1_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Boktor_MultiStudy_SMG_Ext16S_1_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Boktor_MultiStudy_SMG_Ext16S_2_Raw.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Boktor_MultiStudy_SMG_Ext16S_2_Raw.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Boktor_MultiStudy_SMG_Ext16S_2_Raw_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Boktor_MultiStudy_SMG_Ext16S_2_TaxFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Boktor_MultiStudy_SMG_Ext16S_2_TaxFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Boktor_MultiStudy_SMG_Ext16S_2_TaxFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Boktor_MultiStudy_SMG_Ext16S_2_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Boktor_MultiStudy_SMG_Ext16S_2_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Boktor_MultiStudy_SMG_Ext16S_2_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Jo_MultiStudy_SMG_Ext16S_Raw.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Jo_MultiStudy_SMG_Ext16S_Raw.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Jo_MultiStudy_SMG_Ext16S_Raw_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Jo_MultiStudy_SMG_Ext16S_TaxFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Jo_MultiStudy_SMG_Ext16S_TaxFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Jo_MultiStudy_SMG_Ext16S_TaxFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Jo_MultiStudy_SMG_Ext16S_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Jo_MultiStudy_SMG_Ext16S_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Jo_MultiStudy_SMG_Ext16S_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Mao_MultiStudy_SMG_Ext16S_Raw.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Mao_MultiStudy_SMG_Ext16S_Raw.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Mao_MultiStudy_SMG_Ext16S_Raw_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Mao_MultiStudy_SMG_Ext16S_TaxFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Mao_MultiStudy_SMG_Ext16S_TaxFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Mao_MultiStudy_SMG_Ext16S_TaxFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Mao_MultiStudy_SMG_Ext16S_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Mao_MultiStudy_SMG_Ext16S_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Mao_MultiStudy_SMG_Ext16S_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_LachnospiraceaeGenomes.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_16S_LachnospiraceaeGenomes.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_LachnospiraceaeGenomes_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_OriginalBiomarkers.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_16S_OriginalBiomarkers.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_OriginalBiomarkers_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_DetailedMetrics.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_16S_SMG_DetailedMetrics.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_DetailedMetrics_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_DetailedMetricsNew.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_16S_SMG_DetailedMetricsNew.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_DetailedMetricsNew_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_SMG_RobustnessComparison.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_16S_SMG_RobustnessComparison.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_SMG_RobustnessComparison_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_16S_WithinStudyHighPerformers.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_16S_WithinStudyHighPerformers.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_16S_WithinStudyHighPerformers_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_Ext16S_BiomarkerCombinations.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_SMG_Ext16S_BiomarkerCombinations.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_Ext16S_BiomarkerCombinations_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_Ext16S_CorrectedRankings.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_SMG_Ext16S_CorrectedRankings.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_Ext16S_CorrectedRankings_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_Ext16S_DetailedMetrics.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_SMG_Ext16S_DetailedMetrics.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_Ext16S_DetailedMetrics_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_SMG_ExtractedBiomarkers.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_SMG_ExtractedBiomarkers.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_SMG_ExtractedBiomarkers_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_TestSave.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_TestSave.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_TestSave_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_MultiStudy_VerificationTest.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_VerificationTest.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_MultiStudy_VerificationTest_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 20
+      }
+    },
+    {
+      "file": "TSV_Qian_MultiStudy_SMG_Ext16S_Raw.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Qian_MultiStudy_SMG_Ext16S_Raw.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Qian_MultiStudy_SMG_Ext16S_Raw_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Qian_MultiStudy_SMG_Ext16S_TaxFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Qian_MultiStudy_SMG_Ext16S_TaxFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Qian_MultiStudy_SMG_Ext16S_TaxFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Qian_MultiStudy_SMG_Ext16S_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Qian_MultiStudy_SMG_Ext16S_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Qian_MultiStudy_SMG_Ext16S_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Wallen_34408160_SMG_Ext16S_Raw.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Wallen_34408160_SMG_Ext16S_Raw.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Wallen_34408160_SMG_Ext16S_Raw_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Wallen_34408160_SMG_Ext16S_TaxFixed.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Wallen_34408160_SMG_Ext16S_TaxFixed.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Wallen_34408160_SMG_Ext16S_TaxFixed_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    },
+    {
+      "file": "TSV_Wallen_34408160_SMG_Ext16S_Taxonomic.tsv",
+      "path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_Wallen_34408160_SMG_Ext16S_Taxonomic.tsv",
+      "output": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data_Chunked/TSV_Wallen_34408160_SMG_Ext16S_Taxonomic_enhanced_chunks.json",
+      "result": {
+        "status": "success",
+        "chunks": 1,
+        "metadata_fields": 21
+      }
+    }
+  ],
+  "directory_stats": {
+    "Papers": 6,
+    "Summaries": 46,
+    "TSV_Data": 150
+  }
+}

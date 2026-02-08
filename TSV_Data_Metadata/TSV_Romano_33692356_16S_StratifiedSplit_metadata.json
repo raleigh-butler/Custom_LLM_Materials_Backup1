@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_StratifiedSplit.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_StratifiedSplit.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"StratifiedSplit\"}",
+  "file_title": "",
+  "column_names": "Study, First_Half_PD, First_Half_HC, First_Half_Total, Second_Half_PD, Second_Half_HC, Second_Half_Total, Original_Performance",
+  "row_names": "Tan, Zhang, Weis, Jo, Nishiwaki, Aho, Petrov, Qian",
+  "data_dimensions": "8 rows x 8 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "Jo, Qian",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Performance Analysis",
+  "study_reference": "Romano"
+}

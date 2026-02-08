@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_FirstHalf_elevated_patterns.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_FirstHalf_elevated_patterns.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"FirstHalf_elevated_patterns\"}",
+  "file_title": "",
+  "column_names": "sample_id, pd_flag, num_elevated, elevated_biomarkers, pattern_strength",
+  "row_names": "GMPD045, GMPD017, GMPD010, GMPD105, GMPD062, GMPD002, GMPD079, GMPD097, GMPD110, GMPD086",
+  "data_dimensions": "424 rows x 5 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Biomarker Analysis",
+  "study_reference": "Romano"
+}

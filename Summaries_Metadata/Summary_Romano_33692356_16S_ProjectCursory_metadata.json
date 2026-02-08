@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_ProjectCursory.txt",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_ProjectCursory.txt\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"ProjectCursory\"}",
+  "file_title": "=== PARKINSON'S DISEASE MICROBIOME CROSS-STUDY ANALYSIS ===",
+  "content_summary": "=== PARKINSON'S DISEASE MICROBIOME CROSS-STUDY ANALYSIS === CURSORY SUMMARY ## TL;DR * Analyzed 17 microbiome studies (3,164 samples) from the Romano meta-analysis paper to analyze Parkinson's disease biomarkers. * Identified 5-7 highly consistent gut bacteria biomarkers with 74-86% reproducibility across studies. Key findings: g__Ruthenibacterium (strongest signal), g__Akkermansia (FDA-approved therapeutic target), and g__Bifidobacterium (probiotic depletion) consistently decreased in PD patients. Cross-study classification achieves ~58% accuracy. ## MAIN GOAL Identify gut microbiome biomarkers for Parkinson's disease that consistently (or, at least relatively consistently) discriminate PD from healthy controls across multiple independent studies. Attempting to overcome the cross-study ge...",
+  "analysis_strategy": "Biomarker Discovery, Cross-study Validation, Performance Comparison",
+  "key_metrics": "Accuracy: .",
+  "study_references": "Romano",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "ProjectCursory"
+}

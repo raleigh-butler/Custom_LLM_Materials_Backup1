@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_WStp_metrics_based_composite_results.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_WStp_metrics_based_composite_results.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"WStp_metrics_based_composite_results\"}",
+  "file_title": "",
+  "column_names": "Combination_Name, Panel_Size, Biomarkers, Signature_Description, Total_Impact_Score, Abs_Total_Impact_Score, Weighted_Effect_Size, Mean_Consistency, Min_P_Value, Theoretical_LR, Post_Test_Probability, Probability_Confidence, Positive_Biomarkers, Negative_Biomarkers, Selection_Method",
+  "row_names": "Top_20_Impact, Top_15_Effect, Top_15_Impact, Bidirectional_Mix_15, Top_10_Effect, Top_10_Impact, Bidirectional_Mix_10, Top_10_Consistent, Optimal_14_1, Optimal_14_2",
+  "data_dimensions": "55 rows x 15 columns",
+  "biomarker_types": "",
+  "performance_metrics": "Impact: 20, Effect: 15",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Impact Score, Effect Size, Weighted Consistency",
+  "study_reference": "Romano"
+}

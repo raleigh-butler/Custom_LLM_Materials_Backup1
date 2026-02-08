@@ -1,0 +1,128 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_WS_tp_corrected_composite_likelihood_ratios.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_corrected_composite_likelihood_ratios.tsv",
+    "document_id": "TSV_MultiStudy_16S_WS_tp_corrected_composite_likelihood_ratios",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "WS",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part3"
+    ],
+    "parent_directory": "Romano_part3",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part3",
+    "additional_info": "corrected_composite_likelihood_ratios",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 3",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "bifidobacterium"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 3202,
+    "total_words": 272,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:10.174303"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Panel_Type Panel_Size Active_Panel_Size Biomarkers Best_Method Median_AUC Std_AUC Median_LR Std_LR Mean_Correlation Diagnostic_Category CV_Folds LDA_AUC LR_AUC LDA_LR LR_LR Specific_1 1 1 Ruthenibacterium LDA 0.6695972624374835 0.0338646076146082 1.084286316252775 0.0140252776978494 0.0 Minimal 5 0.6695972624374835 0.6695972624374835 1.084286316252775 1.1928611446377733 Specific_2 2 2 Ruthenibacterium   Alistipes LR 0.6441634860050891 0.0230061220279353 1.2791886775150074 0.0381963218731913 0.1264934773115723 Minimal 5 0.6417249787955894 0.6441634860050891 1.159750251434732 1.2791886775150074 Specific_3 3 3 Ruthenibacterium   Alistipes   Parabacteroides LDA 0.641486429177269 0.0269881395797135 1.169334787105225 0.028305772779276 0.164039530298062 Minimal 5 0.641486429177269 0.641062340966921 1.169334787105225 1.2925883116266317 Specific_4 4 4 Ruthenibacterium   Alistipes   Parabacteroides   Bifidobacterium LR 0.6620163200842326 0.0329273628941025 1.3878271400442812 0.0681692695110833 0.0904755361710803 Minimal 5 0.6580679126085811 0.6620163200842326 1.3327655872397628 1.3878271400442812 Specific_5 5 5 Ruthenibacterium   Alistipes   Parabacteroides   Bifidobacterium   CAG-83 LDA 0.6847591471439851 0.0287294739194964 1.4077191086315437 0.0594764838022066 0.0678576571879358 Minimal 5 0.6847591471439851 0.6836009476177942 1.4077191086315437 1.457735525027158 Top_1 1 1 Ruthenibacterium LDA 0.6695972624374835 0.0338646076146082 1.084286316252775 0.0140252776978494 0.0 Minimal 5 0.6695972624374835 0.6695972624374835 1.084286316252775 1.1928611446377733 Top_2 2 2 Ruthenibacterium, CAG-83 LR 0.6808633851013425 0.0186458292214651 1.2271341282246584 0.032305448142192 0.027005562967826 Minimal 5 0.655593577257173 0.6808633851013425 1.1264128031682212 1.2271341282246584 Top_3 3 3 Ruthenibacterium, CAG-83, CAG-1427 LR 0.6660700184259015 0.0194984742380086 1.233144665954473 0.032394748572621 0.0853095696262681 Minimal 5 0.6403201865988125 0.6660700184259015 1.1374431769548647 1.233144665954473 Top_4 4 4 Ruthenibacterium, CAG-83, CAG-1427   1 more LR 0.6673861542511186 0.0226757396208466 1.3068206053523546 0.0468414912224434 0.0547649713529285 Minimal 5 0.6517705682782019 0.6673861542511186 1.184784965644391 1.3068206053523546 Top_5 5 5 Ruthenibacterium, CAG-83, CAG-1427   2 more LR 0.6656488549618321 0.02179935991254 1.3188454399031708 0.0489745122806372 0.0458153711326213 Minimal 5 0.660252332485157 0.6656488549618321 1.2070689840328814 1.3188454399031708 Top_10 10 10 Ruthenibacterium, CAG-83, CAG-1427   7 more LR 0.6646485917346671 0.0229688380926674 1.3428912630598189 0.056029770685655 0.0496520431483901 Minimal 5 0.6573102205258694 0.6646485917346671 1.234172586942141 1.3428912630598189 Top_15 15 15 Ruthenibacterium, CAG-83, CAG-1427   12 more LR 0.6707485156912638 0.0242104753255631 1.409755031962941 0.0748795131295283 0.0371428640697406 Minimal 5 0.6562765055131468 0.6707485156912638 1.2824637303011452 1.409755031962941 Top_20 20 19 Ruthenibacterium, CAG-83, CAG-1427   17 more LR 0.6651823579304493 0.029892444728385 1.416078430726972 0.097634796073772 0.033500965048516 Minimal 5 0.6542620865139949 0.6651823579304493 1.2826159629955682 1.",
+      "char_count": 3186,
+      "word_count": 257,
+      "start_pos": 0,
+      "end_pos": 3186,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_WS_tp_corrected_composite_likelihood_ratios.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_corrected_composite_likelihood_ratios.tsv",
+      "document_id": "TSV_MultiStudy_16S_WS_tp_corrected_composite_likelihood_ratios",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part3",
+        "organization_level": "Analysis Phase 3",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

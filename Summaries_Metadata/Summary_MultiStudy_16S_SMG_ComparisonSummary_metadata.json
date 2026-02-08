@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_MultiStudy_16S_SMG_ComparisonSummary.txt",
+  "filename_info": "{\"original_filename\": \"Summary_MultiStudy_16S_SMG_ComparisonSummary.txt\", \"file_type\": \"summary\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_ComparisonSummary\"}",
+  "file_title": "=== COMPREHENSIVE COMPARISON: THREE ANALYSIS APPROACHES ===",
+  "content_summary": "=== COMPREHENSIVE COMPARISON: THREE ANALYSIS APPROACHES === UNDERSTANDING STUDY SELECTION CRITERIA IMPACT ON PERFORMANCE ## EXECUTIVE SUMMARY We performed three distinct analyses using different study selection criteria: 1. **Comprehensive Analysis**: All 17 studies 2. **LOSO High-Performers**: 8 studies with \u226565% LOSO performance 3. **Within-Study High-Performers**: 8 studies with >70% within-study performance",
+  "analysis_strategy": "Biomarker Discovery, Cross-study Validation, Performance Comparison",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "MultiStudy",
+  "analysis_phase": "SMG_ComparisonSummary"
+}

@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_top_performers_70_percent_threshold\"}",
+  "file_title": "",
+  "column_names": "Dataset, Study, Classification_Accuracy, AUC, N_Samples, N_PD, N_HC, PD_Ratio, Selection_Criteria",
+  "row_names": "16S_OG, SMG_EXT_16S",
+  "data_dimensions": "14 rows x 9 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "Qian",
+  "threshold_information": "cutoff: 16",
+  "data_sector": "16S, SMG",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Performance Analysis",
+  "study_reference": "MultiStudy"
+}

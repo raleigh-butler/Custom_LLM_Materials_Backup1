@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_RealisticComposite.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_RealisticComposite.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"RealisticComposite\"}",
+  "file_title": "",
+  "column_names": "Panel_Size, Biomarkers, Simulation_AUC, Simulation_LR, Simulation_LR_Median, Mahalanobis_AUC, Mahalanobis_LR, Conservative_AUC, Conservative_LR, Adjusted_AUC, Adjusted_LR, Max_Individual_Effect, Mean_Individual_Effect, Effect_Size_Sum_Squares, Diagnostic_Category_Sim, Diagnostic_Category_Mahal, Individual_Effects",
+  "row_names": "1, 2, 3, 4, 5, 10, 15",
+  "data_dimensions": "7 rows x 17 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "threshold: .",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Effect Size, Biomarker Analysis",
+  "study_reference": "Romano"
+}

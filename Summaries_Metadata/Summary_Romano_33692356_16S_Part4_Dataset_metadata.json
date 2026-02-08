@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_Part4_Dataset.md",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_Part4_Dataset.md\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"Part4_Dataset\"}",
+  "file_title": "# Romano Part 4 Dataset Summary",
+  "content_summary": "# Romano Part 4 Dataset Summary ## Overview This folder contains detailed metrics-weighted analysis results and empirical validation studies. The focus is on comprehensive performance evaluation using advanced statistical metrics and establishing informed thresholds for biomarker classification. ## Keywords and Search Terms **Primary Keywords**: detailed metrics, metrics-weighted analysis, empirical validation, advanced statistical metrics, informed thresholds, biomarker classification, comprehensive evaluation, statistical optimization",
+  "analysis_strategy": "Cross-study Validation, Performance Comparison, Model Development",
+  "key_metrics": "",
+  "study_references": "Romano",
+  "processing_stage": "Part4",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "Part4_Dataset"
+}

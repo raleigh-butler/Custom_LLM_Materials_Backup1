@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_HighPerformerAnalysis.txt",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_HighPerformerAnalysis.txt\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"HighPerformerAnalysis\"}",
+  "file_title": "=== HIGH-PERFORMER SUBSET ANALYSIS RESULTS ===",
+  "content_summary": "=== HIGH-PERFORMER SUBSET ANALYSIS RESULTS === PERFORMANCE-STRATIFIED MICROBIOME BIOMARKER ANALYSIS ## EXECUTIVE SUMMARY ### Breakthrough Performance Achieved The high-performer subset analysis demonstrates that microbiome-based Parkinson's disease classification can achieve **clinically relevant performance levels** when study heterogeneity is minimized:",
+  "analysis_strategy": "Cross-study Validation, Performance Comparison, Statistical Analysis",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "HighPerformerAnalysis"
+}

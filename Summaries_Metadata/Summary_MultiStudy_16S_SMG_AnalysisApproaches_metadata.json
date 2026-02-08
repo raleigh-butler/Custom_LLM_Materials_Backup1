@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_MultiStudy_16S_SMG_AnalysisApproaches.txt",
+  "filename_info": "{\"original_filename\": \"Summary_MultiStudy_16S_SMG_AnalysisApproaches.txt\", \"file_type\": \"summary\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_AnalysisApproaches\"}",
+  "file_title": "MICROBIOME ANALYSIS APPROACHES: TAXONOMIC VS FUNCTIONAL VS GENE ANALYSIS",
+  "content_summary": "MICROBIOME ANALYSIS APPROACHES: TAXONOMIC VS FUNCTIONAL VS GENE ANALYSIS === TAXONOMIC FEATURE ANALYSIS === Definition: Identifies and quantifies \"who is there\" - the bacterial species, genera, and families present in microbiome samples. Key Characteristics: - Features represent bacterial identity (e.g., Bifidobacterium, Akkermansia, Lachnospiraceae) - Based on 16S rRNA gene sequences or shotgun metagenomics taxonomic classification - Answers: Which bacteria are present and at what abundances? - Example features: \"g__Faecalibacterium\", \"s__Akkermansia_muciniphila\"",
+  "analysis_strategy": "Performance Comparison, Statistical Analysis",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "MultiStudy",
+  "analysis_phase": "SMG_AnalysisApproaches"
+}

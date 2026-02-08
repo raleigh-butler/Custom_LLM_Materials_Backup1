@@ -1,0 +1,133 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold.tsv",
+    "document_id": "TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "SMG",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part5"
+    ],
+    "parent_directory": "Romano_part5",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part5",
+    "additional_info": "performers_70_percent_threshold",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 5",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [
+        "auc"
+      ],
+      "data_sectors": [
+        "16s_og"
+      ]
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 1025,
+    "total_words": 135,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:18.084811"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Dataset Study Classification_Accuracy AUC N_Samples N_PD N_HC PD_Ratio Selection_Criteria 16S_OG Kenna 74.1  0.741 133 39 94 29.3  Above_70 _Threshold 16S_OG Wallen251 66.3  0.663 507 238 269 46.9  Above_70 _Threshold 16S_OG Keshavarzian 65.3  0.653 65 35 30 53.8  Above_70 _Threshold 16S_OG Nishiwaki 61.8  0.618 360 236 124 65.6  Above_70 _Threshold 16S_OG Qian 60.4  0.604 90 44 46 48.9  Above_70 _Threshold 16S_OG Weis 55.5  0.555 64 23 41 35.9  Above_70 _Threshold 16S_OG Petrov 55.2  0.552 162 91 71 56.2  Above_70 _Threshold 16S_OG Wallen151 55.1  0.551 326 197 129 60.4  Above_70 _Threshold SMG_EXT_16S Qian_2020 72.8  0.728 80 29 51 36.2  Above_70 _Threshold SMG_EXT_16S Wallen_2022 66.4  0.664 724 445 279 61.5  Above_70 _Threshold SMG_EXT_16S Mao_2021 65.9  0.659 78 17 61 21.8  Above_70 _Threshold SMG_EXT_16S Jo_2022 61.2  0.612 156 84 72 53.8  Above_70 _Threshold SMG_EXT_16S Boktor_1_2023 56.4  0.564 113 83 30 73.5  Above_70 _Threshold SMG_EXT_16S Boktor_2_2023 56.1  0.561 114 61 53 53.5  Above_70 _Threshold",
+      "char_count": 1025,
+      "word_count": 149,
+      "start_pos": 0,
+      "end_pos": 1025,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold.tsv",
+      "document_id": "TSV_MultiStudy_16S_SMG_top_performers_70_percent_threshold",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part5",
+        "organization_level": "Analysis Phase 5",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [
+          "auc"
+        ],
+        "priority_terms": {
+          "16s_data": true,
+          "smg_data": true
+        }
+      }
+    }
+  ]
+}

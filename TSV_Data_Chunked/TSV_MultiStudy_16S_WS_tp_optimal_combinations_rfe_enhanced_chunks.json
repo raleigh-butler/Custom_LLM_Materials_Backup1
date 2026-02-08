@@ -1,0 +1,130 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe.tsv",
+    "document_id": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "WS",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part3"
+    ],
+    "parent_directory": "Romano_part3",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part3",
+    "additional_info": "optimal_combinations_rfe",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 3",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "bifidobacterium",
+        "akkermansia",
+        "prevotella"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 3706,
+    "total_words": 362,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:10.331072"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Combination_Type Panel_Size Biomarkers Best_Method Median_AUC Std_AUC Median_LR Std_LR Mean_Correlation Diagnostic_Category CV_Folds Feature_Indices RFE_1 1 Bifidobacterium LDA 0.6437746775467228 0.046589008670209 1.1525267567006785 0.0537888711873519 0.0 Minimal 5 [75] RFE_2 2 Bifidobacterium, Prevotella LR 0.6536456962358516 0.0432604242243371 1.2741102183202542 0.0887525748195185 -0.2446887107752735 Minimal 5 [75, 579] RFE_3 3 Bifidobacterium, Prevotella, Ruthenibacterium LR 0.6772834956567517 0.0402119650309134 1.4062655495182697 0.0955374717420852 -0.0891655603069889 Minimal 5 [75, 579, 644] RFE_4 4 Bifidobacterium, Prevotella, Alistipes, Ruthenibacterium LR 0.6820215846275335 0.0354310310917883 1.446138414255797 0.0883159620101938 -0.0557082088878743 Minimal 5 [75, 579, 27, 644] RFE_5 5 Bifidobacterium, Prevotella, UBA4285, Alistipes, Ruthenibacterium LR 0.6964990787049223 0.0342896929910032 1.5283434652105643 0.0834423910285751 -0.0636449757555193 Weak 5 [75, 579, 745, 27, 644] RFE_6 6 Bifidobacterium, Prevotella, UBA4285, Alistipes, Ruthenibacterium, Agathobacter LR 0.7055540931824166 0.0248420267139894 1.6286138896015114 0.0694265265190253 -0.0568832144738338 Weak 5 [75, 579, 745, 27, 644, 20] RFE_7 7 Copromorpha, Bifidobacterium, Prevotella, UBA4285, Alistipes, Ruthenibacterium, Agathobacter LR 0.708133719399842 0.0282470652421727 1.7137508502390062 0.0921264870630788 -0.0461071627990346 Weak 5 [210, 75, 579, 745, 27, 644, 20] RFE_8 8 Copromorpha, Bifidobacterium, Prevotella, UBA4285, Alistipes, Ruthenibacterium, Akkermansia, Agathobacter LR 0.7166096341142405 0.026282983209852 1.7842929245246042 0.0940283678481145 -0.0335457611714777 Weak 5 [210, 75, 579, 745, 27, 644, 24, 20] RFE_9 9 Copromorpha, Bifidobacterium, Prevotella, UBA4285, Alistipes, Ruthenibacterium, Akkermansia, Agathobacter, Enterocloster LR 0.7153461437220321 0.026624518939669 1.7968932514235274 0.1002898255609186 -0.0275447824728303 Weak 5 [210, 75, 579, 745, 27, 644, 24, 20, 246] RFE_10 10 Copromorpha, Bifidobacterium, Prevotella, UBA4285, Alistipes, Lachnoclostridium_B, Ruthenibacterium, Akkermansia, Agathobacter, Enterocloster LDA 0.715398789155041 0.0306212059043719 1.7513136303773786 0.1065329100952496 -0.0193386696500577 Weak 5 [210, 75, 579, 745, 27, 386, 644, 24, 20, 246] RFE_11 11 Copromorpha, Anaerofustis, Bifidobacterium, Prevotella, UBA4285, Alistipes, Lachnoclostridium_B, Ruthenibacterium, Akkermansia, Agathobacter, Enterocloster LDA 0.715714661753093 0.026576539678499 1.7862320154858853 0.0865410799064302 -0.0060861598951452 Weak 5 [210, 42, 75, 579, 745, 27, 386, 644, 24, 20, 246] RFE_12 12 Copromorpha, Anaerofustis, Bifidobacterium, Prevotella, UBA4285, Alistipes, Lachnoclostridium_B, Ruthenibacterium, Akkermansia, Agathobacter, Christensenella, Enterocloster LDA 0.7163990523822059 0.0264776629952984 1.7864920272835556 0.0866457082252277 0.0059816732000031 Weak 5 [210, 42, 75, 579, 745, 27, 386, 644, 24, 20, 183, 246] RFE_13 13 Scatomonas, Copromorpha, Anaerofustis, Bifidobacterium, Prevotella, UBA4285, Alistipes, Lachnoclostridium_B, Ruthenibacterium, Akkermansia, Agathobacter, Christensenella, Enterocloster LR 0.7188733877336141 0.0233014264691737 1.857663096028314 0.0917773365804835 0.0215021181417927 Weak 5 [652, 210, 42, 75, 579, 745, 27, 386, 644, 24, 20, 183, 246] RFE_14 14 Scatomonas, Copromorpha, Anaerofustis, Bifidobacterium, Prevotella, UBA4285, Alistipes, Lachnoclostridium_B, Ruthenibacterium, Akkermansia, Agathobacter, Raoultibacter, Christensenella, Enterocloster LDA 0.7194524874967096 0.027420212301495 1.7908234741080429 0.0904472058377035 0.0329227075095912 Weak 5 [652, 210, 42, 75, 579, 745, 27, 386, 644, 24, 20, 612, 183, 246]",
+      "char_count": 3705,
+      "word_count": 362,
+      "start_pos": 0,
+      "end_pos": 3705,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe.tsv",
+      "document_id": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part3",
+        "organization_level": "Analysis Phase 3",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

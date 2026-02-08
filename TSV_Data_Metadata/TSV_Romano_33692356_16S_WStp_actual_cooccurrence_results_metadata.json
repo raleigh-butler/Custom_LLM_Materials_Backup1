@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_WStp_actual_cooccurrence_results.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_WStp_actual_cooccurrence_results.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"WStp_actual_cooccurrence_results\"}",
+  "file_title": "",
+  "column_names": "Combination_Name, Signature_Description, Panel_Size, N_Pattern_Samples, Pattern_PD, Pattern_HC, Pattern_Prevalence, Sensitivity, Specificity, Likelihood_Ratio, Post_Test_Probability, Confidence_Level",
+  "row_names": "Ruthenibacterium + Alistipes + Parabacteroides + Akkermansia + Anaerotruncus, Ruthenibacterium + Alistipes + Parabacteroides, Ruthenibacterium + Alistipes, Ruthenibacterium",
+  "data_dimensions": "5 rows x 12 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Effect Size",
+  "study_reference": "Romano"
+}

@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_MultiStudy_16S_SMG_ModelSpecs.txt",
+  "filename_info": "{\"original_filename\": \"Summary_MultiStudy_16S_SMG_ModelSpecs.txt\", \"file_type\": \"summary\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_ModelSpecs\"}",
+  "file_title": "=== MODEL SPECIFICATIONS SUMMARY ===",
+  "content_summary": "=== MODEL SPECIFICATIONS SUMMARY === Three Dual Methodology Approaches for Parkinson's Disease Microbiome Classification ## MACHINE LEARNING ARCHITECTURE & PARAMETERS \u2022 **Model Type**: Random Forest Classifier used in all experiments (scikit-learn RandomForestClassifier) \u2022 **Ensemble Configuration**: 100 decision trees (n_estimators=100) \u2022 **Class Balancing**: Automatic class weight balancing (class_weight='balanced') to handle PD/HC imbalance \u2022 **Feature Preprocessing**: StandardScaler normalization applied before training \u2022 **Parallel Processing**: Multi-threaded execution enabled (n_jobs=-1) for computational efficiency \u2022 **Random State**: Fixed seed (random_state=42) for reproducible results across all experiments",
+  "analysis_strategy": "Cross-study Validation, Performance Comparison, Feature Selection",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "MultiStudy",
+  "analysis_phase": "SMG_ModelSpecs"
+}

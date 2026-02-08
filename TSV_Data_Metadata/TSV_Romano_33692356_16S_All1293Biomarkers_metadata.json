@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_All1293Biomarkers.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_All1293Biomarkers.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"All1293Biomarkers\"}",
+  "file_title": "",
+  "column_names": "",
+  "row_names": "",
+  "data_dimensions": "1293 rows x 1 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Biomarker Analysis, Ranking Analysis",
+  "study_reference": "Romano"
+}

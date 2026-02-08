@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_AccuracyStrategies.md",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_AccuracyStrategies.md\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"AccuracyStrategies\"}",
+  "file_title": "# Accuracy Improvement Strategies for Microbiome-Based PD Classification",
+  "content_summary": "# Accuracy Improvement Strategies for Microbiome-Based PD Classification ## \ud83c\udfaf **Current Performance Status** ### **Achieved Performance Ceiling: 69.2% ROC AUC** - **Peak performance**: SMG individual bacteria analysis - **Validation**: 66.9% ROC AUC on 16S individual bacteria analysis - **Consistent across taxonomic levels**: Individual > Genus > Family - **Model architecture**: Identical Random Forest (150 trees, depth 15) for scientific rigor",
+  "analysis_strategy": "Cross-study Validation, Performance Comparison, Model Development",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "AccuracyStrategies"
+}

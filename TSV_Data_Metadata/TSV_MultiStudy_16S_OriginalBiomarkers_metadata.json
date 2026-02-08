@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_OriginalBiomarkers.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_OriginalBiomarkers.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"OriginalBiomarkers\"}",
+  "file_title": "",
+  "column_names": "Dataset, Biomarker",
+  "row_names": "16S_OG",
+  "data_dimensions": "14 rows x 2 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Biomarker Analysis",
+  "study_reference": "MultiStudy"
+}

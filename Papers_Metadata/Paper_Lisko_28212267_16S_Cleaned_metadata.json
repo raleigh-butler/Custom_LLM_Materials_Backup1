@@ -1,0 +1,16 @@
+{
+  "source_file": "Paper_Lisko_28212267_16S_Cleaned.txt",
+  "filename_info": "{\"original_filename\": \"Paper_Lisko_28212267_16S_Cleaned.txt\", \"file_type\": \"paper\", \"author\": \"Lisko\", \"ncbi_id\": \"28212267\", \"data_type\": \"16S\", \"analysis_phase\": \"\"}",
+  "title": "Effects of Dietary Yogurt on the Healthy Human Gastrointestinal (GI) Microbiome",
+  "lead_author": "Biology Department",
+  "other_authors": "",
+  "publication_date": "4455",
+  "paper_summary": "The gastrointestinal (GI) tract performs key functions that regulate the relationship between the host and the microbiota. Research has shown numerous benefits of probiotic intake in the modulation of immune responses and human metabolic processes. However, unfavorable attention has been paid to temporal changes in the microbial composition and diversity of the GI tract. This study aimed to investigate the effects of yogurt consumption on the GI microbiome bacteria community composition, structure, and diversity during and after a short-term period (42 days). We used a multi-approach combining classical fingerprinting techniques (T-RFLPs), Sanger analyses, and Illumina MiSeq 16S rRNA gene amplicon sequencing to elucidate bacterial communities and Lactobacilli and Bifidobacteria populations within healthy adults that consume high doses of yogurt daily. Results indicated that the overall GI microbial community and diversity were method-dependent; yet, we found individual-specific changes...",
+  "key_findings": "indicated that the overall GI microbial community and diversity were method-dependent; yet, we found individual-specific changes in bacterial composition and structure in healthy subjects that consumed high doses of yogurt throughout the study.",
+  "methodology_types": "Machine Learning, Statistical Analysis, Microbiome Analysis",
+  "project_focus": "Gut Microbiome, Taxonomy",
+  "sample_information": "",
+  "geographic_region": "",
+  "data_type": "16S",
+  "ncbi_id": "28212267"
+}

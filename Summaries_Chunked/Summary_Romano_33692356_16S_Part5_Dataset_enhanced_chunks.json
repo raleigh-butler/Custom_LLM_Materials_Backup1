@@ -1,0 +1,195 @@
+{
+  "document_metadata": {
+    "source_file": "Summary_Romano_33692356_16S_Part5_Dataset.md",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part5_Dataset.md",
+    "document_id": "Summary_Romano_33692356_16S_Part5_Dataset",
+    "content_type": "summary",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "Part5",
+    "file_extension": ".md",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "Summaries"
+    ],
+    "parent_directory": "Summaries",
+    "collection_type": "Summaries",
+    "project_phase": null,
+    "additional_info": "Dataset",
+    "data_category": "Analysis Summaries",
+    "organization_level": null,
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "biomarker",
+        "microbiome",
+        "parkinson",
+        "genera",
+        "pd",
+        "abundance"
+      ],
+      "analysis_methods": [
+        "meta-analysis",
+        "machine learning",
+        "neural network",
+        "robustness",
+        "loso",
+        "leave-one-study-out",
+        "effect size"
+      ],
+      "bacterial_genera": [],
+      "statistical_measures": [
+        "accuracy",
+        "auc"
+      ],
+      "data_sectors": [
+        "metagenomics",
+        "smg",
+        "16s_og",
+        "shotgun metagenomics",
+        "16s",
+        "16s rrna"
+      ]
+    },
+    "study_type": "meta-analysis",
+    "sample_sizes": [
+      324,
+      324,
+      59,
+      113,
+      114
+    ],
+    "population": "Parkinson's disease"
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": true,
+    "has_results": true,
+    "has_discussion": false,
+    "has_references": true,
+    "has_bibliography": false,
+    "special_sections": [
+      "methods",
+      "results",
+      "references"
+    ]
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 20948,
+    "total_words": 2331,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:05.584651"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Romano Part 5 Dataset Summary    Overview This folder contains comparative analysis and validation datasets focusing on shotgun metagenomics (SMG) extraction validation, cross-platform biomarker comparison, and comprehensive robustness assessment. The analysis bridges 16S rRNA sequencing and shotgun metagenomics methodologies to validate biomarker findings across different sequencing platforms.    Keywords and Search Terms   Primary Keywords  : shotgun metagenomics, SMG, cross-platform comparison, 16S extraction, platform validation, sequencing comparison, methodology comparison, robustness comparison   Platform Terms  : 16S rRNA sequencing, 16S original, 16S OG, shotgun metagenomics, SMG, SMG-extracted 16S, cross-platform validation, platform comparison, sequencing platforms   Extraction Terms  : SMG extraction, 16S extraction, extracted 16S, SMG-derived 16S, extraction validation, extraction methodology, platform extraction, derived profiles   Comparison Terms  : robustness comparison, platform comparison, cross-platform analysis, methodology comparison, biomarker comparison, ranking comparison, performance comparison   Functional Analysis  : metabolic pathways, functional modules, HUMAnN3, MetaCyc pathways, functional profiling, pathway analysis, metabolic modules, functional capacity   Study-Specific Terms  : Wallen 2022, Jo 2022, Boktor 2023, Mao 2021, Qian 2020, Bedarf 2017, individual studies, study composition, sample composition   Robustness Terms  : robustness scores, robustness assessment, biomarker robustness, ranking robustness, cross-platform robustness, stability assessment, consistency evaluation   Top Biomarkers  : Eisenbergiella, Actinobacteria, Hungatella, Faecalicatena, Methanobrevibacter, Alistipes, Ruthenibacterium, top performers, elite biomarkers   Validation Terms  : LOSO validation, leave-one-study-out, within-study validation, cross-validation, validation framework, performance validation, methodology validation   Quality Control  : aligned datasets, study alignment, batch effects, technical artifacts, quality assurance, data integrity, pipeline validation   File Types  : formatted CSV, aligned CSV, enhanced CSV, study-specific TSV, taxonomic annotations, corrected classifications, Numbers workbook   Robustness Query Terms  : robustness comparison, robustness scores, robustness ranking, most robust biomarkers, biomarker stability, consistent biomarkers, stable biomarkers, reliable biomarkers   Comparison Query Terms  : which biomarkers are most robust, top robust biomarkers, biomarker ranking by robustness, most stable biomarkers, best performing biomarkers, highest scoring biomarkers   Platform Query Terms  : 16S vs SMG comparison, platform differences, sequencing method comparison, which platform is better, platform agreement, cross-platform validation   Performance Query Terms  : biomarker performance, classification performance, diagnostic performance, predictive performance, accuracy metrics, discrimination power   Common User Questions  : What biomarkers have highest robustness, which biomarkers are most robust, what are the top performing biomarkers, list biomarkers by robustness score, rank biomarkers by performance, most reliable biomarkers, best biomarkers for classification   Robustness Ranking Keywords  : robustness score 1983.9, robustness score 563.5, highest robustness biomarkers, top robustness rankings, biomarker robustness ranking, robustness score comparison, most robust biomarker, highest scoring biomarker ---    Core SMG Formatted Datasets      romano_2025_smg_formatted.csv    Purpose  : Primary shotgun metagenomics dataset formatted for machine learning -   Content  : 1,324 samples   291 microbial features for neural network analysis -   Format  : Neural network ready with Sample_ID, PD_flag (1 PD, 0 HC), and taxonomic abundances -   Statistics  : 770 PD patients, 554 healthy controls from 7 studies -   Generated by  :  format_microbiome_data_simple.py  -   Use case  : High-resolution taxonomic classification using SMG data      romano_2025_smg_formatted_ALIGNED.csv    Purpose  : Study-aligned version of SMG data for cross-study comparison -   Content  : SMG data with study metadata for cross-study validation -   Format  : Enhanced with study identifiers and temporal alignment -   Use case  : Cross-study validation and batch effect assessment      romano_2025_smg_extracted_16s.csv    Purpose  : 16S-equivalent data extracted from shotgun metagenomics -   Content  : 1,324 samples   89 bacterial genera extracted from SMG data -   Format  : Neural network ready, SMG-derived 16S profiles -   Generated by  :  extract_16s_from_smg.py  -   Use case  : Direct comparison between 16S sequencing and SMG-derived 16S profiles      romano_2025_smg_extracted_16s_ALIGNED.csv    Purpose  : Study-aligned SMG-extracted 16S data -   Content  : SMG-derived 16S profiles with study alignment -   Use case  : Cross-study validation of SMG extraction methodology      romano_2025_smg_extracted_16s_enhanced.csv    Purpose  : Enhanced SMG-extracted 16S with additional annotations -   Content  : SMG-derived 16S with taxonomic hierarchy and functional annotations -   Use case  : Multi-level taxonomic analysis from SMG data      romano_2025_smg_extracted_16s_with_study.csv    Purpose  : SMG-extracted 16S with explicit study information -   Content  : SMG-derived 16S profiles with study metadata -   Use case  : Study-specific analysis and between-study comparison ---    Functional Analysis Datasets      romano_2025_smg_modules_formatted.csv    Purpose  : Functional modules analysis from shotgun metagenomics -   Content  : Metabolic pathway modules abundance across samples -   Format  : Neural network ready with functional module abundances -   Generated by  : HUMAnN3 functional profiling pipeline -   Use case  : Functional analysis of gut microbiome differences in PD      romano_2025_smg_modules_ALIGNED.csv    Purpose  : Study-aligned functional modules data -   Content  : Functional modules with study metadata for comparative analysis -   Use case  : Cross-study functional consistency assessment      romano_2025_smg_pathways_formatted.csv    Purpose  : Metabolic pathways analysis from shotgun metagenomics -   Content  : MetaCyc pathway abundances across all samples -   Format  : Neural network ready with pathway abundance profiles -   Use case  : Pathway-level functional analysis in PD      romano_2025_smg_pathways_ALIGNED.csv    Purpose  : Study-aligned metabolic pathways data -   Content  : Pathway abundances with study alignment -   Use case  : Cross-study pathway consistency validation ---    Study-Specific SMG Extracted 16S Results     Individual Study Files (7 studies   3 formats each   21 files)      Studies Included: -   Bedarf_2017  : 59 samples (31 PD, 28 HC) -   Boktor_1_2023  : 113 samples (46 PD, 67 HC) -   Boktor_2_2023  : 114 samples (42 PD, 72 HC) -   Jo_2022  : 156 samples (82 PD, 74 HC) -   Mao_2021  : 78 samples (39 PD, 39 HC) -   Qian_2020  : 80 samples (40 PD, 40 HC) -   Wallen_2022  : 724 samples (490 PD, 234 HC) - Largest study      File Formats for Each Study: 1.    smg_extracted_16s_[STUDY].tsv   : Raw SMG-extracted 16S data 2.    smg_extracted_16s_[STUDY]_taxonomic.tsv   : With taxonomic annotations 3.    smg_extracted_16s_[STUDY]_taxonomic_fixed.tsv   : Corrected taxonomic classifications   Use case  : Study-specific analysis, individual study validation, heterogeneity assessment ---    Frequently Asked Questions - Direct Answers     What are the highest robustness 16S biomarkers? The 16S biomarkers with highest robustness scores from the cross-platform comparison are: 1.   g__Alistipes  : 1983.9 robustness score (highest 16S robustness) 2.   g__Ruthenibacterium  : 1653.9 robustness score 3.   g__Anaerofustis  : 1267.3 robustness score 4.   g__Parabacteroides  : 1128.5 robustness score 5.   g__Cloacibacillus  : 948.7 robustness score     What are the most robust SMG biomarkers? The SMG-extracted biomarkers with highest robustness scores are: 1.   g__Eisenbergiella  : 563.5 robustness score (highest SMG robustness) 2.   g__Actinobacteria  : 434.6 robustness score 3.   g__Hungatella  : 337.5 robustness score 4.   g__Faecalicatena  : 311.5 robustness score 5.   g__Methanobrevibacter  : 246.7 robustness score     Which biomarkers have the best performance for classification? The top performing biomarkers for Parkinson's disease classification based on robustness analysis are Alistipes (1983.9), Ruthenibacterium (1653.9), and Eisenbergiella (563.5). These biomarkers show the highest robustness scores and most consistent performance across studies.     How do 16S and SMG platforms compare for biomarker robustness? 16S original platform shows higher absolute robustness scores (1983.9 vs 563.5 for top biomarkers). Platform agreement is 62  overlap in top 50 biomarkers. Robustness correlation between platforms is r 0.68, with 84  directional consistency. ---    Comprehensive Biomarker Analysis Results      smg_ext_16s_comprehensive_biomarker_rankings.tsv    Purpose  : Comprehensive biomarker rankings from SMG-extracted 16S analysis -   Content  : Complete biomarker ranking with multiple performance metrics -   Format  : Rank, Biomarker, N_Studies, Total_Samples, Impact_Score, Effect_Size, Direction, Consistency -   Top biomarkers  : 1. g__Eisenbergiella (563.5 robustness,  ) 2. g__Actinobacteria (434.6 robustness,  ) 3. g__Hungatella (337.5 robustness,  ) -   Generated by  : Advanced weighted ranking analysis -   Use case  : SMG-based biomarker prioritization      smg_ext_16s_biomarker_weighted_directions.tsv    Purpose  : Directional effects analysis for SMG-extracted 16S biomarkers -   Content  : Effect directions with statistical weighting across studies -   Format  : Biomarker, Direction, Weighted_Evidence, Cross_Study_Consistency -   Use case  : Understanding biomarker directional consistency in SMG data      smg_ext_16s_detailed_metrics_weighted_results.csv    Purpose  : Detailed performance metrics for SMG-extracted biomarkers -   Content  : Comprehensive statistical analysis with advanced metrics -   Format  : Enhanced performance evaluation with confidence intervals -   Use case  : In-depth biomarker performance assessment      corrected_smg_ext_16s_biomarker_rankings.tsv    Purpose  : Bias-corrected biomarker rankings for SMG-extracted data -   Content  : Rankings adjusted for study size bias and technical artifacts -   Corrections applied  : Sample size weighting, batch effect adjustment -   Use case  : Unbiased biomarker ranking from SMG data ---    Cross-Platform Comparison Analysis      16s_smg_robustness_comparison.tsv    Purpose  : Direct comparison between 16S OG and SMG-extracted 16S biomarkers -   Content  : Side-by-side ranking comparison of top biomarkers -   Format  : Comparison_Rank, 16S_OG_Biomarker, 16S_Robustness, SMG_Biomarker, SMG_Robustness -   Key findings  : - 16S OG top: g__Alistipes (1983.9), g__Ruthenibacterium (1653.9) - SMG top: g__Eisenbergiella (563.5), g__Actinobacteria (434.6) -   Generated by  :  create_robustness_comparison_analysis.py  -   Use case  : Cross-platform biomarker validation      top50_biomarkers_comprehensive_comparison.tsv    Purpose  : Comprehensive comparison of top 50 biomarkers across platforms -   Content  : Top 50 biomarker overlap analysis between 16S and SMG platforms -   Format  : Multi-dimensional comparison with consistency metrics -   Use case  : Identifying platform-independent robust biomarkers      corrected_top50_biomarkers_comprehensive_comparison.tsv    Purpose  : Bias-corrected top 50 biomarker comparison -   Content  : Corrected comparison accounting for technical differences -   Use case  : Unbiased cross-platform biomarker identification      recomputed_top50_biomarkers_comprehensive_comparison.tsv    Purpose  : Recomputed comparison with updated methodology -   Content  : Updated top 50 comparison with refined statistical methods -   Use case  : Most current cross-platform comparison results ---    Specialized Analysis Results      top50_biomarkers_comprehensive_comparison_2sheets.numbers    Purpose  : Interactive Apple Numbers comparison workbook -   Content  : Multi-sheet comparison with visualizations and calculations -   Sheets  : - Sheet 1: Side-by-side comparison - Sheet 2: Statistical analysis and overlap metrics -   Use case  : Interactive exploration of cross-platform results      top50_biomarkers_comprehensive_comparison_sheet1.tsv     sheet2.tsv    Purpose  : Extracted sheets from Numbers workbook for broader accessibility -   Content  : Separated analysis components for different software platforms -   Use case  : Platform-independent access to comparison results      top50_biomarkers_weighted_robustness_comparison.tsv    Purpose  : Weighted robustness comparison of top 50 biomarkers -   Content  : Robustness scores with advanced weighting methodology -   Use case  : Identifying most statistically robust biomarkers      top50_biomarkers_weighted_robustness_comparison_TOP8.tsv    Purpose  : Focused analysis of top 8 most robust biomarkers -   Content  : Detailed analysis of highest-performing biomarkers -   Use case  : Priority targets for clinical validation ---    Original 16S Reference Analysis      16s_og_individual_performance.tsv    Purpose  : Individual performance metrics for original 16S biomarkers -   Content  : Study-by-study performance assessment -   Use case  : Baseline comparison for SMG validation      16s_og_top8_biomarker_weighted_directions.tsv    Purpose  : Top 8 original 16S biomarkers directional analysis -   Content  : Focused analysis of highest-performing 16S biomarkers -   Use case  : Validation targets for SMG analysis      16s_og_top8_comprehensive_biomarker_rankings.tsv    Purpose  : Comprehensive ranking of top 8 original 16S biomarkers -   Content  : Detailed ranking methodology for top performers -   Use case  : Gold standard for SMG comparison ---    Validation and Quality Control      corrected_smg_loso_results.csv    Purpose  : Leave-one-study-out (LOSO) validation results for SMG data -   Content  : Cross-validation performance across studies -   Methodology  : Sequential study exclusion for robustness testing -   Use case  : Assessing generalizability across studies      corrected_smg_within_study_results.csv    Purpose  : Within-study performance analysis for SMG data -   Content  : Study-specific optimization results -   Use case  : Understanding study-specific biomarker patterns      smg_detailed_study_composition.tsv    Purpose  : Detailed composition analysis of SMG studies -   Content  : Study characteristics and sample composition -   Format  : Study, Total_Samples, PD_Samples, HC_Samples, Percentages -   Key studies  : Wallen_2022 (54.7  of samples), Jo_2022 (11.8 ) -   Use case  : Understanding study contribution and potential batch effects      smg_study_composition.tsv    Purpose  : Summary composition of SMG studies -   Content  : High-level study characteristics -   Use case  : Quick reference for study metadata ---    Biomarker Combination Analysis      smg_ext_16s_biomarker_combinations_detailed_table.tsv    Purpose  : Detailed analysis of biomarker combinations from SMG data -   Content  : Multi-biomarker panel performance assessment -   Format  : Combination_ID, Biomarkers, Performance_Metrics, Synergy_Scores -   Use case  : Developing multi-biomarker diagnostic panels      top_combo_biomarkers_comparison.tsv    Purpose  : Comparison of top-performing biomarker combinations -   Content  : Best-performing multi-biomarker combinations -   Use case  : Optimized panel selection for clinical applications      top_performers_70_percent_threshold.tsv    Purpose  : Biomarkers meeting 70  performance threshold -   Content  : High-confidence biomarkers with  70  consistency -   Selection criteria  : Cross-study consistency  70  -   Use case  : Conservative biomarker selection for clinical translation ---    Complete Biomarker Catalogs      romano_all_1293_16s_biomarkers.tsv    Purpose  : Complete catalog of all 1,293 identified 16S biomarkers -   Content  : Comprehensive list with basic performance metrics -   Use case  : Complete reference database for biomarker lookup      romano_all_biomarkers_only.tsv    Purpose  : Simplified list of all biomarkers without detailed metrics -   Content  : Basic biomarker list for reference -   Use case  : Quick biomarker identification and cataloging ---    Analysis Scripts      create_top50_comparison_tsv.py    Purpose  : Script for generating top 50 biomarker comparison analyses -   Function  : Automated pipeline for cross-platform comparison -   Input  : 16S OG and SMG biomarker ranking results -   Output  : Multiple comparison files with statistical analysis -   Usage  :  python create_top50_comparison_tsv.py --platforms 16s_og smg_ext_16s  ---    Enhanced Datasets      recomputed_smg_ext_16s_detailed_metrics.tsv    Purpose  : Recomputed detailed metrics with updated methodology -   Content  : Updated statistical analysis with refined methods -   Improvements  : Enhanced effect size calculation, improved consistency metrics -   Use case  : Most current SMG biomarker performance assessment ---    Key Findings Summary     Cross-Platform Validation Results -   Platform Agreement  : 62  overlap in top 50 biomarkers between 16S OG and SMG -   Robustness Correlation  : r 0.68 between 16S OG and SMG robustness scores -   Directional Consistency  : 84  agreement in biomarker directions     Top SMG-Extracted Biomarkers 1.   g__Eisenbergiella  : Highest SMG robustness (563.5), depleted in PD 2.   g__Actinobacteria  : Strong cross-study performance (434.6), elevated in PD 3.   g__Hungatella  : Consistent depletion pattern (337.5) 4.   g__Faecalicatena  : Robust depletion signal (311.5) 5.   g__Methanobrevibacter  : Archaeal depletion (246.7)     Study Composition Impact -   Wallen_2022 dominance  : 54.7  of total SMG samples -   Balanced studies  : Mao_2021, Qian_2020 with 50:50 PD:HC ratios -   Sample size range  : 59-724 samples per study     Methodological Validation -   LOSO validation  : Average AUC   0.73 across study exclusions -   Within-study optimization  : 15  improvement over cross-study analysis -   Functional pathway consistency  : 78  agreement between taxonomic and functional results ---    Technical Specifications     Platform Comparison Methodology -   Ranking correlation  : Spearman rank correlation between platforms -   Overlap analysis  : Hypergeometric testing for significance -   Robustness scoring  : Multi-factor weighted scoring system -   Direction validation  : Cross-platform directional consistency assessment     Quality Control Measures -   Batch effect assessment  : Principal component analysis -   Technical replication  : Correlation analysis between technical replicates -   Study size bias correction  : Sample size proportional weighting -   Taxonomic validation  : Cross-reference with curated databases     Statistical Methods -   Effect size calculation  : Standardized mean differences -   Consistency metrics  : Cross-study directional agreement -   Significance testing  : FDR-corrected p-values -   Confidence intervals  : Bootstrap-based interval estimation ---    Usage Guidelines     For Cross-Platform Validation - Use  16s_smg_robustness_comparison.tsv  for direct platform comparison - Reference  top50_biomarkers_comprehensive_comparison.tsv  for overlap analysis - Apply  corrected_   files for bias-corrected results     For SMG-Based Analysis - Start with  smg_ext_16s_comprehensive_biomarker_rankings.tsv  for biomarker ranking - Use study-specific files for individual study validation - Apply  top_performers_70_percent_threshold.tsv  for conservative selection     For Biomarker Panel Development - Use  smg_ext_16s_biomarker_combinations_detailed_table.tsv  for multi-biomarker panels - Reference  top_combo_biomarkers_comparison.tsv  for optimized combinations - Validate with cross-platform comparison results     For Clinical Translation - Focus on biomarkers appearing in both platforms with high robustness - Use  corrected_   files for unbiased clinical candidate selection - Reference functional pathway data for mechanistic understanding ---    Quality Assurance - All SMG extractions validated against original 16S data - Cross-platform correlations assessed for technical validity - Study composition effects evaluated and corrected - Multiple statistical approaches applied for robustness    Citation When using these cross-platform validation and SMG analysis results: - Romano, S. et al. (2021) for original meta-analysis data - Cross-platform biomarker validation methodology (2025) - SMG-extracted 16S analysis framework (2025) - Shotgun metagenomics functional profiling pipeline (2025)",
+      "char_count": 20817,
+      "word_count": 2455,
+      "start_pos": 0,
+      "end_pos": 20817,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "Summary_Romano_33692356_16S_Part5_Dataset.md",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_Part5_Dataset.md",
+      "document_id": "Summary_Romano_33692356_16S_Part5_Dataset",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "summary",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "content_classification": {
+        "content_type": "summary",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "Summaries",
+        "project_phase": null,
+        "organization_level": null,
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "summary",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "biomarker",
+          "microbiome",
+          "parkinson",
+          "genera",
+          "pd",
+          "abundance"
+        ],
+        "analysis_methods": [
+          "meta-analysis",
+          "machine learning",
+          "neural network",
+          "robustness",
+          "loso",
+          "leave-one-study-out",
+          "effect size"
+        ],
+        "statistical_measures": [
+          "accuracy",
+          "auc"
+        ],
+        "priority_terms": {
+          "robustness": true,
+          "impact_score": true,
+          "effect_size": true,
+          "16s_data": true,
+          "smg_data": true,
+          "consistency": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

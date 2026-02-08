@@ -1,0 +1,138 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_Romano_33692356_16S_SecondHalf_feature_importance.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_feature_importance.tsv",
+    "document_id": "TSV_Romano_33692356_16S_SecondHalf_feature_importance",
+    "content_type": "tsv",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "SecondHalf",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part4.2"
+    ],
+    "parent_directory": "Romano_part4.2",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part4.2",
+    "additional_info": "feature_importance",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 4.2",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "biomarker"
+      ],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 725,
+    "total_words": 42,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:13.235617"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "biomarker importance g__Lachnoclostridium_B 0.0967056178758232 g__Scatomorpha 0.0819134603657188 g__Anaerofustis 0.0774066469167184 g__Ruthenibacterium 0.0753890107094982 g__Clostridium_AQ 0.0745548882304848 g__Bifidobacterium 0.0737755972120601 g__Scatomonas 0.0645783436054842 g__Clostridium_A 0.0608474553459753 g__Fimivivens 0.0547464849155048 g__Faecalibacterium 0.0506038858201922 g__Prevotella 0.0408322177235057 g__Limiplasma 0.0383472661920903 g__Actinomyces 0.0373023922280179 g__Anaerotruncus 0.0340556640034229 g__Copromonas 0.0302036222931291 g__Christensenella 0.0301118837653832 g__Agathobacter 0.028219209458145 g__Copromorpha 0.019006669201024 g__Alistipes 0.0170736738755638 g__Roseburia 0.",
+      "char_count": 708,
+      "word_count": 42,
+      "start_pos": 0,
+      "end_pos": 708,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_Romano_33692356_16S_SecondHalf_feature_importance.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_SecondHalf_feature_importance.tsv",
+      "document_id": "TSV_Romano_33692356_16S_SecondHalf_feature_importance",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part4.2",
+        "organization_level": "Analysis Phase 4.2",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "biomarker"
+        ],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

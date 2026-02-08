@@ -1,0 +1,144 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_Romano_33692356_16S_Top50_overlap_all_three.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlap_all_three.tsv",
+    "document_id": "TSV_Romano_33692356_16S_Top50_overlap_all_three",
+    "content_type": "tsv",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "Top50",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part4.2"
+    ],
+    "parent_directory": "Romano_part4.2",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part4.2",
+    "additional_info": "overlap_all_three",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 4.2",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "biomarker"
+      ],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "faecalibacterium",
+        "lactobacillus",
+        "bifidobacterium",
+        "akkermansia",
+        "desulfovibrio"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 928,
+    "total_words": 154,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:15.407566"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Biomarker Original_Rank FirstHalf_Rank SecondHalf_Rank Original_Effect_Size FirstHalf_Effect_Size SecondHalf_Effect_Size Faecalibacterium 15 17 1 257.1 200.8 334.6 Ruthenibacterium 1 1 9 519.4 374.5 287.3 Alistipes 2 5 6 412.2 253.0 295.1 CAG-83 7 2 12 328.8 317.2 265.6 Alistipes_A 5 29 2 353.8 179.6 327.7 Desulfovibrio 18 3 3 250.0 295.7 314.1 Akkermansia 3 11 15 387.1 224.6 252.5 Bifidobacterium 9 4 19 321.8 256.1 236.1 Copromorpha 48 32 4 168.0 176.2 307.1 BX7 35 6 34 203.4 241.5 198.3 Butyricimonas 16 35 11 257.0 168.6 275.8 Fusicatenibacter 11 26 31 294.7 186.8 200.1 Cloacibacillus 17 15 48 251.1 207.8 176.9 CAG-302 50 16 47 163.6 203.5 178.1 Scatomorpha 24 27 17 230.3 185.7 247.5 Limiplasma 21 19 21 237.2 198.9 235.5 Faecousia 39 22 30 192.4 197.9 202.7 Clostridium_A 28 30 28 220.0 178.5 208.5 Merdibacter 44 28 45 179.2 185.4 184.7 Lactobacillus 30 42 40 213.4 159.8 192.1 Fimimonas 34 49 42 203.8 155.3 191.",
+      "char_count": 926,
+      "word_count": 154,
+      "start_pos": 0,
+      "end_pos": 926,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_Romano_33692356_16S_Top50_overlap_all_three.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4.2/TSV_Romano_33692356_16S_Top50_overlap_all_three.tsv",
+      "document_id": "TSV_Romano_33692356_16S_Top50_overlap_all_three",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part4.2",
+        "organization_level": "Analysis Phase 4.2",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "biomarker"
+        ],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

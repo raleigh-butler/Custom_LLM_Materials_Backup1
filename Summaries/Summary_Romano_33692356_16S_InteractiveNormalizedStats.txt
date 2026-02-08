@@ -1,0 +1,42 @@
+Interactive Normalized Ranking Scatterplot Statistics
+=======================================================
+
+Dataset Coverage:
+  Biomarkers in all three datasets: 623
+  Original rank range: 1-678
+  First Half rank range: 1-995
+  Second Half rank range: 1-987
+
+Overall Normalized Rankings Correlation:
+  Spearman ρ: 0.579 (p = 5.90e-57)
+  Pearson r: 0.486
+
+By Consistency Category:
+  Variable Consistency: 156 biomarkers
+    Spearman ρ: 0.425 (p = 3.16e-08)
+    Pearson r: 0.103
+    Mean CV: 0.790
+
+  Moderate Consistency: 311 biomarkers
+    Spearman ρ: 0.418 (p = 1.36e-14)
+    Pearson r: 0.284
+    Mean CV: 0.430
+
+  High Consistency: 156 biomarkers
+    Spearman ρ: 0.840 (p = 1.02e-42)
+    Pearson r: 0.854
+    Mean CV: 0.172
+
+Performance Analysis:
+  Consistent top performers (both ≤0.1): 63 biomarkers
+  Top consistent performers:
+    Ruthenibacterium: First=1, Second=9
+    Alistipes: First=5, Second=6
+    CAG-83: First=2, Second=12
+    Desulfovibrio: First=3, Second=3
+    Akkermansia: First=11, Second=15
+    Bifidobacterium: First=4, Second=19
+    Faecalibacterium: First=17, Second=1
+    Alistipes_A: First=29, Second=2
+    Limiplasma: First=19, Second=21
+    Butyricimonas: First=35, Second=11

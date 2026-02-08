@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_InteractiveNormalizedStats.txt",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_InteractiveNormalizedStats.txt\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"InteractiveNormalizedStats\"}",
+  "file_title": "Interactive Normalized Ranking Scatterplot Statistics",
+  "content_summary": "Interactive Normalized Ranking Scatterplot Statistics ======================================================= Dataset Coverage: Biomarkers in all three datasets: 623 Original rank range: 1-678 First Half rank range: 1-995 Second Half rank range: 1-987 Overall Normalized Rankings Correlation: Spearman \u03c1: 0.579 (p = 5.90e-57) Pearson r: 0.486",
+  "analysis_strategy": "Performance Comparison, Statistical Analysis",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "InteractiveNormalizedStats"
+}

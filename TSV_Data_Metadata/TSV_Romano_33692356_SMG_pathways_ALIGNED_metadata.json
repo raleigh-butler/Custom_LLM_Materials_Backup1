@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_SMG_pathways_ALIGNED.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_SMG_pathways_ALIGNED.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"SMG\", \"analysis_phase\": \"pathways_ALIGNED\"}",
+  "file_title": "",
+  "column_names": "Sample_ID, PD_flag, ko00010, ko00020, ko00030, ko00040, ko00051, ko00052, ko00053, ko00061, ko00071, ko00072, ko00100, ko00121, ko00130, ko00190, ko00195, ko00196, ko00220, ko00230",
+  "row_names": "SMG_Sample_1, SMG_Sample_2, SMG_Sample_3, SMG_Sample_4, SMG_Sample_5, SMG_Sample_6, SMG_Sample_7, SMG_Sample_8, SMG_Sample_9, SMG_Sample_10",
+  "data_dimensions": "1324 rows x 146 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "SMG",
+  "analysis_type": "Single study",
+  "analysis_focus": "",
+  "study_reference": "Romano"
+}

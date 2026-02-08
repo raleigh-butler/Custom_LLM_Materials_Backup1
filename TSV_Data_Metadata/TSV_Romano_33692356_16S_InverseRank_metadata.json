@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_InverseRank.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_InverseRank.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"InverseRank\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Present_Count, Original_Rank, First_Half_Rank, Second_Half_Rank, Original_Inverse_Rank, FirstHalf_Inverse_Rank, SecondHalf_Inverse_Rank, Mean_Inverse_Rank, Max_Inverse_Rank, Min_Inverse_Rank",
+  "row_names": "Ruthenibacterium, Faecalibacterium, Alistipes, Alistipes_A, CAG-83, Desulfovibrio, Akkermansia, Bifidobacterium, Parabacteroides, Copromorpha",
+  "data_dimensions": "888 rows x 11 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Biomarker Analysis, Ranking Analysis",
+  "study_reference": "Romano"
+}

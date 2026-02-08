@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Bedarf_28449715_SMG_Ext16S_Taxonomic.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Bedarf_28449715_SMG_Ext16S_Taxonomic.tsv\", \"file_type\": \"tsv\", \"author\": \"Bedarf\", \"ncbi_id\": \"28449715\", \"data_type\": \"SMG\", \"analysis_phase\": \"Ext16S_Taxonomic\"}",
+  "file_title": "",
+  "column_names": "Sample_ID, PD_flag, g__Absiella_abundance, g__Absiella_kingdom, g__Absiella_phylum, g__Absiella_class, g__Absiella_order, g__Absiella_family, g__Absiella_ncbi_id, g__Acetobacter_abundance, g__Acetobacter_kingdom, g__Acetobacter_phylum, g__Acetobacter_class, g__Acetobacter_order, g__Acetobacter_family, g__Acetobacter_ncbi_id, g__Acidaminococcus_abundance, g__Acidaminococcus_kingdom, g__Acidaminococcus_phylum, g__Acidaminococcus_class",
+  "row_names": "SMG_Sample_1266, SMG_Sample_1267, SMG_Sample_1268, SMG_Sample_1269, SMG_Sample_1270, SMG_Sample_1271, SMG_Sample_1272, SMG_Sample_1273, SMG_Sample_1274, SMG_Sample_1275",
+  "data_dimensions": "58 rows x 571 columns",
+  "biomarker_types": "Erysipelotrichaceae, Acidaminococcaceae, Actinomycetaceae, Moraxellaceae, Acetobacteraceae",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S, SMG",
+  "analysis_type": "Single study",
+  "analysis_focus": "",
+  "study_reference": "Bedarf"
+}

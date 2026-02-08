@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_RankCorrelation.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_RankCorrelation.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"RankCorrelation\"}",
+  "file_title": "",
+  "column_names": "Comparison, N_Biomarkers, Pearson_r, Pearson_p, Spearman_rho, Spearman_p, Mean_Abs_Diff",
+  "row_names": "Original vs First_Half, Original vs Second_Half, First_Half vs Second_Half",
+  "data_dimensions": "3 rows x 7 columns",
+  "biomarker_types": "Original vs",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Biomarker Analysis, Ranking Analysis",
+  "study_reference": "Romano"
+}

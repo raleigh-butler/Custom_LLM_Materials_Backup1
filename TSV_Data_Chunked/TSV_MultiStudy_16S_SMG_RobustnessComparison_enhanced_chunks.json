@@ -1,0 +1,130 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_SMG_RobustnessComparison.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_16S_SMG_RobustnessComparison.tsv",
+    "document_id": "TSV_MultiStudy_16S_SMG_RobustnessComparison",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "SMG",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part6"
+    ],
+    "parent_directory": "Romano_part6",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part6",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 6",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "lachnospiraceae"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 4310,
+    "total_words": 465,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:37.155987"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Comparison_Rank 16S_OG_Biomarker 16S_Taxonomic_Family 16S_OG_Robustness 16S_OG_Direction SMG_EXT_16S_Biomarker SMG_Taxonomic_Family SMG_EXT_16S_Robustness SMG_EXT_16S_Direction 1 g__Alistipes Rikenellaceae 1983.9   g__Eisenbergiella Lachnospiraceae 563.5   2 g__Ruthenibacterium Oscillospiraceae 1653.9   g__Actinobacteria \"Phylum, not Genus\" 434.6   3 g__Anaerofustis Eubacteriaceae 1267.3   g__Hungatella Lachnospiraceae 337.5   4 g__Parabacteroides Tannerellaceae 1128.5   g__Faecalicatena Lachnospiraceae 311.5   5 g__Cloacibacillus Synergistaceae 948.7   g__Methanobrevibacter Methanobacteriaceae 246.7   6 g__Fusicatenibacter Lachnospiraceae 808.6   g__Alloscardovia Bifidobacteriaceae 235.1   7 g__Bilophila Desulfovibrionaceae 766.6   g__Akkermansia Akkermansiaceae 210.2   8 g__Alistipes_A Rikenellaceae 731.9   g__Acidaminococcus Acidaminococcaceae 192.6   9 g__Faecalibacterium Oscillospiraceae 695.8   g__Bifidobacterium Bifidobacteriaceae 188.5   10 g__Fimivivens Oscillospiraceae 608.5   g__Collinsella Coriobacteriaceae 186.8   11 g__Dysosmobacter Oscillospiraceae 602.5   g__Intestinimonas Ruminococcaceae 177.8   12 g__Scatomorpha Lachnospiraceae 583.1   g__Pseudoflavonifractor Oscillospiraceae 177.6   13 g__Spyradocola Christensenellaceae 574.9   g__Haemophilus Pasteurellaceae 172.1   14 g__Butyricimonas Odoribacteraceae 573.0   g__Prevotella Prevotellaceae 170.3   15 g__Limiplasma Acholeplasmataceae 566.0   g__Oscillibacter Oscillospiraceae 138.4   16 g__BX7 Unknown 563.5   g__Lactobacillus Lactobacillaceae 131.4   17 g__CAG-41 Unknown 558.5   g__Rikenellaceae Rikenellaceae 131.1   18 g__Desulfovibrio Desulfovibrionaceae 526.5   g__Dialister Veillonellaceae 120.6   19 g__Agathobaculum Butyricicoccaceae 497.5   g__Actinomyces Actinomycetaceae 119.1   20 g__UBA1774 Unknown 497.1   g__Micrococcales \"Order, not Genus\" 118.1   21 g__Blautia_A Lachnospiraceae 481.4   g__Veillonella Veillonellaceae 112.3   22 g__Eisenbergiella Lachnospiraceae 447.3   g__Enterococcus Enterococcaceae 104.6   23 g__Akkermansia Akkermansiaceae 442.6   g__Alistipes Rikenellaceae 100.9   24 g__Copromorpha Copromorphidae 413.8   g__Escherichia Enterobacteriaceae 94.9   25 g__Anaerotruncus Oscillospiraceae 386.4   g__Faecalitalea Erysipelotrichaceae 87.9   26 g__CAG-83 Unknown 364.0   g__Clostridiales \"Order, not Genus\" 84.2   27 g__UBA3857 Unknown 356.9   g__Barnesiella Barnesiellaceae 80.7   28 g__Haemophilus_D Pasteurellaceae 351.1   g__Odoribacter Odoribacteraceae 76.2   29 g__Agathobacter Lachnospiraceae 339.5   g__Parabacteroides Tannerellaceae 74.8   30 g__Limosilactobacillus Lactobacillaceae 327.6   g__Parascardovia Bifidobacteriaceae 72.9   31 g__CAG-177 Unknown 322.3   g__Porphyromonas Porphyromonadaceae 72.3   32 g__Enterocloster Lachnospiraceae 317.1   g__Atopobium Atopobiaceae 70.4   33 g__Lachnoclostridium_B Lachnospiraceae 308.1   g__Blautia Lachnospiraceae 65.3   34 g__Lawsonibacter Oscillospiraceae 271.8   g__Dorea Lachnospiraceae 65.0   35 g__Bariatricus Lachnospiraceae 264.7   g__Flavonifractor Oscillospiraceae 63.6   36 g__Clostridium_AQ Clostridiaceae 261.8   g__Pseudomonas Pseudomonadaceae 59.1   37 g__Christensenella Christensenellaceae 254.6   g__Anaerotruncus Oscillospiraceae 52.6   38 g__Ventricola Lachnospiraceae 232.5   g__Anaerostipes Lachnospiraceae 50.6   39 g__Pseudobutyricicoccus Lachnospiraceae 232.2   g__Weissella Lactobacillaceae 50.4   40 g__Bifidobacterium Bifidobacteriaceae 221.7   g__Fusicatenibacter Lachnospiraceae 43.7   41 g__Peptoniphilus_A Peptoniphilaceae 221.2   g__Coprobacter Barnesiellaceae 41.8   42 g__Lactobacillus Lactobacillaceae 220.9   g__Pediococcus Lactobacillaceae 41.4   43 g__GCA-900066905 Unknown 218.1   g__Megasphaera Veillonellaceae 36.1   44 g__Campylobacter_A Campylobacteraceae 217.3   g__Acinetobacter Moraxellaceae 35.1   45 g__Oliverpabstia Lachnospiraceae 216.7   g__Lactococcus Streptococcaceae 32.1   46 g__GCA-900199385 Unknown 214.0   g__Bacteroides Bacteroidaceae 30.2   47 g__UBA1685 Unknown 210.6   g__Erysipelatoclostridium Coprobacillaceae 29.9   48 g__Formimonas Peptococcaceae 206.6   g__Butyrivibrio Lachnospiraceae 28.9   49 g__Angelakisella Oscillospiraceae 196.4   g__Sutterella Sutterellaceae 26.5   50 g__Massilistercora Unknown 193.7   g__Phascolarctobacterium Acidaminococcaceae 26.4",
+      "char_count": 4308,
+      "word_count": 365,
+      "start_pos": 0,
+      "end_pos": 4308,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_SMG_RobustnessComparison.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part6/TSV_MultiStudy_16S_SMG_RobustnessComparison.tsv",
+      "document_id": "TSV_MultiStudy_16S_SMG_RobustnessComparison",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part6",
+        "organization_level": "Analysis Phase 6",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "robustness": true,
+          "16s_data": true,
+          "smg_data": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

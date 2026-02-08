@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_IndividualPerformance.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_IndividualPerformance.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"IndividualPerformance\"}",
+  "file_title": "",
+  "column_names": "Study, Classification_Accuracy, AUC, N_Samples, N_PD, N_HC, PD_Ratio, Performance_Category, Rank",
+  "row_names": "Kenna, Wallen251, Keshavarzian, Nishiwaki, Qian, Weis, Petrov, Wallen151, Cirstea, Tan",
+  "data_dimensions": "17 rows x 9 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "Jo, Qian",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Ranking Analysis, Performance Analysis",
+  "study_reference": "MultiStudy"
+}

@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_Top8BiomarkerDirections.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_Top8BiomarkerDirections.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"Top8BiomarkerDirections\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Study, Sample_Size, PD_Count, HC_Count, Effect_Size, P_Value, Weighted_Direction, Direction",
+  "row_names": "g__3-1-20CM-4-69-9, g__43-108, g__51-20, g__Abiotrophia, g__Acidaminococcus, g__Acidoferrum, g__Acinetobacter, g__Actinomyces, g__Actinotignum, g__Adlercreutzia",
+  "data_dimensions": "3895 rows x 9 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Effect Size, Weighted Consistency, Biomarker Analysis",
+  "study_reference": "MultiStudy"
+}

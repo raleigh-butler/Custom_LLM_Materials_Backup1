@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Qian_MultiStudy_SMG_Ext16S_TaxonomicFixed.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Qian_MultiStudy_SMG_Ext16S_TaxonomicFixed.tsv\", \"file_type\": \"\", \"author\": \"\", \"ncbi_id\": \"\", \"data_type\": \"\", \"analysis_phase\": \"\"}",
+  "file_title": "",
+  "column_names": "Sample_ID, PD_flag, g__Absiella_abundance, g__Absiella_kingdom, g__Absiella_phylum, g__Absiella_class, g__Absiella_order, g__Absiella_family, g__Absiella_ncbi_id, g__Acetobacter_abundance, g__Acetobacter_kingdom, g__Acetobacter_phylum, g__Acetobacter_class, g__Acetobacter_order, g__Acetobacter_family, g__Acetobacter_ncbi_id, g__Acidaminococcus_abundance, g__Acidaminococcus_kingdom, g__Acidaminococcus_phylum, g__Acidaminococcus_class",
+  "row_names": "SMG_Sample_79, SMG_Sample_80, SMG_Sample_81, SMG_Sample_82, SMG_Sample_83, SMG_Sample_84, SMG_Sample_85, SMG_Sample_86, SMG_Sample_87, SMG_Sample_88",
+  "data_dimensions": "80 rows x 571 columns",
+  "biomarker_types": "Erysipelotrichaceae, Acidaminococcaceae, Actinomycetaceae, Moraxellaceae, Acetobacteraceae",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S, SMG",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "",
+  "study_reference": ""
+}

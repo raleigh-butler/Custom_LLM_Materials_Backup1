@@ -1,0 +1,135 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_Romano_33692356_16S_metrics_informed_thresholds.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4/TSV_Romano_33692356_16S_metrics_informed_thresholds.tsv",
+    "document_id": "TSV_Romano_33692356_16S_metrics_informed_thresholds",
+    "content_type": "tsv",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "metrics",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part4"
+    ],
+    "parent_directory": "Romano_part4",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part4",
+    "additional_info": "informed_thresholds",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 4",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 2121,
+    "total_words": 218,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:15.724751"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Unnamed: 0 threshold direction effect_size impact_score consistency percentile_used g__Ruthenibacterium 0.0018734623277451 elevated 0.2919 488.93 0.9347 77.919 g__Alistipes 0.0275253927148126 elevated 0.2718 366.62 1.0 77.718 g__Parabacteroides 0.0295803544726479 elevated 0.2229 310.67 1.0 77.229 g__Agathobacter 0.0 depleted -0.1887 -295.74 0.8832 23.113 g__Akkermansia 0.0117904482431973 elevated 0.1946 289.58 1.0 76.946 g__Anaerotruncus 0.0002343526090289 elevated 0.1875 287.97 1.0 76.875 g__Bifidobacterium 0.0623300970331871 elevated 0.22 287.9 0.9347 77.2 g__Clostridium_AQ 0.000420335603481 elevated 0.179 283.05 1.0 76.79 g__CAG-83 0.0353906092120565 elevated 0.209 269.85 1.0 77.09 g__Alistipes_A 0.0013938287882048 elevated 0.1741 267.93 0.8549 76.741 g__Limosilactobacillus 0.0003277160663889 elevated 0.19 265.79 1.0 76.9 g__Lactobacillus 0.0003608220638893 elevated 0.1835 262.83 1.0 76.835 g__Copromorpha 0.0012544452793924 elevated 0.172 262.65 1.0 76.72 g__Scatomorpha 0.0001073863980937 elevated 0.1636 256.44 1.0 76.636 g__Faecalibacterium 0.0105335488086859 depleted -0.1836 -253.86 1.0 23.164 g__Dysosmobacter 0.0074446977835159 elevated 0.166 248.44 1.0 76.66 g__Clostridium_A 0.0009131273226777 elevated 0.1672 245.67 0.8549 76.672 g__Butyricimonas 0.0034766150911915 elevated 0.15 226.73 0.9049 76.5 g__Fusicatenibacter 0.0 depleted -0.1658 -225.38 0.7896 23.342 g__Desulfovibrio 0.0002329100295933 elevated 0.1421 221.05 0.9049 76.421 g__NSJ-63 8.316378736288835e-05 elevated 0.1249 218.5 0.9347 76.249 g__Bacteroides 0.1518539628872677 elevated 0.1894 211.55 1.0 76.894 g__Pararuminococcus 0.0005387476254978 elevated 0.1198 207.36 0.8179 76.198 g__Phil1 2.140794053334161e-05 elevated 0.1474 203.44 0.7388 76.474 g__Roseburia 0.0 depleted -0.1218 -202.72 0.8367 23.782 g__Bilophila 0.001836858647203 elevated 0.1335 201.13 0.7097 76.335 g__Ruminococcus_D 0.0 depleted -0.1415 -201.11 0.8179 23.585 g__Haemophilus_D 0.0 depleted -0.1327 -198.88 1.0 23.673 g__Limiplasma 7.61077500976407e-05 elevated 0.1144 197.53 1.0 76.144 g__Spyradocola 0.0001326577773186 elevated 0.1246 197.51 1.0 76.",
+      "char_count": 2117,
+      "word_count": 218,
+      "start_pos": 0,
+      "end_pos": 2117,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_Romano_33692356_16S_metrics_informed_thresholds.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4/TSV_Romano_33692356_16S_metrics_informed_thresholds.tsv",
+      "document_id": "TSV_Romano_33692356_16S_metrics_informed_thresholds",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part4",
+        "organization_level": "Analysis Phase 4",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "impact_score": true,
+          "consistency": true
+        }
+      }
+    }
+  ]
+}

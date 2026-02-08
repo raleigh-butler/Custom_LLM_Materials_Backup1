@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_weighted_directions.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_weighted_directions.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_smg_ext_16s_biomarker_weighted_directions\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Study, Sample_Size, PD_Count, HC_Count, Effect_Size, P_Value, Weighted_Direction, Direction",
+  "row_names": "g__Absiella, g__Acetobacter",
+  "data_dimensions": "438 rows x 9 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Effect Size, Weighted Consistency, Biomarker Analysis",
+  "study_reference": "MultiStudy"
+}

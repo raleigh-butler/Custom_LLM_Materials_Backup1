@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_DetailedMetrics.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_DetailedMetrics.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"DetailedMetrics\"}",
+  "file_title": "",
+  "column_names": "Pattern_Name, Specific_Biomarkers, N_Pattern_Samples, Pattern_PD, Pattern_HC, Raw_Prevalence, Weighted_Prevalence, Sensitivity, Specificity, Likelihood_Ratio, Post_Test_Probability, Confidence_Level, Avg_Composite_Score, Avg_Elevated_Score, Avg_Depleted_Score, N_Studies_Represented",
+  "row_names": "Top_10_Percent, High_Elevated_90, Top_3_Biomarkers, Top_15_Percent, Top_20_Percent, High_Elevated_80, High_Elevated_85, Top_25_Percent, Top_2_Biomarkers, Top_1_Biomarker",
+  "data_dimensions": "10 rows x 16 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Impact Score, Weighted Consistency, Biomarker Analysis",
+  "study_reference": "Romano"
+}

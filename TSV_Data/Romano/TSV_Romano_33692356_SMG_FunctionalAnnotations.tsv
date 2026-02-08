@@ -1,0 +1,250 @@
+Functional_ID	Database	Category	Description	Biological_Process	Gut_Relevance	PD_Relevance
+K00001	KEGG_KOs	Enzyme/Ortholog	alcohol dehydrogenase [EC:1.1.1.1]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00002	KEGG_KOs	Enzyme/Ortholog	alcohol dehydrogenase (NADP+) [EC:1.1.1.2]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00003	KEGG_KOs	Enzyme/Ortholog	homoserine dehydrogenase [EC:1.1.1.3]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00004	KEGG_KOs	Enzyme/Ortholog	(R,R)-butanediol dehydrogenase [EC:1.1.1.4]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00005	KEGG_KOs	Enzyme/Ortholog	glycerol dehydrogenase [EC:1.1.1.6]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00007	KEGG_KOs	Enzyme/Ortholog	propanediol-phosphate dehydrogenase [EC:1.1.1.7]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00008	KEGG_KOs	Enzyme/Ortholog	L-iditol 2-dehydrogenase [EC:1.1.1.14]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00009	KEGG_KOs	Enzyme/Ortholog	D-xylulose reductase [EC:1.1.1.9]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00010	KEGG_KOs	Enzyme/Ortholog	hexose-6-phosphate dehydrogenase [EC:1.1.1.47]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00012	KEGG_KOs	Enzyme/Ortholog	UDPglucose 6-dehydrogenase [EC:1.1.1.22]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00013	KEGG_KOs	Enzyme/Ortholog	histidinol dehydrogenase [EC:1.1.1.23]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00014	KEGG_KOs	Enzyme/Ortholog	shikimate dehydrogenase [EC:1.1.1.25]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00015	KEGG_KOs	Enzyme/Ortholog	3-hydroxyacyl-CoA dehydrogenase [EC:1.1.1.35]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00016	KEGG_KOs	Enzyme/Ortholog	L-lactate dehydrogenase [EC:1.1.1.27]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00018	KEGG_KOs	Enzyme/Ortholog	glycerate dehydrogenase [EC:1.1.1.29]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00019	KEGG_KOs	Enzyme/Ortholog	3-hydroxyisobutyrate dehydrogenase [EC:1.1.1.31]	Enzymatic reaction	High - SCFA production	High - neuroprotective metabolites
+K00020	KEGG_KOs	Enzyme/Ortholog	3-hydroxybutyrate dehydrogenase [EC:1.1.1.30]	Enzymatic reaction	High - SCFA production	High - neuroprotective metabolites
+K00021	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00022	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00023	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00024	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00027	KEGG_KOs	Enzyme/Ortholog	malate dehydrogenase (oxaloacetate-decarboxylating) (NADP+) [EC:1.1.1.40]	Enzymatic reaction	High - SCFA production	High - neuroprotective metabolites
+K00029	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00030	KEGG_KOs	Enzyme/Ortholog	isocitrate dehydrogenase [EC:1.1.1.42]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00031	KEGG_KOs	Enzyme/Ortholog	isocitrate dehydrogenase (NADP+) [EC:1.1.1.42]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00032	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00033	KEGG_KOs	Enzyme/Ortholog	6-phosphogluconate dehydrogenase [EC:1.1.1.44]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00034	KEGG_KOs	Enzyme/Ortholog	glucose-6-phosphate 1-dehydrogenase [EC:1.1.1.49]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00035	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00036	KEGG_KOs	Enzyme/Ortholog	glucose 1-dehydrogenase [EC:1.1.1.47]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00038	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00039	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00040	KEGG_KOs	Enzyme/Ortholog	fructose-bisphosphate aldolase, class II [EC:4.1.2.13]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00041	KEGG_KOs	Enzyme/Ortholog	fructose-bisphosphate aldolase, class-I [EC:4.1.2.13]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00042	KEGG_KOs	Enzyme/Ortholog	6-phosphofructokinase 1 [EC:2.7.1.11]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00043	KEGG_KOs	Enzyme/Ortholog	fructose 1,6-bisphosphatase I [EC:3.1.3.11]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00045	KEGG_KOs	Enzyme/Ortholog	gluconokinase [EC:2.7.1.12]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00046	KEGG_KOs	Enzyme/Ortholog	gluconate kinase [EC:2.7.1.12]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00048	KEGG_KOs	Enzyme/Ortholog	ribokinase [EC:2.7.1.15]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00049	KEGG_KOs	Enzyme/Ortholog	adenylyl-sulfate kinase [EC:2.7.1.25]	Enzymatic reaction	Metabolic function	Potential neurological relevance
+K00052	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00053	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00054	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00055	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00057	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00058	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00059	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00060	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00064	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+K00065	KEGG_KOs	Unknown	Description not available	Unknown	Unknown	Unknown
+M00001	KEGG_Modules	Metabolic Module	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00002	KEGG_Modules	Metabolic Module	Glycolysis, core module involving three-carbon compounds	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00003	KEGG_Modules	Metabolic Module	Gluconeogenesis, oxaloacetate => fructose-6P	Metabolic pathway	High - SCFA production	High - neuroprotective metabolites
+M00004	KEGG_Modules	Metabolic Module	Pentose phosphate pathway (Pentose phosphate cycle)	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00005	KEGG_Modules	Metabolic Module	PRPP biosynthesis, ribose 5P => PRPP	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00006	KEGG_Modules	Metabolic Module	Pentose phosphate pathway, oxidative phase, glucose 6P => ribulose 5P	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00007	KEGG_Modules	Metabolic Module	Pentose phosphate pathway, non-oxidative phase, fructose 6P => ribose 5P	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00008	KEGG_Modules	Metabolic Module	Entner-Doudoroff pathway, glucose-6P => glyceraldehyde-3P + pyruvate	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00009	KEGG_Modules	Metabolic Module	Citrate cycle (TCA cycle, Krebs cycle)	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00010	KEGG_Modules	Metabolic Module	Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate	Metabolic pathway	High - SCFA production	High - neuroprotective metabolites
+M00011	KEGG_Modules	Metabolic Module	Citrate cycle, second carbon oxidation, 2-oxoglutarate => oxaloacetate	Metabolic pathway	High - SCFA production	High - neuroprotective metabolites
+M00012	KEGG_Modules	Metabolic Module	Glyoxylate cycle	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00013	KEGG_Modules	Metabolic Module	Malonate semialdehyde pathway, propanoyl-CoA => acetyl-CoA	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00014	KEGG_Modules	Metabolic Module	Glucuronate pathway (uronate pathway)	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00015	KEGG_Modules	Metabolic Module	Proline biosynthesis, glutamate => proline	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00016	KEGG_Modules	Metabolic Module	Lysine biosynthesis, succinyl-DAP pathway, aspartate => lysine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00017	KEGG_Modules	Metabolic Module	Methionine biosynthesis, apartate => homoserine => methionine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00018	KEGG_Modules	Metabolic Module	Threonine biosynthesis, aspartate => homoserine => threonine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00019	KEGG_Modules	Metabolic Module	Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00020	KEGG_Modules	Metabolic Module	Serine biosynthesis, glycerate-3P => serine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00021	KEGG_Modules	Metabolic Module	Cysteine biosynthesis, serine => cysteine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00022	KEGG_Modules	Metabolic Module	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00023	KEGG_Modules	Metabolic Module	Tryptophan biosynthesis, chorismate => tryptophan	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00024	KEGG_Modules	Metabolic Module	Phenylalanine biosynthesis, chorismate => phenylalanine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00025	KEGG_Modules	Metabolic Module	Tyrosine biosynthesis, chorismate => tyrosine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00026	KEGG_Modules	Metabolic Module	Histidine biosynthesis, PRPP => histidine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00027	KEGG_Modules	Metabolic Module	GABA (gamma-Aminobutyrate) shunt	Metabolic pathway	High - SCFA production	High - neuroprotective metabolites
+M00028	KEGG_Modules	Metabolic Module	Ornithine biosynthesis, glutamate => ornithine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00029	KEGG_Modules	Metabolic Module	Urea cycle	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00030	KEGG_Modules	Metabolic Module	Lysine biosynthesis, AAA pathway, 2-oxoglutarate => 2-aminoadipate => lysine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00031	KEGG_Modules	Metabolic Module	Lysine biosynthesis, 2-aminoadipate => lysine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00032	KEGG_Modules	Metabolic Module	Lysine degradation, lysine => saccharopine => acetoacetyl-CoA	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00033	KEGG_Modules	Metabolic Module	Ectoine biosynthesis, aspartate => ectoine	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00034	KEGG_Modules	Metabolic Module	Methionine salvage pathway	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00035	KEGG_Modules	Metabolic Module	Methionine degradation	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00036	KEGG_Modules	Metabolic Module	Leucine degradation, leucine => acetoacetate + acetyl-CoA	Metabolic pathway	High - SCFA production	High - neuroprotective metabolites
+M00038	KEGG_Modules	Metabolic Module	Tryptophan metabolism, tryptophan => kynurenine => 2-aminomuconate	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00040	KEGG_Modules	Metabolic Module	Tyrosine degradation, tyrosine => homogentisate	Metabolic pathway	Core metabolic function	Metabolic disruption potential
+M00042	KEGG_Modules	Unknown	Description not available	Unknown	Unknown	Unknown
+M00044	KEGG_Modules	Unknown	Description not available	Unknown	Unknown	Unknown
+M00045	KEGG_Modules	Unknown	Description not available	Unknown	Unknown	Unknown
+M00046	KEGG_Modules	Unknown	Description not available	Unknown	Unknown	Unknown
+M00047	KEGG_Modules	Unknown	Description not available	Unknown	Unknown	Unknown
+M00048	KEGG_Modules	Unknown	Description not available	Unknown	Unknown	Unknown
+M00049	KEGG_Modules	Unknown	Description not available	Unknown	Unknown	Unknown
+M00050	KEGG_Modules	Unknown	Description not available	Unknown	Unknown	Unknown
+M00051	KEGG_Modules	Unknown	Description not available	Unknown	Unknown	Unknown
+M00052	KEGG_Modules	Unknown	Description not available	Unknown	Unknown	Unknown
+M00053	KEGG_Modules	Unknown	Description not available	Unknown	Unknown	Unknown
+M00060	KEGG_Modules	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00010	KEGG_Pathways	Metabolic Pathway	Glycolysis / Gluconeogenesis	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00020	KEGG_Pathways	Metabolic Pathway	Citrate cycle (TCA cycle)	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00030	KEGG_Pathways	Metabolic Pathway	Pentose phosphate pathway	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00040	KEGG_Pathways	Metabolic Pathway	Pentose and glucuronate interconversions	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00051	KEGG_Pathways	Metabolic Pathway	Fructose and mannose metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00052	KEGG_Pathways	Metabolic Pathway	Galactose metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00053	KEGG_Pathways	Metabolic Pathway	Ascorbate and aldarate metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00061	KEGG_Pathways	Metabolic Pathway	Fatty acid biosynthesis	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00071	KEGG_Pathways	Metabolic Pathway	Fatty acid degradation	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00072	KEGG_Pathways	Metabolic Pathway	Synthesis and degradation of ketone bodies	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00100	KEGG_Pathways	Metabolic Pathway	Steroid biosynthesis	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00121	KEGG_Pathways	Metabolic Pathway	Secondary bile acid biosynthesis	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00130	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00190	KEGG_Pathways	Metabolic Pathway	Oxidative phosphorylation	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00195	KEGG_Pathways	Metabolic Pathway	Photosynthesis	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00196	KEGG_Pathways	Metabolic Pathway	Photosynthesis - antenna proteins	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00220	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00230	KEGG_Pathways	Metabolic Pathway	Purine metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00240	KEGG_Pathways	Metabolic Pathway	Pyrimidine metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00250	KEGG_Pathways	Metabolic Pathway	Alanine, aspartate and glutamate metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00253	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00260	KEGG_Pathways	Metabolic Pathway	Glycine, serine and threonine metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00261	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00270	KEGG_Pathways	Metabolic Pathway	Cysteine and methionine metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00280	KEGG_Pathways	Metabolic Pathway	Valine, leucine and isoleucine degradation	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00281	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00290	KEGG_Pathways	Metabolic Pathway	Valine, leucine and isoleucine biosynthesis	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00300	KEGG_Pathways	Metabolic Pathway	Lysine biosynthesis	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00311	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00330	KEGG_Pathways	Metabolic Pathway	Arginine and proline metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00331	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00332	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00333	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00340	KEGG_Pathways	Metabolic Pathway	Histidine metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00350	KEGG_Pathways	Metabolic Pathway	Tyrosine metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00360	KEGG_Pathways	Metabolic Pathway	Phenylalanine metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00361	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00362	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00363	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00364	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00365	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00380	KEGG_Pathways	Metabolic Pathway	Tryptophan metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00400	KEGG_Pathways	Metabolic Pathway	Phenylalanine, tyrosine and tryptophan biosynthesis	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00401	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00404	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00405	KEGG_Pathways	Unknown	Description not available	Unknown	Unknown	Unknown
+ko00410	KEGG_Pathways	Metabolic Pathway	beta-Alanine metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00430	KEGG_Pathways	Metabolic Pathway	Taurine and hypotaurine metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00440	KEGG_Pathways	Metabolic Pathway	Phosphonate and phosphinate metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+ko00450	KEGG_Pathways	Metabolic Pathway	Selenocompound metabolism	Metabolic network	System-level metabolism	Pathway-level disruption
+MGB001	GBM	Gut-Specific Module	Neurotransmitter synthesis - GABA production pathway	Gut microbiome function	High - neurotransmitter metabolism	Very High - direct neurological impact
+MGB002	GBM	Gut-Specific Module	Neurotransmitter synthesis - Serotonin precursor pathway	Gut microbiome function	High - neurotransmitter metabolism	Very High - direct neurological impact
+MGB004	GBM	Gut-Specific Module	Short-chain fatty acid production - Butyrate synthesis	Gut microbiome function	High - SCFA production	High - neuroprotective metabolites
+MGB005	GBM	Gut-Specific Module	Short-chain fatty acid production - Propionate synthesis	Gut microbiome function	High - SCFA production	High - neuroprotective metabolites
+MGB006	GBM	Gut-Specific Module	Short-chain fatty acid production - Acetate synthesis	Gut microbiome function	High - SCFA production	High - neuroprotective metabolites
+MGB007	GBM	Gut-Specific Module	Inflammation modulation - Anti-inflammatory metabolites	Gut microbiome function	High - immune function	High - neuroinflammation relevance
+MGB008	GBM	Gut-Specific Module	Gut barrier function - Tight junction support	Gut microbiome function	High - gut-specific function	High - gut-brain axis relevant
+MGB009	GBM	Gut-Specific Module	Bile acid metabolism - Secondary bile acid synthesis	Gut microbiome function	High - gut-specific function	High - gut-brain axis relevant
+MGB010	GBM	Gut-Specific Module	Tryptophan metabolism - Kynurenine pathway	Gut microbiome function	High - gut-specific function	High - gut-brain axis relevant
+MGB012	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB015	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB016	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB018	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB019	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB020	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB021	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB022	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB023	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB024	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB025	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB026	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB027	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB028	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB029	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB031	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB032	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB033	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB034	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB035	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB036	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB037	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB038	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB039	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB040	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB041	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB043	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB044	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB045	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB046	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB047	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB048	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB049	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB050	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB051	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB052	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB053	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB054	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB055	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MGB056	GBM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0020	GMM	Gut-Specific Module	Complex carbohydrate degradation - Cellulose breakdown	Gut microbiome function	High - gut-specific function	High - gut-brain axis relevant
+MF0027	GMM	Gut-Specific Module	Vitamin synthesis - Vitamin K production	Gut microbiome function	High - gut-specific function	High - gut-brain axis relevant
+MF0028	GMM	Gut-Specific Module	Immune modulation - Immunoglobulin A stimulation	Gut microbiome function	High - immune function	High - neuroinflammation relevance
+MF0025	GMM	Gut-Specific Module	Protein fermentation - Amino acid degradation	Gut microbiome function	High - gut-specific function	High - gut-brain axis relevant
+MF0026	GMM	Gut-Specific Module	Vitamin synthesis - B-vitamin production	Gut microbiome function	High - gut-specific function	High - gut-brain axis relevant
+MF0023	GMM	Gut-Specific Module	Fiber fermentation - Resistant starch degradation	Gut microbiome function	High - gut-specific function	High - gut-brain axis relevant
+MF0024	GMM	Gut-Specific Module	Mucin degradation - Host glycan utilization	Gut microbiome function	High - gut-specific function	High - gut-brain axis relevant
+MF0021	GMM	Gut-Specific Module	Complex carbohydrate degradation - Hemicellulose breakdown	Gut microbiome function	High - gut-specific function	High - gut-brain axis relevant
+MF0022	GMM	Gut-Specific Module	Complex carbohydrate degradation - Pectin breakdown	Gut microbiome function	High - gut-specific function	High - gut-brain axis relevant
+MF0018	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0019	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0030	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0031	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0038	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0039	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0036	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0037	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0034	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0035	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0032	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0033	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0029	GMM	Gut-Specific Module	Pathogen resistance - Competitive exclusion	Gut microbiome function	High - gut-specific function	High - gut-brain axis relevant
+MF0085	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0086	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0083	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0084	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0081	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0082	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0080	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0005	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0006	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0003	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0004	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0001	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0089	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0002	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0087	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0088	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0096	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0097	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0094	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0095	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0092	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0093	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0090	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0091	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0016	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0017	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0014	GMM	Unknown	Description not available	Unknown	Unknown	Unknown
+MF0015	GMM	Unknown	Description not available	Unknown	Unknown	Unknown

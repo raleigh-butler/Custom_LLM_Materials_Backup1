@@ -1,0 +1,43 @@
+Interactive Impact Score Ranking Scatterplot Statistics
+=========================================================
+
+Dataset Coverage:
+  Biomarkers in all three datasets: 623
+  Original impact score range: 0-39115
+  First Half impact score range: 0-4564
+  Second Half impact score range: 0-23272
+  Impact score ranking ranges: 1-623 (normalized 0-1)
+
+Overall Impact Score Ranking Correlation:
+  Spearman ρ: 0.859 (p = 7.73e-183)
+  Pearson r: 0.859
+
+By Consistency Category:
+  High Consistency: 156 biomarkers
+    Spearman ρ: 0.852 (p = 4.80e-45)
+    Pearson r: 0.929
+    Mean CV: 0.078
+
+  Moderate Consistency: 311 biomarkers
+    Spearman ρ: 0.817 (p = 5.49e-76)
+    Pearson r: 0.811
+    Mean CV: 0.229
+
+  Variable Consistency: 156 biomarkers
+    Spearman ρ: 0.539 (p = 3.70e-13)
+    Pearson r: 0.608
+    Mean CV: 0.573
+
+Performance Analysis:
+  Consistent top performers (both ≤0.1 normalized rank): 37 biomarkers
+  Top consistent performers:
+    Ruthenibacterium: Impact First=4564 (rank 1.0), Second=23273 (rank 1.0)
+    Alistipes: Impact First=1519 (rank 3.0), Second=2496 (rank 2.0)
+    CAG-83: Impact First=2563 (rank 2.0), Second=1107 (rank 21.0)
+    Desulfovibrio: Impact First=1441 (rank 4.0), Second=1544 (rank 13.0)
+    Akkermansia: Impact First=734 (rank 16.0), Second=1386 (rank 15.0)
+    Bifidobacterium: Impact First=1018 (rank 9.0), Second=1636 (rank 12.0)
+    Faecalibacterium: Impact First=437 (rank 36.0), Second=2337 (rank 4.0)
+    Alistipes_A: Impact First=457 (rank 34.0), Second=2097 (rank 6.0)
+    Limiplasma: Impact First=474 (rank 32.0), Second=1313 (rank 17.0)
+    Butyricimonas: Impact First=574 (rank 27.0), Second=1823 (rank 10.0)

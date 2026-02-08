@@ -1,0 +1,149 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_Romano_33692356_16S_analysis_comparison_summary.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4/TSV_Romano_33692356_16S_analysis_comparison_summary.tsv",
+    "document_id": "TSV_Romano_33692356_16S_analysis_comparison_summary",
+    "content_type": "tsv",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "analysis",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part4"
+    ],
+    "parent_directory": "Romano_part4",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part4",
+    "additional_info": "comparison_summary",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 4",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "biomarker"
+      ],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "akkermansia"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    },
+    "sample_sizes": [
+      26,
+      74,
+      74,
+      141,
+      345
+    ]
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": true,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": [
+      "methods"
+    ]
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 6007,
+    "total_words": 614,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:15.701532"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Analysis_Type Method Combination_Name Panel_Size N_Samples Post_Test_Probability Likelihood_Ratio Confidence_Level Key_Strength Key_Limitation Data_Source Theoretical Metrics Mathematical combination of validated metrics Top_20_Impact 20 N/A (theoretical) 0.9383058793710956 15.20899997935112 Very High Confidence High theoretical probability No empirical validation Pre-calculated metrics only Theoretical Metrics Mathematical combination of validated metrics Top_15_Effect 15 N/A (theoretical) 0.8934207859433113 8.382692571443688 High Confidence High theoretical probability No empirical validation Pre-calculated metrics only Theoretical Metrics Mathematical combination of validated metrics Top_15_Impact 15 N/A (theoretical) 0.8915116038809656 8.217575664984405 High Confidence High theoretical probability No empirical validation Pre-calculated metrics only Theoretical Metrics Mathematical combination of validated metrics Bidirectional_Mix_15 15 N/A (theoretical) 0.8800591664399954 7.337444140737231 High Confidence High theoretical probability No empirical validation Pre-calculated metrics only Theoretical Metrics Mathematical combination of validated metrics Top_10_Effect 10 N/A (theoretical) 0.8098460005213666 4.258895436024549 High Confidence High theoretical probability No empirical validation Pre-calculated metrics only Theoretical Metrics Mathematical combination of validated metrics Top_10_Impact 10 N/A (theoretical) 0.8068181758302798 4.176470427784389 High Confidence High theoretical probability No empirical validation Pre-calculated metrics only Theoretical Metrics Mathematical combination of validated metrics Bidirectional_Mix_10 10 N/A (theoretical) 0.796108912645285 3.904579268147568 Moderate Confidence High theoretical probability No empirical validation Pre-calculated metrics only Theoretical Metrics Mathematical combination of validated metrics Top_10_Consistent 10 N/A (theoretical) 0.7870292158891257 3.695479730587796 Moderate Confidence High theoretical probability No empirical validation Pre-calculated metrics only Theoretical Metrics Mathematical combination of validated metrics Optimal_14_1 14 N/A (theoretical) 0.7829520348500282 3.6072765497204182 Moderate Confidence High theoretical probability No empirical validation Pre-calculated metrics only Theoretical Metrics Mathematical combination of validated metrics Optimal_14_2 14 N/A (theoretical) 0.7782727381672455 3.5100453220510395 Moderate Confidence High theoretical probability No empirical validation Pre-calculated metrics only Simple Empirical Real sample pattern analysis Ruthenibacterium   Alistipes   Parabacteroides   Akkermansia   Anaerotruncus 5 26 samples 0.8328516934458432 4.982710926694285 High Confidence Real sample validation Arbitrary thresholds Actual biomarker abundances Simple Empirical Real sample pattern analysis Ruthenibacterium   Alistipes   Parabacteroides 3 74 samples 0.7665765365833972 3.2840594744121723 Moderate Confidence Real sample validation Arbitrary thresholds Actual biomarker abundances Simple Empirical Real sample pattern analysis Ruthenibacterium   Alistipes   Parabacteroides 3 74 samples 0.7665765365833972 3.2840594744121723 Moderate Confidence Real sample validation Arbitrary thresholds Actual biomarker abundances Simple Empirical Real sample pattern analysis Ruthenibacterium   Alistipes 2 141 samples 0.7477880315859577 2.9649188985288597 Moderate Confidence Real sample validation Arbitrary thresholds Actual biomarker abundances Simple Empirical Real sample pattern analysis Ruthenibacterium 1 345 samples 0.7075230131645199 2.41907242282452 Moderate Confidence Real sample validation Arbitrary thresholds Actual biomarker abundances Metrics-Weighted Empirical Real patterns   statistical weighting High_Elevated_Score Variable (score-based) 138 samples 0.8268941949807371 4.776813780963163 High Confidence Balanced rigor   reality Complex methodology Abundances   validated metrics Metrics-Weighted Empirical Real patterns   statistical weighting Top_Composite_90th_Percentile Variable (score-based) 138 samples 0.8191595797898948 4.529737206085749 High Confidence Balanced rigor   reality Complex methodology Abundances   validated metrics Metrics-Weighted Empirical Real patterns   statistical weighting High_Elevated_Score Variable (score-based) 207 samples 0.7908969306966488 3.782330567081605 Moderate Confidence Balanced rigor   reality Complex methodology Abundances   validated metrics Metrics-Weighted Empirical Real patterns   statistical weighting High_Impact_3_Combo Variable (score-based) 56 samples 0.787512023084322 3.706148623161075 Moderate Confidence Balanced rigor   reality Complex methodology Abundances   validated metrics Metrics-Weighted Empirical Real patterns   statistical weighting Top_Composite_85th_Percentile Variable (score-based) 207 samples 0.7857746814768778 3.6679823229767594 Moderate Confidence Balanced rigor   reality Complex methodology Abundances   validated metrics Metrics-Weighted Empirical Real patterns   statistical weighting Top_Composite_80th_Percentile Variable (score-based) 276 samples 0.784494905701279 3.640261536527096 Moderate Confidence Balanced rigor   reality Complex methodology Abundances   validated metrics Metrics-Weighted Empirical Real patterns   statistical weighting High_Elevated_Score Variable (score-based) 276 samples 0.776822848973226 3.4807454320448445 Moderate Confidence Balanced rigor   reality Complex methodology Abundances   validated metrics Metrics-Weighted Empirical Real patterns   statistical weighting Top_Composite_75th_Percentile Variable (score-based) 345 samples 0.750059417064581 3.000950899031812 Moderate Confidence Balanced rigor   reality Complex methodology Abundances   validated metrics Metrics-Weighted Empirical Real patterns   statistical weighting High_Impact_2_Combo Variable (score-based) 119 samples 0.7376403018131311 2.8115610244670193 Moderate Confidence Balanced rigor   reality Complex methodology Abundances   validated metrics",
+      "char_count": 6006,
+      "word_count": 578,
+      "start_pos": 0,
+      "end_pos": 6006,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_Romano_33692356_16S_analysis_comparison_summary.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part4/TSV_Romano_33692356_16S_analysis_comparison_summary.tsv",
+      "document_id": "TSV_Romano_33692356_16S_analysis_comparison_summary",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part4",
+        "organization_level": "Analysis Phase 4",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "biomarker"
+        ],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_MultiStudy_16S_SMG_VisualizationImprovements.txt",
+  "filename_info": "{\"original_filename\": \"Summary_MultiStudy_16S_SMG_VisualizationImprovements.txt\", \"file_type\": \"summary\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_VisualizationImprovements\"}",
+  "file_title": "=== VISUALIZATION IMPROVEMENTS SUMMARY ===",
+  "content_summary": "=== VISUALIZATION IMPROVEMENTS SUMMARY === Updated Comprehensive Comparison Visualizations (5 Charts) ## CHANGES IMPLEMENTED ### 1. Top Performers Comparison (Chart 1) \u2705 **Horizontal bars with left/right directionality**: Negative values (decreased) go left (blue), positive values (increased) go right (red) \u2705 **Enhanced color coding**: - Cross-validated & Increased: Red - Cross-validated & Decreased: Blue - Non-cross-validated & Increased: Light coral (pale red) - Non-cross-validated & Decreased: Light blue (pale blue) \u2705 **Added center line**: Black vertical line at zero for reference \u2705 **Updated legend**: 4-category legend explaining all color combinations",
+  "analysis_strategy": "Performance Comparison, Statistical Analysis",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "MultiStudy",
+  "analysis_phase": "SMG_VisualizationImprovements"
+}

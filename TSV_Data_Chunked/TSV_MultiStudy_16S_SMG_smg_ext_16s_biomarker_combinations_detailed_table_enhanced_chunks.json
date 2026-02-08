@@ -1,0 +1,136 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_combinations_detailed_table.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_combinations_detailed_table.tsv",
+    "document_id": "TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_combinations_detailed_table",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "SMG",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part5"
+    ],
+    "parent_directory": "Romano_part5",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part5",
+    "additional_info": "ext_16s_biomarker_combinations_detailed_table",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 5",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "bifidobacterium",
+        "blautia"
+      ],
+      "statistical_measures": [
+        "sensitivity",
+        "specificity"
+      ],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 2305,
+    "total_words": 229,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:17.887759"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Rank Pattern_Name Biomarker_Combination Frequency_Details N_Samples PD_Samples HC_Samples Post_Test_Probability_Pct Likelihood_Ratio Confidence_Level Sensitivity Specificity Studies_Represented 1 SMG_Top_10_Percent  Hungatella    Eisenbergiella    Methanobrevibacter    Faecalicatena    Bifidobacterium    Actinomyces Frequencies:  Hungatella(79 ),  Eisenbergiella(65 ),  Methanobrevibacter(58 ),  Faecalicatena(58 ) 127 98 29 72.0  2.57 Moderate Confidence 13.6  94.7  6/6 2 SMG_High_Elevated_90  Hungatella    Eisenbergiella    Faecalicatena    Bifidobacterium    Actinomyces    Methanobrevibacter Frequencies:  Hungatella(82 ),  Eisenbergiella(69 ),  Faecalicatena(65 ),  Bifidobacterium(54 ) 127 94 33 68.4  2.16 Weak Confidence 13.1  94.0  6/6 3 SMG_Top_15_Percent  Hungatella    Eisenbergiella    Faecalicatena    Methanobrevibacter    Bifidobacterium    Actinomyces Frequencies:  Hungatella(74 ),  Eisenbergiella(63 ),  Faecalicatena(57 ),  Methanobrevibacter(51 ) 190 138 52 66.8  2.02 Weak Confidence 19.2  90.5  6/6 4 SMG_High_Elevated_85  Hungatella    Eisenbergiella    Faecalicatena    Methanobrevibacter    Bifidobacterium    Actinomyces Frequencies:  Hungatella(77 ),  Eisenbergiella(64 ),  Faecalicatena(58 ),  Methanobrevibacter(48 ) 190 138 52 66.8  2.02 Weak Confidence 19.2  90.5  6/6 5 SMG_Top_20_Percent  Hungatella    Eisenbergiella    Faecalicatena    Methanobrevibacter    Bifidobacterium    Actinomyces Frequencies:  Hungatella(68 ),  Eisenbergiella(58 ),  Faecalicatena(51 ),  Methanobrevibacter(47 ) 253 178 75 64.3  1.80 Weak Confidence 24.8  86.3  6/6 6 SMG_Top_25_Percent  Hungatella    Eisenbergiella    Faecalicatena    Methanobrevibacter    Actinomyces Frequencies:  Hungatella(62 ),  Eisenbergiella(53 ),  Faecalicatena(50 ),  Methanobrevibacter(47 ) 317 218 99 62.6  1.67 Weak Confidence 30.3  81.9  6/6 7 SMG_High_Depleted_85  Eggerthella    Flavonifractor    Blautia    Anaerostipes Frequencies:  Eggerthella(86 ),  Flavonifractor(80 ),  Blautia(68 ),  Anaerostipes(61 ) 193 110 83 50.2  1.01 Minimal Confidence 15.3  84.8  6/6 8 SMG_High_Depleted_90  Blautia    Eggerthella    Anaerostipes    Flavonifractor    Odoribacter Frequencies:  Blautia(97 ),  Eggerthella(90 ),  Anaerostipes(77 ),  Flavonifractor(71 ) 135 71 64 45.7  0.84 Minimal Confidence 9.9  88.3  5/",
+      "char_count": 2303,
+      "word_count": 225,
+      "start_pos": 0,
+      "end_pos": 2303,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_combinations_detailed_table.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_combinations_detailed_table.tsv",
+      "document_id": "TSV_MultiStudy_16S_SMG_smg_ext_16s_biomarker_combinations_detailed_table",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part5",
+        "organization_level": "Analysis Phase 5",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [
+          "sensitivity",
+          "specificity"
+        ],
+        "priority_terms": {
+          "smg_data": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

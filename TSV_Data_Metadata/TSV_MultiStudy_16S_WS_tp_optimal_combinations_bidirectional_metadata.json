@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_WS_tp_optimal_combinations_bidirectional.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"WS_tp_optimal_combinations_bidirectional\"}",
+  "file_title": "",
+  "column_names": "Combination_Type, Panel_Size, Biomarkers, Best_Method, Median_AUC, Std_AUC, Median_LR, Std_LR, Mean_Correlation, Diagnostic_Category, CV_Folds, Feature_Indices, Signature_Description, Positive_Count, Negative_Count",
+  "row_names": "Bidirectional_1pos_1neg",
+  "data_dimensions": "50 rows x 15 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "threshold: .",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Effect Size, Biomarker Analysis",
+  "study_reference": "MultiStudy"
+}

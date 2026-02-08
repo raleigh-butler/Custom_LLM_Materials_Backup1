@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_InteractivePlotStats.txt",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_InteractivePlotStats.txt\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"InteractivePlotStats\"}",
+  "file_title": "Interactive Ranking Scatterplot Statistics",
+  "content_summary": "Interactive Ranking Scatterplot Statistics ============================================= Overall Dataset (ranks 1-700): Total biomarkers: 486 Spearman \u03c1: 0.678 (p = 8.98e-67) Pearson r: 0.656 By Consistency Category: All Three Datasets: 429 biomarkers Spearman \u03c1: 0.620 (p = 6.69e-47) Pearson r: 0.563",
+  "analysis_strategy": "",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "InteractivePlotStats"
+}

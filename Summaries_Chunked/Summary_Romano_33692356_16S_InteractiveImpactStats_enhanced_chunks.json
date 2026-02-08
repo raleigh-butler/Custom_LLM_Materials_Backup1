@@ -1,0 +1,138 @@
+{
+  "document_metadata": {
+    "source_file": "Summary_Romano_33692356_16S_InteractiveImpactStats.txt",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_InteractiveImpactStats.txt",
+    "document_id": "Summary_Romano_33692356_16S_InteractiveImpactStats",
+    "content_type": "summary",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "InteractiveImpactStats",
+    "file_extension": ".txt",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "Summaries"
+    ],
+    "parent_directory": "Summaries",
+    "collection_type": "Summaries",
+    "project_phase": null,
+    "data_category": "Analysis Summaries",
+    "organization_level": null,
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [
+        "impact score"
+      ],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 853,
+    "total_words": 106,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:05.275912"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Interactive Normalized Impact Score Scatterplot Statistics                                                                Dataset Coverage: Biomarkers in all three datasets: 623 Original impact score range: 0-39115 First Half impact score range: 0-4564 Second Half impact score range: 0-23272 Overall Normalized Impact Scores Correlation: Spearman ρ: 0.859 (p   7.73e-183) Pearson r: 0.769 By Consistency Category: Variable Consistency: 156 biomarkers Spearman ρ: 0.360 (p   3.95e-06) Pearson r: 0.799 Mean CV: 0.704 Moderate Consistency: 311 biomarkers Spearman ρ: 0.828 (p   1.33e-79) Pearson r: 0.932 Mean CV: 0.204 High Consistency: 156 biomarkers Spearman ρ: 0.428 (p   2.40e-08) Pearson r: 0.996 Mean CV: 0.012 Performance Analysis: Consistent top performers (both  0.9): 0 biomarkers",
+      "char_count": 790,
+      "word_count": 101,
+      "start_pos": 0,
+      "end_pos": 790,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "Summary_Romano_33692356_16S_InteractiveImpactStats.txt",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_InteractiveImpactStats.txt",
+      "document_id": "Summary_Romano_33692356_16S_InteractiveImpactStats",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "summary",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "content_classification": {
+        "content_type": "summary",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "Summaries",
+        "project_phase": null,
+        "organization_level": null,
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "summary",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [
+          "impact score"
+        ],
+        "statistical_measures": [],
+        "priority_terms": {
+          "impact_score": true,
+          "consistency": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

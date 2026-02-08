@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_BiomarkerInformation.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_BiomarkerInformation.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"BiomarkerInformation\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Cohens_D, Information_Gain, Statistical_Power, Signal_to_Noise, Discriminative_Value, Mutual_Information, Accuracy_Estimate, Info_per_Study, Info_per_Sample, Impact_Score, Consistency, N_Studies, Total_Samples",
+  "row_names": "g__Limosilactobacillus, g__Anaerotruncus, g__Scatomorpha, g__Alistipes, g__Lactobacillus, g__Bifidobacterium, g__Scatosoma, g__Parabacteroides, g__Ruthenibacterium, g__CAG-83",
+  "data_dimensions": "1293 rows x 14 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "threshold: 0.116",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Impact Score, Weighted Consistency, Biomarker Analysis",
+  "study_reference": "MultiStudy"
+}

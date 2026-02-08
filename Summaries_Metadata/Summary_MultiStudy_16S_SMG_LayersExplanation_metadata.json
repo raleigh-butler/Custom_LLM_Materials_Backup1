@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_MultiStudy_16S_SMG_LayersExplanation.txt",
+  "filename_info": "{\"original_filename\": \"Summary_MultiStudy_16S_SMG_LayersExplanation.txt\", \"file_type\": \"summary\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_LayersExplanation\"}",
+  "file_title": "Microbiome Analysis: Different Windows into the Same Ecosystem",
+  "content_summary": "Microbiome Analysis: Different Windows into the Same Ecosystem ================================================================ Analysis Date: August 2025 Context: Romano_part5 - Comparison between 16S_OG and SMG_EXT_16S biomarker signatures RESEARCH QUESTION: Why did Ruthenibacterium emerge as a highly indicative marker (#2 ranking, 1653.9 robustness) in 16S_OG analysis but was completely absent from SMG_EXT_16S analysis?",
+  "analysis_strategy": "Performance Comparison, Model Development, Statistical Analysis",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "MultiStudy",
+  "analysis_phase": "SMG_LayersExplanation"
+}

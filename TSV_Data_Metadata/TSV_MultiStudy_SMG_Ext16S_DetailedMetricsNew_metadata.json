@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_SMG_Ext16S_DetailedMetricsNew.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"SMG\", \"analysis_phase\": \"Ext16S_DetailedMetricsNew\"}",
+  "file_title": "",
+  "column_names": "Pattern_Name, Specific_Biomarkers, N_Pattern_Samples, Pattern_PD, Pattern_HC, Raw_Prevalence, Weighted_Prevalence, Sensitivity, Specificity, Likelihood_Ratio, Post_Test_Probability, Confidence_Level, Avg_Composite_Score, Avg_Elevated_Score, Avg_Depleted_Score, N_Studies_Represented",
+  "row_names": "SMG_Top_10_Percent, SMG_High_Elevated_85, SMG_High_Elevated_90, SMG_Top_20_Percent, SMG_Top_15_Percent, SMG_Top_25_Percent, SMG_High_Depleted_85, SMG_High_Depleted_90",
+  "data_dimensions": "8 rows x 16 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "SMG",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Impact Score, Weighted Consistency, Biomarker Analysis",
+  "study_reference": "MultiStudy"
+}

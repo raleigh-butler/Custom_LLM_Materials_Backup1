@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_TestSave.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_TestSave.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"TestSave\", \"analysis_phase\": \"\"}",
+  "file_title": "",
+  "column_names": "",
+  "row_names": "",
+  "data_dimensions": "0 rows x 1 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "",
+  "study_reference": "MultiStudy"
+}

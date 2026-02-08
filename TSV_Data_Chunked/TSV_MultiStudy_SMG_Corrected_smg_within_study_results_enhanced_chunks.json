@@ -1,0 +1,130 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_SMG_Corrected_smg_within_study_results.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_Corrected_smg_within_study_results.tsv",
+    "document_id": "TSV_MultiStudy_SMG_Corrected_smg_within_study_results",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "SMG"
+    ],
+    "status": "Corrected",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part5"
+    ],
+    "parent_directory": "Romano_part5",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part5",
+    "additional_info": "within_study_results",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 5",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [
+        "accuracy",
+        "auc"
+      ],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 330,
+    "total_words": 28,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:18.345346"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "study accuracy auc n_samples Qian_2020 0.6375 0.6237878787878789 80 Wallen_2022 0.617375478927203 0.6511586166642347 724 Mao_2021 0.7558333333333334 0.6171474358974358 78 Jo_2022 0.5649193548387097 0.594779411764706 156 Boktor_1_2023 0.7343873517786562 0.710845588235294 113 Boktor_2_2023 0.5612648221343873 0.582465034965035",
+      "char_count": 325,
+      "word_count": 27,
+      "start_pos": 0,
+      "end_pos": 325,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_SMG_Corrected_smg_within_study_results.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_Corrected_smg_within_study_results.tsv",
+      "document_id": "TSV_MultiStudy_SMG_Corrected_smg_within_study_results",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "SMG"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "SMG"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part5",
+        "organization_level": "Analysis Phase 5",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "SMG"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [
+          "accuracy",
+          "auc"
+        ],
+        "priority_terms": {}
+      }
+    }
+  ]
+}

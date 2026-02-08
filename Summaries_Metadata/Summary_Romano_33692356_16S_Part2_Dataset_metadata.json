@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_Part2_Dataset.md",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_Part2_Dataset.md\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"Part2_Dataset\"}",
+  "file_title": "# Romano Part 2 Dataset Summary",
+  "content_summary": "# Romano Part 2 Dataset Summary ## Overview This folder contains advanced biomarker impact scoring and performance analysis datasets. These files represent the second phase of analysis focusing on identifying high-performing biomarkers through weighted evidence scoring and cross-study validation methodologies. ## Keywords and Search Terms **Primary Keywords**: biomarker impact scores, high performers, weighted evidence, scoring system, ranking, performance analysis, top biomarkers, elite performers, biomarker validation",
+  "analysis_strategy": "Biomarker Discovery, Cross-study Validation, Performance Comparison",
+  "key_metrics": "",
+  "study_references": "Romano",
+  "processing_stage": "Part2",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "Part2_Dataset"
+}

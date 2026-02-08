@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_WS_tp_composite_likelihood_ratios.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"WS_tp_composite_likelihood_ratios\"}",
+  "file_title": "",
+  "column_names": "Panel_Type, Panel_Size, Active_Panel_Size, Biomarkers, Best_Method, Median_AUC, Std_AUC, Median_LR, Std_LR, Mean_Correlation, Diagnostic_Category, CV_Folds, LDA_AUC, LR_AUC, LDA_LR, LR_LR",
+  "row_names": "Specific_1, Specific_2, Specific_3, Specific_4, Specific_5, Top_3, Top_4, Top_5, Top_10, Top_15",
+  "data_dimensions": "11 rows x 16 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Effect Size, Biomarker Analysis",
+  "study_reference": "MultiStudy"
+}

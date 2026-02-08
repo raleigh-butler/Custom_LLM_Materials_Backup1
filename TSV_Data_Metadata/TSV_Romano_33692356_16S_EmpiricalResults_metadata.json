@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_EmpiricalResults.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_EmpiricalResults.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"EmpiricalResults\"}",
+  "file_title": "",
+  "column_names": "Pattern_Name, Signature_Description, N_Pattern_Samples, Pattern_PD, Pattern_HC, Raw_Prevalence, Weighted_Prevalence, Sensitivity, Specificity, Likelihood_Ratio, Post_Test_Probability, Confidence_Level, Avg_Composite_Score, Avg_Elevated_Score, Avg_Depleted_Score, N_Studies_Represented",
+  "row_names": "High_Elevated_Score, Top_Composite_90th_Percentile, High_Impact_3_Combo, Top_Composite_85th_Percentile, Top_Composite_80th_Percentile, Top_Composite_75th_Percentile, High_Impact_2_Combo",
+  "data_dimensions": "9 rows x 16 columns",
+  "biomarker_types": "Composite score, Elevated score",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Impact Score, Weighted Consistency",
+  "study_reference": "Romano"
+}

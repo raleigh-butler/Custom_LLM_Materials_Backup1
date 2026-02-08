@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Mao_MultiStudy_SMG_Ext16S_Raw.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Mao_MultiStudy_SMG_Ext16S_Raw.tsv\", \"file_type\": \"\", \"author\": \"\", \"ncbi_id\": \"\", \"data_type\": \"\", \"analysis_phase\": \"\"}",
+  "file_title": "",
+  "column_names": "Sample_ID, PD_flag, g__Absiella, g__Acetobacter, g__Acidaminococcus, g__Acinetobacter, g__Actinobacteria, g__Actinomyces, g__Actinomycetaceae, g__Akkermansia, g__Alistipes, g__Alloscardovia, g__Anaerococcus, g__Anaerostipes, g__Anaerotignum, g__Anaerotruncus, g__Atopobium, g__Bacteria, g__Bacteroidales, g__Bacteroides",
+  "row_names": "SMG_Sample_1, SMG_Sample_2, SMG_Sample_3, SMG_Sample_4, SMG_Sample_5, SMG_Sample_6, SMG_Sample_7, SMG_Sample_8, SMG_Sample_9, SMG_Sample_10",
+  "data_dimensions": "78 rows x 91 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S, SMG",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "",
+  "study_reference": ""
+}

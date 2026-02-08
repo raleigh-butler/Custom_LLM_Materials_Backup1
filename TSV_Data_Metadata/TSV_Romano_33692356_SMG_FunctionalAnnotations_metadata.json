@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_SMG_FunctionalAnnotations.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_SMG_FunctionalAnnotations.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"SMG\", \"analysis_phase\": \"FunctionalAnnotations\"}",
+  "file_title": "",
+  "column_names": "Functional_ID, Database, Category, Description, Biological_Process, Gut_Relevance, PD_Relevance",
+  "row_names": "K00001, K00002, K00003, K00004, K00005, K00007, K00008, K00009, K00010, K00012",
+  "data_dimensions": "249 rows x 7 columns",
+  "biomarker_types": "K00004, K00003, Potential neurological, Enzymatic reaction, K00005, K00001, Metabolic function, K00002",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "SMG",
+  "analysis_type": "Single study",
+  "analysis_focus": "Impact Score",
+  "study_reference": "Romano"
+}

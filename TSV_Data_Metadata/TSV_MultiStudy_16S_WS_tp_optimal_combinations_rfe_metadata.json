@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_WS_tp_optimal_combinations_rfe.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"WS_tp_optimal_combinations_rfe\"}",
+  "file_title": "",
+  "column_names": "Combination_Type, Panel_Size, Biomarkers, Best_Method, Median_AUC, Std_AUC, Median_LR, Std_LR, Mean_Correlation, Diagnostic_Category, CV_Folds, Feature_Indices",
+  "row_names": "RFE_1, RFE_2, RFE_3, RFE_4, RFE_5, RFE_6, RFE_7, RFE_8, RFE_9, RFE_10",
+  "data_dimensions": "14 rows x 12 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Effect Size, Biomarker Analysis",
+  "study_reference": "MultiStudy"
+}

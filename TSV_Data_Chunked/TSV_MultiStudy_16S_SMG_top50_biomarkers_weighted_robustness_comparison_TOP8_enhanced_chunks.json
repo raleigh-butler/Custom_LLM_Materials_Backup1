@@ -1,0 +1,130 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8.tsv",
+    "document_id": "TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8",
+    "content_type": "tsv",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "SMG",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part5"
+    ],
+    "parent_directory": "Romano_part5",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part5",
+    "additional_info": "biomarkers_weighted_robustness_comparison_TOP8",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 5",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 4259,
+    "total_words": 663,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:18.038888"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Rank 16S_OG_TOP8_Biomarker 16S_OG_TOP8_Robustness 16S_OG_TOP8_Evidence 16S_OG_TOP8_Consistency 16S_OG_TOP8_Direction 16S_OG_TOP8_Studies SMG_EXT_16S_Biomarker SMG_EXT_16S_Robustness SMG_EXT_16S_Impact SMG_EXT_16S_Consistency SMG_EXT_16S_Direction SMG_EXT_16S_Studies 1 g__Alistipes 1983.9 -246.1 0.703   8 g__Eisenbergiella 563.5 -103.7 0.727   5 2 g__Ruthenibacterium 1653.9 -220.1 0.650   8 g__Actinobacteria 434.6  112.0 0.864   5 3 g__Anaerofustis 1267.3 -149.9 0.798   7 g__Hungatella 337.5 -102.0 0.863   5 4 g__Parabacteroides 1128.5 -237.2 0.703   8 g__Faecalicatena 311.5 -120.3 0.797   5 5 g__Cloacibacillus 948.7 -177.5 1.000   8 g__Methanobrevibacter 246.7 -83.3 0.863   5 6 g__Fusicatenibacter 808.6  186.1 0.650   8 g__Alloscardovia 235.1 -79.9 0.863   5 7 g__Bilophila 766.6 -191.6 0.703   8 g__Akkermansia 210.2 -129.9 0.863   5 8 g__Alistipes_A 731.9 -197.9 0.703   8 g__Acidaminococcus 192.6 -105.7 0.765   5 9 g__Faecalibacterium 695.8  205.0 0.703   8 g__Bifidobacterium 188.5 -70.3 0.863   5 10 g__Fimivivens 608.5 -148.1 1.000   8 g__Collinsella 186.8 -90.2 0.863   5 11 g__Dysosmobacter 602.5 -167.9 0.512   8 g__Intestinimonas 177.8 -103.6 0.765   5 12 g__Scatomorpha 583.1 -141.6 0.566   8 g__Pseudoflavonifractor 177.6 -81.0 1.000   5 13 g__Spyradocola 574.9 -153.5 0.566   8 g__Haemophilus 172.1  77.0 0.727   5 14 g__Butyricimonas 573.0 -136.3 0.566   8 g__Prevotella 170.3  104.2 0.864   5 15 g__Limiplasma 566.0 -150.9 0.703   8 g__Oscillibacter 138.4 -56.8 0.765   5 16 g__BX7 563.5 -139.5 0.960   7 g__Lactobacillus 131.4 -79.8 0.932   5 17 g__CAG-41 558.5  131.2 0.815   8 g__Rikenellaceae 131.1 -68.8 0.932   5 18 g__Desulfovibrio 526.5 -155.7 0.512   8 g__Dialister 120.6  102.9 1.000   5 19 g__Agathobaculum 497.5  98.7 0.556   8 g__Actinomyces 119.1  52.9 0.864   5 20 g__UBA1774 497.1 -151.9 0.809   8 g__Micrococcales 118.1 -63.5 0.863   5 21 g__Blautia_A 481.4  182.3 0.572   8 g__Veillonella 112.3  104.7 1.000   5 22 g__Eisenbergiella 447.3  148.6 0.910   8 g__Enterococcus 104.6 -42.0 0.765   5 23 g__Akkermansia 442.6 -129.7 0.703   8 g__Alistipes 100.9 -98.3 0.902   5 24 g__Copromorpha 413.8 -86.0 0.566   8 g__Escherichia 94.9  73.3 0.629   5 25 g__Anaerotruncus 386.4 -109.7 0.566   8 g__Faecalitalea 87.9 -32.6 0.765   5 26 g__CAG-83 364.0 -137.8 0.703   8 g__Clostridiales 84.2  92.2 0.930   5 27 g__UBA3857 356.9 -76.1 0.712   2 g__Barnesiella 80.7 -92.3 0.766   5 28 g__Haemophilus_D 351.1  141.4 0.703   8 g__Odoribacter 76.2 -71.0 0.902   5 29 g__Agathobacter 339.5  153.3 0.608   8 g__Parabacteroides 74.8 -65.4 0.766   5 30 g__Limosilactobacillus 327.6 -110.6 0.703   8 g__Parascardovia 72.9 -37.2 0.822   4 31 g__CAG-177 322.3 -93.9 0.920   5 g__Porphyromonas 72.3 -41.2 0.765   5 32 g__Enterocloster 317.1  98.9 0.608   8 g__Atopobium 70.4 -50.3 0.765   5 33 g__Lachnoclostridium_B 308.1 -107.8 0.731   8 g__Blautia 65.3  82.0 0.930   5 34 g__Lawsonibacter 271.8 -103.5 0.512   8 g__Dorea 65.0  84.0 0.864   5 35 g__Bariatricus 264.7  120.0 0.650   8 g__Flavonifractor 63.6  64.3 0.629   5 36 g__Clostridium_AQ 261.8 -121.2 0.703   8 g__Pseudomonas 59.1 -31.7 0.834   5 37 g__Christensenella 254.6 -70.3 0.512   8 g__Anaerotruncus 52.6 -45.8 0.629   5 38 g__Ventricola 232.5 -72.3 0.794   3 g__Anaerostipes 50.6  50.8 0.765   5 39 g__Pseudobutyricicoccus 232.2 -112.7 0.512   8 g__Weissella 50.4  39.6 1.000   5 40 g__Bifidobacterium 221.7 -108.6 0.831   8 g__Fusicatenibacter 43.7  54.6 0.797   5 41 g__Peptoniphilus_A 221.2 -104.0 0.798   7 g__Coprobacter 41.8 -17.8 0.795   5 42 g__Lactobacillus 220.9 -106.2 0.512   8 g__Pediococcus 41.4 -38.5 0.925   4 43 g__GCA-900066905 218.1 -60.4 0.716   7 g__Megasphaera 36.1 -42.5 0.629   5 44 g__Campylobacter_A 217.3  62.6 1.000   6 g__Acinetobacter 35.1 -44.3 0.863   5 45 g__Oliverpabstia 216.7  101.2 0.853   8 g__Lactococcus 32.1 -17.2 0.765   5 46 g__GCA-900199385 214.0 -58.9 0.748   7 g__Bacteroides 30.2 -34.4 0.766   5 47 g__UBA1685 210.6 -86.7 1.000   8 g__Erysipelatoclostridium 29.9  24.8 0.727   5 48 g__Formimonas 206.6 -62.8 0.794   4 g__Butyrivibrio 28.9 -28.4 0.697   5 49 g__Angelakisella 196.4 -76.4 0.731   8 g__Sutterella 26.5 -68.7 0.902   5 50 g__Massilistercora 193.7 -86.3 0.539   7 g__Phascolarctobacterium 26.4  20.3 0.766",
+      "char_count": 4254,
+      "word_count": 562,
+      "start_pos": 0,
+      "end_pos": 4254,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8.tsv",
+      "document_id": "TSV_MultiStudy_16S_SMG_top50_biomarkers_weighted_robustness_comparison_TOP8",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part5",
+        "organization_level": "Analysis Phase 5",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "robustness": true,
+          "16s_data": true,
+          "smg_data": true,
+          "consistency": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

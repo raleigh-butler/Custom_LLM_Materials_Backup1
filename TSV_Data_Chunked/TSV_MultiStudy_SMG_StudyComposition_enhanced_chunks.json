@@ -1,0 +1,131 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_MultiStudy_SMG_StudyComposition.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_StudyComposition.tsv",
+    "document_id": "TSV_MultiStudy_SMG_StudyComposition",
+    "content_type": "unknown",
+    "study_authors": [
+      "unknown"
+    ],
+    "pubmed_id": null,
+    "data_types": [
+      "unknown"
+    ],
+    "status": "unknown",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part5"
+    ],
+    "parent_directory": "Romano_part5",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part5",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 5",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 356,
+    "total_words": 56,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:18.473311"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Study Total_Samples PD_Samples HC_Samples PD_Percentage HC_Percentage Study_Percentage Wallen_2022 724 490 234 67.7  32.3  54.7  Jo_2022 156 82 74 52.6  47.4  11.8  Boktor_2_2023 114 42 72 36.8  63.2  8.6  Boktor_1_2023 113 46 67 40.7  59.3  8.5  Qian_2020 80 40 40 50.0  50.0  6.0  Mao_2021 78 39 39 50.0  50.0  5.9  Bedarf_2017 59 31 28 52.5  47.5  4.5",
+      "char_count": 354,
+      "word_count": 56,
+      "start_pos": 0,
+      "end_pos": 354,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_MultiStudy_SMG_StudyComposition.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part5/TSV_MultiStudy_SMG_StudyComposition.tsv",
+      "document_id": "TSV_MultiStudy_SMG_StudyComposition",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "unknown"
+        ],
+        "lead_author": "",
+        "content_type": "unknown",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "unknown"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "unknown",
+        "data_types": [
+          "unknown"
+        ],
+        "study_authors": [
+          "unknown"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part5",
+        "organization_level": "Analysis Phase 5",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "unknown",
+          "study_authors": [
+            "unknown"
+          ],
+          "pubmed_id": null
+        },
+        "data_sector_filters": [
+          "unknown"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {}
+      }
+    }
+  ]
+}

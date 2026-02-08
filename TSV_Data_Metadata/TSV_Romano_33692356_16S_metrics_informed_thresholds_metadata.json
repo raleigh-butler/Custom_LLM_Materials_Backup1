@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_metrics_informed_thresholds.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_metrics_informed_thresholds.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"metrics_informed_thresholds\"}",
+  "file_title": "",
+  "column_names": "Unnamed: 0, threshold, direction, effect_size, impact_score, consistency, percentile_used",
+  "row_names": "g__Ruthenibacterium, g__Alistipes, g__Parabacteroides, g__Agathobacter, g__Akkermansia, g__Anaerotruncus, g__Bifidobacterium, g__Clostridium_AQ, g__CAG-83, g__Alistipes_A",
+  "data_dimensions": "30 rows x 7 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Impact Score, Effect Size, Weighted Consistency",
+  "study_reference": "Romano"
+}

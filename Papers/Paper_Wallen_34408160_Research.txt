@@ -1,0 +1,800 @@
+[HIGH_PRIORITY_METADATA]
+[AUTHOR_INFO]
+[PAPER_OVERVIEW]
+[METADATA HEADER - RESEARCH PAPER]
+Title: Exploring human-genome gut-microbiome interaction in Parkinson's disease
+Lead Author: Zachary D. Wallen
+Other Authors: William J. Stone, Stewart A. Factor, Eric Molho, Cyrus P. Zabetian, David G. Standaert, Haydeh Payami
+Publication Date: 2021
+Journal: npj Parkinson's Disease
+PMID: 34408160
+DOI: 10.1038/s41531-021-00218-2
+Study Type: Human-genome gut-microbiome interaction study in Parkinson's disease
+Keywords: Parkinson's disease, gut microbiome, alpha-synuclein, SNCA gene, genome-microbiome interaction, opportunistic pathogens
+Microbiome Focus: Gene-microbiome interactions influencing opportunistic pathogen abundance in PD gut
+Data Types: 16S_rRNA_sequencing, genome_wide_genotyping, gene_microbiome_interaction
+Study Design: Two-dataset analysis examining SNCA gene variants as modifiers of gut opportunistic pathogen abundance in PD
+Sample Size: 802 total samples (511 PD patients, 291 healthy controls) from two datasets
+Analysis Methods: Statistical interaction testing, genotype stratification, eQTL analysis, GWAS validation
+Key Findings: Host genotype at alpha-synuclein locus influences overabundance of opportunistic pathogens in PD gut; SNCA variants modulate alpha-synuclein expression
+Significance: First study to demonstrate gene-microbiome interactions in Parkinson's disease pathogenesis
+[END_METADATA_HEADER]
+
+# Research Paper - Wallen et al. (PMID: 34408160)
+
+ARTICLE OPEN
+Exploring human-genome gut-microbiome interaction in
+Parkinson's disease
+Zachary D. Wallen1, William J. Stone1, Stewart A. Factor2, Eric Molho3, Cyrus P. Zabetian4, David G. Standaert1and
+Haydeh Payami1✉
+The causes of complex diseases rema in an enigma despite decades of epidemiologic research on environmental risks and genomewide studies that have uncovered tens or hundreds of susceptibility loci for each disease. We hypothesize that the microbiome isthe missing link. Genetic studies have shown that overexpressi on of alpha-synucle in, a key pathological prote in in Parkins on ’s
+disease (PD), can cause familial PD and variants at alpha-synucle in locus confer risk of idiopathic PD. Recently, dysbiosis of gut
+microbiome in PD was identi ﬁed: altered abundances of three microbial clusters were found, one of which was composed of
+opportunistic pathogens. Using two large datasets, we found evidence that the overabundance of opportunistic pathogens in PD
+gut is in ﬂuenced by the host genotype at the alpha-synucle in locus, and that the variants responsible modulate alpha-synucle in
+expressi on. Results put forth testable hypotheses on the role of gut microbiome in the pathogenesis of PD, the incompletepenetrance of PD susceptibility genes, and potential triggers of pathology in the gut.
+npj Parkins on’s Disease (2021) 7:74 ; https://doi.org/10.1038/s41531-021-00218-2
+INTRODUCTION
+Parkins on ’s disease (PD) affects over 6 milli on people worldwide,
+having doubled in one decade, and continues to rapidly increase
+in prevalence with the aging of the world populati on
+1.P Di sa
+progressive degenerative disease which affects the bra in, the
+peripheral nervous system, and the gastrointestinal tract, causing
+progressive, debilitating movement disorders, gastrointestinal and
+autonomic dysfuncti on, sleep disorders, and cognitive impairment. Currently, there is no preventi on, cure, or treatment known
+to slow the progressi on of the disease. Like other comm on late-onset disorders, PD has Mendelian
+forms caused by rare mutations, but the vast majority of cases
+rema in idiopathic. Both genetic and environmental risk factors
+have been identi ﬁed2–4, but none have large enough effect sizes
+individually or in combinati on to fully encapsulate disease risk5–8. The triggers that initiate the onset of PD pathology are unknown. There is a connecti on between PD and the gastrointestinal tract9,10
+and the gut microbiome11. The gut microbiome is a relatively new
+and increasingly active area of research in human disease12–14. Studies on PD have consistently found altered gut microbiome, with
+depleti on of short-cha in fatty acid (SCFA) producing bacteria, and
+enrichment of Lactobacillus and Biﬁdobacterium11,15,16.M o s ts t u d i e s
+to date have been modest in size, and therefore have examined
+mostly comm on microorganisms. We recently reported a
+microbiome-wide associati on stu dy in PD, using two large datasets
+and internal replicati on, which ena bled investigati on of less comm on
+taxa not reported before11. In these datasets, reduced SCFAproducing bacteria and elevated Lactobacillus and Biﬁdobacterium
+were robustly c on ﬁrmed. In additi on, a signi ﬁcant increase was
+detected in the relative abundance of a poly-microbial cluster of
+opportunistic pathogens, including Corynebacterium_1 (C. amycolatum, C. lactis ), Porphyromonas (P. asaccharolytica, P. bennonis,
+P. somerae, P. uenonis ), and Prevotella (P. bivia, P. buccalis, P. disiens,
+P. timonensis ). These are commensal bacteria with normally lowabundance in the gut; in fact, Corynebacterium is commensal to sk in
+microbiome not the gut. They are referred to as opportunistic
+pathogens in the literature (as opposed to pathobionts) because they
+are not prevalent native members of the gut, rather they are known
+to be able to cause infections in any part of the body if they gainaccess to a sterile site through wounds, surgery or permeable
+membranes and are allowed to grow due to a compromised
+immune system (literature reviewed in ref.
+11). Overabundance of opportunistic pathogens in PD gut was of
+interest because it harks back to the hypothesis advanced by
+Professor Heiko Braak which proposes that in n on-familial forms of
+PD, the disease is triggered by an unknown pathogen in the gut
+and spreads to the brain17,18. Braak ’s hypothesis was based on
+pathological studies of postmortem human bra in, stained using
+antibodies to alpha-synucle in. Misfolded alpha-synucle in, the
+pathologic hallmark of PD, has been seen to form in enteric
+neurons early in disease19–21, and has been shown to propagate in
+a pri on-like manner from the gut to the bra in in animal models22. The gene that encodes alpha-synucle in is SNCA .SNCA gene
+multiplicati on results in drastic overexpressi on of alpha-synucle in
+and causes Mendelian autosomal dominant PD. Variants in the
+SNCA regi on are associated with risk of idiopathic PD23, and are
+expressi on quantitative trait loci (eQTL) associated with expressi on
+levels of SNCA24–26. Increased alpha-synucle in expressi on has been
+noted with infections unrelated to PD27,28. We hypothesized that if
+opportunistic pathogens are involved in disease pathogenesis,there might be an interacti on between genetic variants in the
+SNCA regi on and dysbiosis of the gut in PD. RESULTS
+Overview of analysesThe two case-control cohorts used here are those previously
+employed by Wallen et al. to characterize the PD gut microbiome
+11.
+1Department of Neurology, University of Alabama at Birmingham, Birmingham, AL, USA.2Department of Neurology, Emory University School of Medicine, Atlanta, GA, USA.
+3Department of Neurology, Albany Medical College, Albany, NY, USA.4VA Puget Sound Health Care System and Department of Neurology, University of Washingt on, Seattle, WA,
+USA.✉email: haydehpayami@uabmc.eduwww.nature.com/npjparkd
+Published in partnership with the Parkins on’s Foundati on
+1234567890():,;
+Here, we generated and added genotype data to investigate
+interactions. The sample size for the present analysis was 199 PD
+and 117 controls in dataset 1, and 312 PD and 174 controls in
+dataset 2. All samples had complete genotypes, 16S microbiomedata, and metadata (Supplementary Table 1). We de ﬁned the boundaries of the SNCA regi on such that it
+would encompass known cis-eQTLs for SNCA .U s i n gG T E xe Q T L
+database, we de ﬁned the boundaries as ch4:88.9 Mb, downstream of 3 ′SNCA ,a n dc h 4 : 90 . 6M b ,u p s t r e a mo f5 ′SNCA .I no u r
+genome-wide genotype data (see Methods), we had 2,627 single
+nucleotide polymorphisms (SNPs) that mapped to this regi on,
+had minor allele frequency (MAF) >0.1, imputati on quality score
+r
+2>0.8, and were in comm on between the two datasets being
+studied here. The taxa examined were grouped and analyzed at genus/
+subgenus/clade level as Corynebacterium_1 (C. amycolatum, C. Lactis ), Porphyromonas (P. asaccharolytica, P. bennonis, P. somerae,
+P. uenonis ), and Prevotella (P. bivia, P. buccalis, P. disiens, P.
+timonensis ). For simplicity, we will refer to the three microbial
+groups as taxa. As we have previously shown, the abundances ofthese taxa are elevated in PD vs. control. These ﬁndings were
+replicated in the two datasets (Table 1), veri ﬁed by two statistical
+methods, robust to covariate adjustment (over 40 variablesinvestigated), and yielded no evidence of being the result of PDmedications or disease durati on
+11. The analysis of interacti on was structured as follows. First, we
+screened for statistical interacti on between 2,627 SNP genotypes in the SNCA regi on, case-control status, and centered log-ratio(clr) transformed abundance of each tax on and selected the SNP
+with the highest statistical signi ﬁcance as the candidate
+interacting SNP (Fig. 1a–c). We then tested the associati on of
+each tax on with case-control statu s after stratifying the subjects
+by the interacting SNP genotype. The effect of SNP on the PDtaxa associati on was tested statistically (Table 1) and illustrated
+graphically (Fig. 2, Supplementary Fig. 1). We tested the
+associati on of interacting SNPs with PD in the present dataset
+and in prior GWAS (Table 2). This test was conducted because
+interacti on can exist with or without a ma in effect of SNP on
+disease risk. We then conducted in silico functional analysis ofthe interacting SNPs (Table 2,F i g . 1d, e). All analyses were
+performed in two datasets, followed by meta-analysis. Corynebacterium_1 . The candidate interacting SNP for Corynebacterium_1 was rs356229 (interacti on P=2E−3; Fig. 1a). This SNP
+is located 3 ′ofSNCA (Fig. 1a, d). The two alleles are rs356229_T
+(allele frequency =0.6) and rs356229_C (frequency =0.4), and
+was imputed with imputati on quality score of 0.96 in dataset 1
+and 0.99 in dataset 2. If we do not consider genotype, Corynebacterium_1 abundance
+is signi ﬁcantly elevated in PD (OR =1.6, P=3E−3). However,
+when data are strati ﬁed by genotype, there is no associati on
+between Corynebacterium_1 and PD among individuals with
+rs356229_TT genotype, who comprised 36% of the study (OR =
+1.0, P=0.92). The associati on of Corynebactreium_1 with PD was
+dependent on the presence of the rs356229_C allele. The
+abundance of Corynebactreium_1 was nearly 2-fold higher in PD
+than controls in heterozygous rs356229_CT (OR =1.9, P=1E−3),Table 1. Strati ﬁed analyses suggest increased abundance of opportunistic pathogens in PD gut microbiome is dependent on the host genotype. NP D
+N ControlOR
+[95%CI]P NP D
+N ControlOR
+[95%CI]P NP D
+N ControlOR
+[95%CI]P NP D
+N ControlOR
+[95%CI]P
+(a)Corynebacterium_1 All subjects rs356229_TT rs356229_TC rs356229_CC
+Dataset 11991171.5
+[1.1–2.1]0.0264531.0
+[0.6–1.8]0.9090481.7
+[1.1–2.7]0.0345162.6
+[0.9–7.2]0.08
+Dataset 23121741.7
+[1.0–2.9]0.05107660.8
+[0.3–2.1]0.70150802.6
+[1.2–5.4]0.0155282.3
+[0.6–8.5]0.21
+Meta-analysis 5112911.6
+[1.2–2.1]3E−31711191.0
+[0.6–1.6]0.922401281.9
+[1.3–2.8]1E−3100442.5
+[1.1–5.6]0.03
+(b)Porphyromonas All subjects rs10029694_GG rs10029694_GC rs10029694_CC
+Dataset 11991172.1
+[1.4–3.2]4E−4154941.5
+[1.0–2.4]0.0643225.2
+[2.0–13.8]1E−32164.3
+[0.6–7155.8]0.33
+Dataset 23121741.9
+[1.2–3.1]7E−32511421.6
+[1.0–2.7]0.0657283.4
+[0.9–12.6]0.074448.1
+[1.1–2125.6]0.12
+Meta-analysis 5112912.0
+[1.5–2.8]7E−64052361.6
+[1.1–2.2]7E−3100504.5
+[2.1–9.8]2E−46553.9
+[2.8–1032.6]8E−3
+(c)Prevotella All subjects rs6856813_TT rs6856813_TC rs6856813_CC
+Dataset 11991172.1[1.4–3.2]9E−472482.6
+[1.4–4.7]3E−391571.6
+[0.9–3.0]0.1236121.8
+[0.4–8.7]0.49
+Dataset 23121742.4
+[1.5–3.8]2E−4119695.6
+[2.7–11.8]1E−5143771.9
+[1.0–3.7]0.0550280.8
+[0.3–2.1]0.60
+Meta-analysis 5112912.2
+[1.6–3.0]4E−71911173.5
+[2.2–5.7]2E−72341341.8
+[1.1–2.8]0.0186401.0
+[0.4–2.3]0.95
+Testing the abundances of three taxa in PD vs. control. (a) Corynebacterium_1 , (b) Porphyromonas , and (c) Prevotella (as de ﬁned by SILVA taxonomic database)
+were elevated in PD gut microbiome, as reported previously11, and shown here in the ﬁrst panel (all subjects). The differential abundance was then tested
+with in each genotype of the interacting SNP . Results are consistent across the two datasets and summarized by meta-analysis, showing differential a bundance
+of opportunistic pathogens in PD is genotype-dependent. PD: number of subjects with Parkins on ’s disease; Cont: number of control subjects; OR [95%CI]: odds
+ratio and 95% c on ﬁdence interval estimating the fold-change in clr-transformed taxa abundance in PD vs. control; P: statistical signi ﬁcance. Clr-transformed
+abundance of each tax on was tested in PD vs controls using linear regressi on adjusted for sex and age. Formal test of heterogeneity across datasets rev ealed
+no heterogeneity, thus a ﬁxed-model was used for meta-analysis.Z.D. Wallen et al.
+2
+npj Parkins on’s Disease (2021) 74 Published in partnership with the Parkins on ’s Foundation1234567890():,;
+and 2.5-fold higher in the homozygous rs356229_CC individuals
+(OR=2.5, P=0.03). These results can be found in Table 1a, and
+data underlying these results are visualized in Fig. 2. The Corynebacterium_1 interacting SNP has been previously
+identi ﬁed in PD GWAS meta-analysis, with the rs356229_C allele associated with increased PD risk (OR =1.3, P=3E−42 with
+N>100,000 samples23). We also detected an associati on between
+rs356229_C and PD in the present dataset (OR =1.3, P=0.04
+with N=802 samples; Table 2). That we estimated an effect
+size identical to GWAS, despite the enormous disparity in the
+Z.D. Wallen et al.
+3
+Published in partnership with the Parkins on ’s Foundati on npj Parkins on’s Disease (2021) 74
+sample size and power, speaks to the robustness of the data. The
+evidence for interacti on does not stem from the associati on ofSNP with PD (see “Discussi on ”). Interestingly, the associati on of
+rs356229_C with risk of PD varied by the increasing abundance of
+Corynebacterium _1 from no associati on in the 1st or 2nd quartile
+(OR=0.9, P=0.5; OR =1.1, P=0.8) to an emerging and then
+strong associati on in the 3rd and 4th quartiles (OR =1.5, P=0.3
+and OR =2.2, P=5E−3). The rs356229 SNP maps to a distal regulatory element at 3 ′of
+SNCA (Fig. 1d, e) and is an eQTL for SNCA (Table 2). Data were
+obtained by eQTL GWAS conducted in whole blood (eQTLGen.org) and in esophagus mucosa (GTExportal.org). The rs356229_C
+allele is associated with increased expressi on of SNCA in blood
+(eQTL P=1E−13) and in esophagus mucosa (eQTL P=9E−5). According to GTEx, rs356229 is also an eQTL for SNCA-AS1 (eQTL
+P=2E−7) and RP11-115D19.1 (eQTL P=3E−14). SNCA-AS1 and
+RP11-115D19.1 overlap with SNCA and encode long n on-coding
+RNA (lncRNA) that are antisense to SNCA (Fig. 1d) and have been
+implicated in the regulati on of SNCA expressi on
+29–31. Porphyromonas . The candidate interacting SNP for Porphyromonaswas rs10029694 (interacti on P=6E−3; Fig. 1b). The SNP maps
+to 3 ′ofSNCA (Fig. 1b, d). The two alleles are rs10029694_G
+(frequency =0.9) and rs10029694_C (frequency =0.1), and was
+imputed with imputati on quality score 0.99 in dataset 1 and 0.92
+in dataset 2. The interacting SNPs for Porphyromonas (rs10029694) and
+Corynebacterium_1 (rs356229) map very close to each other, only
+480 base pairs apart, but they are not in linkage disequilibrium
+(LD): D′<0.01, R2=0. Porphyromonas was elevated in PD irrespective of
+rs10029694_G/C genotype (OR =2.0, P=7E−6), and in every
+genotype, but the statistical interacti on implied difference
+across genotypes. Shown in strati ﬁed analysis (Table 1b, Fig. 2),
+the rs10029694_GG genotype had a nearly two-fold higherabundance of Porphyromonas in PD vs. controls (OR =1.6, P=
+7E−3), rs10029694_GC had nearly ﬁve-fold difference (OR =
+4.5, P=2E−4) and rs10029694_CC had approximately 54-times
+higher abundance of Porphyromonas in PD than in controls
+(OR=53.9, P=8E−3). Note however that there were only 11
+individuals with rs10029694_CC genotype. Although the
+statistical methods were carefully chosen to be robust to smallsample size, and the Pvalue is quite signi ﬁcant despite the
+sample size, the fact remains that the OR =54 was generated
+on only 11 people. If we collapse the rare rs10029694_CCgenotype with rs10029694_CG, we have 161 individuals (20%
+of subjects) with at least one copy of rs10029694_C allele, and
+we get a more conservative estimate of OR =5.1 ( P=2E−5) for
+associati on of Porphyromonas with PD in people with one or
+two copies of rs10029694_C. The Porphyromonas interacting SNP is also associated with
+PD risk. The associati on was detected in the latest GWAS which
+had 37,688 PD cases and 1.4 milli on controls (OR =1.1, P=2E
+−14)
+3. We detected the same effect size (OR =1.1) but it did
+not reach signi ﬁcance ( P=0.6) (Table 2). As would be expectedfrom the interacti on, the frequency of the effect allele
+rs10029694_C in PD vs. control rose with increasing abundanceofPorphyromonas , yielding OR =0.6 ( P=0.3) for 1st quartile
+a n di n c r e a s i n gu pt oO R =2.2 ( P=0.08) for the 4th quartile. The rs10029694 SNP maps to a distal regulatory element at 3 ′
+ofSNCA , adjacent to another regulatory element where
+rs356229, the interacting SNP for Corynebacterium_1 resides
+(Fig. 1d, e). The rs10029694 SNP is an eQTL for two lncRNA that
+are antisense to SNCA :RP11-115D19.1 (eQTL P=1E−5) and
+RP11-115D19.2 (eQTL P=7E−6) (Table 2).RP11-115D19.1 overlaps with 3 ′ofSNCA; RP11-115D19.2 is with in SNCA .W ed i dn o t
+ﬁnd direct evidence for rs10029694 being an eQTL for SNCA . However, RP11-115D19.1 and RP11-115D19.2 are antisense to
+SNCA w h i c hb a s e do nc u r r e n tk n o w l e d g eo nf u n c t i o no f
+antisense lncRNA would be presumed to be regulatory for
+SNCA
+30,31,a n d RP11-115D19.1 has been directly shown to
+regulate SNCA expression29. Prevotella . The candidate interacting SNP for Prevotella was
+rs6856813 (interacti on P=0.01; Fig. 1c). The SNP is ~100 kb
+upstream at 5 ′ofSNCA (Fig. 1c, d). The two alleles are rs6856813_T
+(frequency =0.6) and rs6856813_C (frequency =0.4), and was
+imputed with imputati on quality score 0.98 in dataset 1 and 0.84
+in dataset 2. The Prevotella interacting SNP is 300Kb away from
+and not in LD with the interacting SNPs of Corynebacterium_1
+(rs356229, D′=0.2, R2=0.04) or Porphyromonas (rs10029694,
+D′=0.36, R2=0.01). Prevotella was elevated two-fold in PD vs. controls (OR =2.2,
+P=4E−7). Genotype-speci ﬁc results suggest rs6856813_TT had
+the greatest differential abundance in PD vs. control (OR =3.5,
+P=2E−7), followed by rs6856813_TC (OR =1.8, P=0.01), and
+no difference in rs6856813_CC genotype (OR =1.0, P=0.95)
+(Table 1c, Fig. 2). There is no documented evidence for a direct associati on
+between rs6856813_C/T and PD in this study (OR =0.9,P=0.4) or
+in PD GWAS to date (Table 2). There is a statistically n on-signi ﬁcant
+trend of increasing frequency of rs6856813_T allele with increasing abundance of Prevotella in PD, yielding OR =0.8 in 1st quartile
+and increasing to OR =1.5 in 4th quartile, consistent with the
+presence of interacti on. Although rs6856813 is ~100 kb upstream of S NCA and does not
+map to a known regulatory sequence (Fig. 1d, e), it is a strong
+eQTL for SNCA : the rs6856813_T allele, which is the effect allele for
+interacti on with Prevotella , is associated with increased SNCA
+expressi on in blood (eQTL P=3E−49) and in arteries (eQTL P=2E
+−5) (Table 2). DISCUSSION
+Numerous studies have been performed on the associati on of
+genetic variants with PD and separately of gut microbiome and
+PD, but none to our knowledge has explored the interactionbetween the two. Here we have used a candidate taxa, candidate
+gene strategy: we used prior knowledge of the associati on of PD
+with elevated abundances of certa in opportunistic pathogens inFig. 1 Genetic map of candidate interacting SNPs. SNPs in SNCA regi on (chromosome 4: 88.9 –90.6 Mb) were tested for interacti on on the
+associati on of three taxa with PD. Results are shown in LocusZoom, where each SNP is plotted according to its base pair positi on and metaanalysis −log10( Pvalue) for interacti on for the three taxa: ( a)Corynebacterium_1 ,(b)Porphyromonas , and ( c)Prevotella . The SNP with the
+highest signi ﬁcance is shown as a purple diamond, and was chosen as candidate interacting SNP for strati ﬁed analysis (Table 1). (d) UCSC
+Genome Browser shows the interacting SNPs for Corynebacterium_1 and Porphyromonas map to 3 ′SNCA in a lncRNA that overlaps with and are
+antisense to SNCA . The interacting SNP for Prevotella is distal at 5 ′ofSNCA and MMRN1 .(e) The interacting SNPs for Corynebacterium_1 and
+Porphyromonas , while only 450 base pair apart, are not in LD ( R2=0) and map to adjacent regulatory sequences shown in yellow bars. The
+interacting SNP for Prevotella does not map to any known functional sequence. All three SNPs are eQTLs for SNCA and lncRNA genes SNCA-AS1,
+RP11-115D19.1 (AC093866.1 ), and RP11-115D19.2 (AC097478.2 ) which are associated with expressi on of SNCA (Table 2). LD: linkage
+disequilibrium; Mb: Megabase; Pvalue: Pvalue from meta-analysis; β: beta coef ﬁcient of interacti on from meta-analysis; SE: standard error;
+rsID: reference SNP ID for the marked SNP .Z.D. Wallen et al.
+4
+npj Parkins on’s Disease (2021) 74 Published in partnership with the Parkins on ’s Foundati on
+Fig. 2 Differential abundance of opportunistic pathogens. Clr-transformed abundances of each tax on are plotted for PD cases (blue) and
+controls (orange) for all subjects irrespective of genotype (panel a) and strati ﬁed for the three genotypes of the interacting SNP (panel b). The
+bottom, middle, and top boundaries of each box represent the ﬁrst, second (median), and third quartiles of the clr-transformed abundances. Lines extending from the top and bottom of boxes show 1.5 times the interquartile range. Points extending above or below the horizontalcaps of the top and bottom lines of each box are outliers. The two datasets show the same pattern of interacti on where the differencebetween PD and controls in the abundances of each tax on becomes larger with increasing number of the effect allele. Dataset 2 has higherresoluti on than dataset 1 (particularly for Corynebacterium_1 which is rare) because it had 10x greater sequencing depth.Z.D. Wallen et al.
+5
+Published in partnership with the Parkins on ’s Foundati on npj Parkins on’s Disease (2021) 74
+Table 2. Characteristics of the interacting variants at SNCA locus. PD-associated
+taxaInteracting
+SNP at SNCAInteracti on P Effect
+alleleEffect
+allele freq.a. Associati on
+with PDb. Associati on with
+gene expressi on
+Present study OR ( P)G W A S O R ( P)G e n e e Q T L P Tissue studied Source
+Corynebacterium_1 rs356229_T/C 2E −3 C 0.41.3 (0.04) 1.3 (3E −42) SNCA 1E−13 Whole blood eQTLGen
+SNCA 9E−5 Esophagus mucosa GTEx
+SNCA-AS12E−7 Pituitary GTEx
+RP11115D19.13E−14 Sk in GTEx
+MMRN15E−5 Spleen GTEx
+MMRN14E−9 Whole Blood eQTLGen
+Porphyromonas rs10029694_G/C 6E −3 C 0.11.1 (0.62) 1.1 (2E −14) RP11115D19.11E−5 Sk in GTEx
+RP11115D19.27E−6 Sk in GTEx
+Prevotella rs6856813_T/C 0.01 T 0.60.9 (0.43) — SNCA 3E−49 Whole blood eQTLGen
+SNCA 2E−5 Artery-Tibial GTEx
+SNCA 1E−4 Artery-Aorta GTEx
+MMRN13E−11 Whole blood eQTLGen
+Test of statistical interacti on nominated three different and independent single nucleotide variants (SNPs) at SNCA regi on as modi ﬁers of the relative increase of three opportunistic pathogens in PD gut
+microbiome. (a) Two of the variants were detected in prior GWAS as being directly associated with PD. Associati on of rs356229_T/C with PD was detected in a GWAS meta-analysis conducted in 2014 with
+~19,000 PD cases and ~100,000 controls23. Associati on of rs10029694 with PD was detected in a larger GWAS meta-analysis conducted in 2019 with 37,688 PD cases and 1.4 milli on controls3. (b) All three SNPs
+are expressi on quantitative loci (eQTL) for SNCA , lncRNA antisense to SNCA known to regulate SNCA expressi on ( SNCA-AS1 ,RP11-115D19.1) , lncRNA RP11-115D19.2 which is embedded in and antisense to SNCA,
+and MMRN1 , a prote in coding gene (mutimer in 1) upstream of 5 ′SNCA which is often multiplicated along with SNCA multiplicati on in familial PD. Data were obtained from eQTL databases GTEx and eQTLGen. Important to note that the names of genera are not standardized across reference databases and cauti on should be exercised when comparing results fro m different studies; these genera were de ﬁned using
+SILVA reference database. Effect allele: variant of interacting SNP that is associated with increased differential abundance of the tax on in PD vs. c ontrols. pdgene.org: catalogue of PD-associated genes. RP11115D19.1 is denoted as AC093866.1 in Fig. 1,RP11-115D19.2 is denoted as AC097478.2 in Fig. 1.Z.D. Wallen et al.
+6
+npj Parkins on’s Disease (2021) 74 Published in partnership with the Parkins on ’s Foundati on
+the gut11and searched for genetic modi ﬁers of these associations
+in the SNCA gene region23. Through statistical interacti on tests we
+identi ﬁed speci ﬁc variants in the SNCA regi on as candidate
+interacting variants and through genotype-strati ﬁed analyses
+we found evidence suggesting that the increases in the relativeabundance of opportunistic pathogens in PD gut are modulated
+by host genotype. Statistical interacti on tests provide a means to investigate if the
+associati on of one factor with the trait is in ﬂuenced by a second
+factor. Here, we tested if the associati on of three opportunistic
+pathogens with PD (organisms with higher relative abundance in
+PD cases than similarly aged controls) is dependent on geneticvariations in or around SNCA . Interacti on studies require much
+larger sample sizes and power than associati on studies; the
+Pvalues for interacti on seldom achieve signi ﬁcance, and when
+they do, they are far less signi ﬁcant than the Pvalues for a
+similarly sized one-factor associati on study. To that end, a major
+limitati on of this study was the sample size. The raw Pvalues from
+interacti on tests were signi ﬁcant but did not pass multiple testing
+correcti on. While the test of interacti on in itself is not a powerfulstatistical means to detect modi ﬁers, it is an unbiased screen to
+narrow a large regi on down to a few potential candidates that can
+be further interrogated individually in strati ﬁed analysis. We
+nominate rs356229_T/C and rs10029694_G/C as potential modi-ﬁers for the associati on of Coynebacterium_1 and Porphyromonas
+with PD based on the following evidence: (a) strati ﬁed analysis, on
+two datasets, showed similar and statistically signi ﬁcant differences in taxa abundance by genotype, (b) the SNPs are eQTL
+affecting SNCA expressi on, and (c) both SNPs have been shown in
+GWAS to be independently associated with PD. The evidence forinteracti on did not arise from and is independent of the directassociati on of the SNPs with PD. This can be seen in Table 1, where
+the test is between taxa and PD; SNP is not in the test, it is only
+used to divide the samples by genotype, which showed varyingassociati on between the tax on and PD as a functi on of genotypes in both datasets. In fact, the present dataset had marginal
+evidence for direct associati on of PD with rs356229_T/C (OR =1.3,
+P=0.04), and was not signi ﬁcant for rs10029694_G/C (OR =1.1,
+P=0.6). The evidence for direct associations with PD come from
+the 2014 GWAS meta-analyses which detected associati on of
+rs356229_T/C with PD at OR =1.3, P=3E−42 with N> 100,000
+cases and controls
+23, and the 2019 GWAS met-analysis which
+detected associati on of rs10029694_G/C with PD at OR =1.1 and
+P=2E−14 with N> 1.4 milli on cases and controls3. Unfortunately,
+collecting large datasets with microbiome and genotype data ischallenging. Currently, the largest PD datasets that have bothgenotype and microbiome data are the two datasets used here,
+one has 199 PD and 117 controls and the other 312 PD and 174
+controls. A major challenge is to secure well-coordinated studieswith large sample sizes that can be pooled or meta-analyzed.Unlike genetic studies which can be combined thanks to the
+stability of DNA, combining microbiome studies is challenging due
+to the effects of collecti on and storage parameters on outcomes.Standardizati on of methods can alleviate some of the cross-study
+variations. It is also more dif ﬁcult to collect stool samples than
+blood or even saliva. People are averse to donating stool samples;30% of our research participants who donated blood refused todonate stool. Microbiome researchers are cognizant of the need to
+jo in resources, create standardized protocols, and coordinate data
+collecti on across laboratories. With in a few years, we will be able to amass the sample sizes needed to address the interacti on ofgenes, environment, and microbiome on a comprehensive scale. Here, limited by sample size, we chose to explore one PDassociated locus ( SNCA ) and three PD-associated opportunistic
+pathogens, hoping that the resulting data will help formulate
+testable hypotheses. Our rationale for choosing SNCA and opportunistic pathogen as
+our candidate gene and candidate taxa stemmed from thecollective literature. SNCA is a key player in PD. Alpha-synucle in
+aggregates are a pathologic hallmark of PD. Mutations in SNCA
+cause autosomal dominant PD and variants that affect SNCA gene
+expressi on are the most signi ﬁcant genetic risk factors for
+idiopathic PD
+23,32. While the functions of alpha-synucle in are yet
+to be fully understood, it has been shown to play a key role in
+activating the immune system, acting as antigen presented by PDassociated major histocompatibility molecules and recognized byT cells which in ﬁltrate the bra in
+33–35.SNCA expressi on has also
+been shown to be critical for inducing immune response against
+infections unrelated to PD27,28. Alpha-synucle in aggregates, which
+have historically been considered as a marker of PD pathology inthe bra in, can actually form in the enteric neurons
+19and in animal
+models have been shown to propagate from the gut to the brain22
+possibly via the vagus nerve36,37. The trigger that induces alphasynucle in pathology in the gut is unknown. Braak hypothesizedthe trigger is a pathogen
+17,18. Our choice of opportunistic
+pathogens as the candidate taxa for interacti on testing was
+driven by our recent ﬁnding of an overabundance of opportunistic
+pathogens in PD gut and Braak ’s hypothesis. Moreover, a study
+conducted in mice has corroborated that intestinal infecti on
+triggers dopaminergic cell loss and motor impairment in a Pink1
+knockout model of PD38. Whether the opportunistic pathogens
+found in human PD microbiome are triggers of PD is beinginvestigated. In the meantime, we thought that if these
+opportunistic pathogens are involved in PD pathogenesis, there
+is likely a connecti on to SNCA genotype worth exploring. Interestingly, three different SNCA -linked genetic variants
+emerged as potential modi ﬁers for the associati on of the three
+opportunistic pathogens with PD. They are independent of eachother with no LD among them. All three interacting variants areeQTLs for SNCA and lncRNAs that affect the expressi on of SNCA .
+lncRNA are emerging as important regulators of gene expressi on
+39. Aberrant expressi on of lncRNA has been widely reported in
+PD, often in relati on to the expressi on and aggregati on ofSNCA
+40,41. More speci ﬁc to the present ﬁndings, the lncRNA ’s near
+SNCA , including SNCA-AS1 identi ﬁed here, were shown to be
+under-expressed while SNCA mRNA was over-expressed in
+substantia nigra of autopsied PD brains compared to controls30. Another lncRNA identi ﬁed here, RP11-115D19.1 , was shown to
+repress SNCA expressi on in SH-SY5Y human neuroblastoma cell
+lines29. This suggests a link between SNCA expressi on and the
+presence of opportunistic pathogens, and that regulati on of this
+link may involve different regulatory elements depending on the
+pathogen. lncRNA is expressed in a cell-speci ﬁc manner42. It is not
+known which cells in the gut are responsible for the expressi on and corrupti on of alpha-synucle in in to pathologic species. If the
+opportunistic pathogens induce SNCA expressi on or corrupti on,
+they may do so by signaling different cell types, hence theinvolvement of different regulatory elements. Prevotella and
+Porphyromonas are commensal to gastrointestinal and urinary
+track, Corynebacterium is comm on in sk in microbiome. All three
+can be found at low abundance in the gut. All three have beenimplicated in causing infections in nearly every type of tissue
+(reviewed by Wallen et al.
+11). These data provide new leads and hypotheses that with followup in experimental models may yield a better understanding ofdisease pathogenesis. These data alone cannot resolve cause and
+effect. We cannot tell if the SNCA genotype leads to altered
+colonizati on of the gut, which in turn leads to PD, or is it the otherway around, SNCA genotype causes PD, which leads to gut
+dysfuncti on and accumulati on of pathogens. Or, maybe the
+pathogen induces alpha-synucle in expressi on which elicits
+immune response to infecti on as seen in other infectionsunrelated to PD, but in individuals with certa in regulatory
+genotypes at SNCA , the alpha-synucle in expressi on goes in to
+overdrive and PD is a downstream consequence. An alternativehypothesis for the interacti on of SNCA eQTL and an opportunisticZ.D. Wallen et al.
+7
+Published in partnership with the Parkins on ’s Foundati on npj Parkins on’s Disease (2021) 74
+pathogen is that eQTL controls alpha-synucle in concentrati on in
+the cell, bacteria triggers misfolding and aggregati on of alphasynucle in, and since misfolding and aggregati on is directly
+dependent on the concentrati on of alpha-synucle in in the cell43,
+individuals with certa in SNCA eQTL genotypes are at higher risk of
+developing PD pathology from gut-derived insults. One can
+further speculate that these bacteria might promote alphasynucle in misfolding and aggregati on by invading the host cells(all three can invade host cells) or via producing toxic or
+pro in ﬂammatory substances. Prevotella and Porphyromonas produce lipopolysaccharides, gut-derived pro in ﬂammatory endotoxins that when administered to mice, cause intestinal permeability
+and progressive increase in alpha-synucle in expressi on in the gut,
+and neuro in ﬂammati on and nigral neurodegenerati on in the
+bra in
+44,45. Further studies in humans conducted over time and in
+experimental models will be needed to tease out the underlying
+biology of these interactions. In conclusi on, this study was exploratory and hypothesis
+generating. With in this cautionary framework, this study suggests
+that genetic susceptibility to disease and the dysbiosis in the gut
+microbiome are not operating independently. Rather, it suggeststhat alterations in gut microbiome should be integrated in the
+gene –environment interacti on paradigm, which has long been
+suspected to be the cause of idiopathic disease but is yet toproduce a causative combinati on. The results also put forth thehypothesis that the PD-associated genetic variants may confer
+susceptibility via interacti on with microbiome; opening a new area
+to search for the incomplete penetrance of PD susceptibility genes.In additi on, while it is yet to be seen if the opportunistic pathogens
+are part of the cause or consequence of disease (experiments are
+underway), the ﬁnding that their abundance correlated with PDassociated genotypes adds credence to the hypotheses that their
+presence signi ﬁes a role in disease pathogenesis, possibly as
+the triggers that Braak originally proposed. With the identity of thecandidate microorganisms in h and, these hypotheses can betested in model systems. Thus, the signi ﬁcance of this work lies not
+on achieving conclusive discoveries, rather on generating novel
+hypotheses with tangible leads that can be put to testexperimentally. METHODS
+Subjects
+The study was approved by the institutional review boards at all
+participating institutions, namely New York State Department of Health,University of Alabama at Birmingham, VA Puget Sound Health CareSystem, Emory University, and Albany Medical Center. All subjectsprovided written informed consent for their participati on. This study
+included two datasets each composed of persons with PD (case) and
+neurologically healthy individuals (control). Subject enrollment and datacollecti on for both datasets were conducted by the NeuroGeneticsResearch Consortium (NGRC) team using uniform protocols. The twodatasets used here were the same datasets used by Wallen et al forcharacterizing the microbiome
+11; except here we have generated and
+added genetic data, and subjects without genotype were excluded(Supplementary Table 1). Methods of subject selecti on and data collecti on
+have been described in detail before
+11. Brie ﬂy, PD was diagnosed by
+NGRC-af ﬁliated movement disorder specialists46. Controls were selfreported free of neurological disease. Metadata were collected on over40 variables including age, sex, race, geography, diet, medicati on, health,gastrointestinal issues, weight ﬂuctuati on, and body mass index. We
+enrolled 212 persons with PD and 136 controls in 2014 (dataset 1)
+47, and
+323 PD and 184 controls during 2015 –2017 (dataset 2)11. Subsequently, we
+excluded 11 PD and 4 control samples for failing 16S sequencing, 2 PD for
+unreliable metadata, and 15 controls for lacking genotypes from dataset 1;
+and 11 PD and 10 controls were excluded from dataset 2 for lackinggenotype data. The sample size used in current analyses was 199 PD and117 controls in dataset 1, and 312 PD and 174 controls in dataset 2(Supplementary Table 1).Microbiome data
+*METHODS** for collecti on, processing, and analysis of microbiome data have
+been reported in detail11, and raw sequences are publicly available at NCBI
+SRA BioProject ID PRJNA601994. Each subject provided a single stoolsample at a single time point, and each sample was measured once. Brie ﬂy,
+for both datasets uniformly, DNA/RNA-free sterile cott on swabs were used
+to collect stool, DNA was extracted using MoBio extracti on kits, and 16S
+rRNA gene hypervariable regi on 4 was sequenced using the same primers,but in two laboratories, resulting in 10x greater sequencing depth indataset 2 than dataset 1. Sequences were demultiplexed using QIIME2(core distributi on 2018.6)
+48for dataset 1 and BCL2FASTQ (Illumina, San
+Diego, CA) for dataset 2. Bioinformatics processing of sequences was
+performed separately for each dataset, but using an identical pipeline (seeWallen et al.
+11for step-by-step protocol). Unique amplic on sequence
+variants (ASVs) were identi ﬁed using DADA2 v 1.849and given taxonomic
+assignment using DADA2 and SILVA (v 132) reference database. Analyses
+were performed at genus/subgenus/clade level (here, referred to as taxa). Taxa that were associated with PD were then investigated at species level.This was important because not all species of Corynebacterium_1 ,
+Porphyromonas , and Prevotella are opportunistic pathogens. Species that
+made up each tax on were identi ﬁed by SILVA when an ASV matched a
+species at 100% homology. To augment SILVA, we blasted ASVs that made
+upCorynebacterium_1 ,Porphyromonas , and Prevotella against the NCBI 16S
+rRNA database for matches that were >99 –100% identical with high
+statistical c on ﬁdence. Deﬁning SNCA regi on
+Since the expressi on of SNCA has been implicated in PD and the most
+signiﬁcant genetic markers of PD map outside SNCA and are eQTL for
+SNCA , we set out to explore the entire regi on that includes known ciseQTLs for SNCA . We used GTEx (V8 release) database and searched for
+eQTLs for SNCA (https://gtexportal.org/home/gene/SNCA ). The search
+returned 1,749 entries which included 601 unique eQTLs. They span from
+ch4:90.6 Mb at 5 ′upstream SNCA to ch4:88.9 Mb at 3 ′downstream SNCA
+(GRCh38/hg38). We had genotypes for 2,627 SNPs in this regi on (excludingSNPs with MAF < 0.1 and imputati on quality score <0.8), and among them,we had captured 413 of the 601 eQTLs for SNCA . Interacti on test was
+conducted for all 2,627 SNPs and the SNP with the highest interacti on
+Pvalue was chosen for genotype-strati ﬁed analysis. Genotype data
+Genotype data for the SNCA regi on were extracted from GWAS data. Since
+only some of the GWAS data have been published and most were
+generated recently and unpublished, we will provide the methods indetail. Dataset 1 is composed of a subset of the NGRC subjects who weregenotyped in 2009 using Illumina HumanOmni1-Quad array (GWASpublished in 2010)
+35and were subsequently enrolled for microbiome
+study, and additional NGRC samples that were collected for microbiome
+studies in 2014 who were genotyped in 2018 using Illumina In ﬁnium MultiEthnic array (unpublished data). Dataset 2 was enrolled in to NGRC in2015 –2017 and genotyped in 2020 using In ﬁnium Global Diversity Array
+(unpublished data). Genotyping and quality control (QC) of SNP genotypesare described below. Unless otherwise speci ﬁed, QC was performed using
+PLINK 1.9 (v1.90b6.16)
+50. Approximately 70% of subjects in dataset 1 ( N=244) were genotyped in
+2009 using the HumanOmni1-Quad_v1-0_B BeadChip for a GWAS of PD35,
+resulting in genotypes for 1,012,895 SNPs. Subjects were also genotypedusing the Illumina Immunochip resulting in genotypes for 202,798 SNPs.QC of genotype data had been previously performed using PLINK v1.0735,
+therefore, this process was redone for current study using an updated
+versi on of PLINK v1.9. The mean n on-Y chromosome call rate for samples
+in both arrays was 99.9%. Calculati on of identity-by-descent in PLINK usingHumanOmni genotypes revealed no cryptic relatedness between samples(PI_HAT >0.15). A subset of SNP mappings were in NCBI36/hg18 build, andwere converted to GRCh37/hg19 using the liftOver executable and
+hg18ToHg19.over.cha in.gz cha in ﬁle from UCSC genome browser (downloaded from https://hgdownload.soe.ucsc.edu/downloads.html ). SNP ﬁltering for both HumanOmni and Immunochip genotypes included removal ofSNPs with call rate <99%, Hardy-Weinberg equilibrium (HWE) Pvalue < 1E
+−6, MAF <0.01, and MAF difference between sexes >0.15. HumanOmni
+and Immunochip data were then merged, and SNPs with signi ﬁcant
+differences in PD patient and control missing rates ( P<1 E−5) and
+duplicate SNPs were removed. To remove duplicate SNPs, we ﬁrst checkedZ.D. Wallen et al.
+8
+npj Parkins on’s Disease (2021) 74 Published in partnership with the Parkins on ’s Foundati on
+the genotype concordance between duplicated SNPs. If duplicate SNPs
+were concordant, we took the SNP with the lowest missing rate, or the ﬁrst
+listed SNP if missing rates were the same. If duplicate SNPs were
+discordant, we removed both SNPs as we do not know which SNP iscorrect. After QC, the remaining number of genotyped SNPs was 910,083
+with a mean call rate of 99.8%. Approximately 30% of subjects in dataset 1 ( N=89) were enrolled after
+the 2010 PD GWAS. These samples were genotyped in 2018 using the
+Inﬁnium Multi-Ethnic EUR/EAS/SAS-8 array. Raw genotyping intensity ﬁles
+were uploaded to GenomeStudio v 2.0.4 where genotype clusterdeﬁnitions and calls were determined for each SNP using intensity data
+from all samples. The GenCall (genotype quality score) threshold for calling
+SNP genotypes was set at 0.15, and SNPs that resulted in a genotypecluster separati on <0.2 were zeroed out for their genotype. Genotypes for
+1,649,668 SNPs were then exported from GenomeStudio using the PLINK
+plug in v 2.1.4, and converted to PLINK binary ﬁles for further QC. The mean
+n on-Y chromosome call rate for samples was 99.8%. Calculati on of identityby-descent revealed no cryptic relatedness among samples (PI_HAT <0.15).A subset of SNP mappings were in GRCh38/hg38 build, and were
+converted to GRCh37/hg19 using the liftOver executable and hg38ToHg19.
+over.cha in.gz cha in ﬁle. The same SNP ﬁltering criteria were implemented
+here as described above for the ﬁrst group in dataset 1: call rate <99%,
+HWE Pvalue < 1E −6, MAF <0.01, MAF difference between sexes >0.15,
+signiﬁcant differences in PD patient and control missing rates ( P<1 E−5),
+and removal of duplicate SNPs. After QC, the remaining number of
+genotyped SNPs was 749,362 with a mean call rate of 100%. All subjects in dataset 2 ( N=486) were genotyped at once in 2020 using
+the In ﬁnium Global Diversity Array. Genotype clusters were de ﬁned using
+GenomeStudio v 2011.1 and 99% of the genotyped samples. Genotypes
+were not called for SNPs with GenCall score <0.15, and failure criteria forautosomal and X chromosome SNPs included the following: call rate <85%,
+MAF≤1% and call rate <95%, heterozygote rate ≥80%, cluster separati on
+<0.2, any positive control replicate errors, absolute difference in call ratebetween genders >10% (autosomal only), absolute difference in heterozygote rate between genders >30% (autosomal only), and male heterozygote rate greater than 1% (X only). All Y chromosome, XY pseudo-autosomal regi on (PAR), and mitochondrial SNPs were manually reviewed. Genotypes for 1,827,062 SNPs were released in the form of PLINK binary
+ﬁles. The mean n on-Y chromosome call rate for samples was 99.2%. Calculati on of identity-by-descent showed two subjects were genetically
+related as a parent and offspring (PI_HAT =0.5), which we were already
+aware of. The same SNP ﬁltering criteria was implemented here as it was
+for dataset 1: call rate <99%, HWE Pvalue < 1E −6, MAF <0.01, MAF
+difference between sexes >0.15, signi ﬁcant differences in PD patient and
+control missing rates ( P<1 E−5), and removal of duplicate SNPs. After QC,
+the remaining number of SNPs for dataset 2 was 783,263 with a mean call
+rate of 99.9%. Principal component analysis (PCA)
+We performed PCA for each genotyping array using 1000 Genomes Phase
+3 reference genotypes. Study genotypes were ﬁrst merged with 1000
+Genomes Phase 3 genotypes (previously ﬁltered for n on-triallelic SNPs and
+SNPs with MAF >5%) using GenotypeHarmonizer v 1.4.2351and PLINK. Merged genotypes were then LD-pruned as previously described35,
+resulting in a mean LD-pruned subset of ~148,000 SNPs. Principal
+components were calculated using pruned SNPs and the top two PCs
+were plotted using ggplot2 (Supplementary Fig. 1). Imputati on
+To increase SNP density, we imputed genotypes using Minimac452on
+Trans-Omics for Precisi on Medicine (TOPMed) Imputati on Server
+(https://imputati on.biodatacatalyst.nhlbi.nih.gov )53. To be compatible with
+TOPMed, we converted SNP coordinates to GRCh38/hg38 using the
+liftOver executable and hg19ToHg38.over.cha in.gz cha in ﬁle. SNP mappings were then checked and corrected for use with TOPMed reference
+panels using the utility scripts HRC-1000G-check-bim.pl (v4.3.0) and
+CreateTOPMed.pl (downloaded from https://www.well.ox.ac.uk/~wrayner/
+tools/ ), and a TOPMed reference ﬁle ALL.TOPMed_freeze5_hg38_dbSNP.
+vcf.gz (downloaded from https://bravo.sph.umich.edu/freeze5/hg38/
+download ). Running of these utility scripts resulted in a series of PLINK
+commands to correct genotypes ﬁles for concordance with TOPMed by
+excluding SNPs that did not have a match in TOPMed, mitochondrial SNPs,
+palindromic SNPs with frequency >0.4, SNPs with n on-matching alleles toTOPMed, indels, and duplicates. Once running of PLINK commands was
+complete, genotype ﬁles were converted to variant call format (VCF) and
+submitted to the TOPMed Imputati on Server using the following
+parameters: reference panel TOPMed versi on r22020, array buildGRCh38/hg38, r
+2ﬁlter threshold 0.3 (although we excluded from downstream analyses SNPs with r2<0.8), Eagle v2.4 for phasing, skip QC
+frequency check, and run in QC & imputati on mode. VCF ﬁles with
+genotypes and imputed dosage data were then outputted by theimputati on server and used in statistical analyses. Directly genotyped
+and imputed genotypes from HumanOmni1-Quad_v1-0_B BeadChip and
+Inﬁnium Multi-Ethnic EUR/EAS/SAS-8 Kit arrays were merged to create
+dataset 1. To merge genotypes, one duplicate subject was ﬁrst removed
+from the In ﬁnium Multi-Ethnic array VCF ﬁles. Then, per chromosome VCF
+ﬁles were merged by ﬁrst indexing the ﬁles using tabix, then merging the
+ﬁles using bcftools ’merge functi on (tabix and bcftools v 1.10.2). The
+genome-wide data included 20,263,129 SNPs (1,282,026 genotyped and
+18,981,103 imputed) for dataset 1 and 21,389,007 SNPs (719,329
+genotyped and 20,669,678 imputed) for dataset 2. For the present study, the SNCA regi on was de ﬁned as ch4:88.9Mb90.6 Mb (as described above). SNPs with in SNCA regi on with MAF<0.1 were
+excluded as there would be too few homozygotes for strati ﬁed analysis. Imputed SNPs with imputati on quality score r
+2<0.8 were also excluded. Analysis included 2,627 SNPs that were directly genotyped or imputed inboth datasets. Statistical analysis overview
+For all analyses, raw taxa abundances were transformed using the centeredlog-ratio (clr) transformati on before including in tests. The clr transforma-ti on was performed using Eq. ( 1)i nR :
+clr X
+taxaðÞ ¼ log X taxaðÞ /C0 mean log X1;X2¼Xn ðÞðÞ ½/C138 (1)
+where Xtaxais the raw abundance of either Corynebacterium_1 ,Porphyromonas ,o r Prevotella in a single sample with a pseudocount of 1 added,
+and X1,X2…Xnare the raw abundances of every tax on detected in the same
+sample with a pseudocount of 1 added. Throughout, tests were conducted in two datasets separately, and
+results were meta-analyzed using ﬁxed- and random-effect models, and
+tested for heterogeneity. If heterogeneity was detected across two
+datasets (Cochran ’sQ P< 0.1), random-effect meta-analysis results were
+reported. If no heterogeneity was detected (Cochran ’sQ P≥0.1), ﬁxedeffect results were reported. Pvalues were all two-tailed. Screening for interacti on
+We tested interacti on to identify candidate SNPs that may modify the
+associati on of Corynebacterium_1 ,Porphyromonas ,o r Prevotella with PD. For each dataset separately, linear regressi on was performed using PLINK 2
+(v2.3 alpha) --glm functi on to test the interacti on between case/controlstatus and SNP on the abundance of each tax on. Equati on ( 2) shows the
+model that was speci ﬁed for the analyses:
+Tax on /C24SNP x case =control ðÞ þ SNPþcase =control þsexþage ½/C138 (2)
+where tax on is the clr-transformed abundance of Corynebacterium_1 ,
+Porphyromonas ,o r Prevotella , and SNP is genotype de ﬁned as dosages of
+the minor allele ranging from 0 to 2 in the additive model. The interactiontest was adjusted for sex, age, and ma in effects of case/control status andSNP. Interacti on βand standard errors generated for each tax on were then
+used as input for meta-analysis in METASOFT v2.0.154. Summary statistics
+are in Supplementary Tables 2 –4. For each tax on, the SNP that reached the
+highest statistical signi ﬁcance in meta-analysis was tagged as candidate
+interacting SNP. Linkage disequilibrium
+To visualize the results across the SNCA regi on, results from meta-analyses
+were uploaded to LocusZoom55. LD between SNPs was calculated in
+LocusZoom based on the “EUR ”LD populati on. The resulting plots show
+the locati on of the SNPs tested in the regi on and their LD with candidateinteracting SNP (Fig. 1a–c). To determine if the three candidate interacting SNPs were correlated,
+possibly tagging the same variant, or independent, pairwise LD estimates
+were calculated using the LDpair tool with 1000 Genome phase 3
+European data from LDlink v4.156.Z.D. Wallen et al.
+9
+Published in partnership with the Parkins on ’s Foundati on npj Parkins on’s Disease (2021) 74
+Associati on of taxa with PD as a functi on of genotype
+Subjects were grouped by their genotype at the interacting SNP. We used
+the best guessed genotype for the imputed SNPs and directly genotyped
+SNPs. Associati on of each tax on with PD (case/control status) was tested
+with in each genotype, while adjusting for age and sex, using linearregressi on via the R functi on glm from the stats v 3.5.0 package. Oddsratios (OR) and corresponding Pvalues were calculated using linear
+regressi on. Each dataset was analyzed separately. Meta-analysis wasperformed using the metagen functi on of the meta R package v4.9.7,
+specifying the summary measure to be “OR”. Results are shown in Table 1. Boxplots were created using ggplot2 v 3.1.0 (Fig. 2). Of the two variants of
+each SNP, the one that was associated with enhanced differentialabundance in PD vs. controls was tagged as the effect allele. Associati on of interacting SNP with PD
+To test whether the interacting SNP had a ma in effect on PD risk, we usedFirth ’s penalized logistic regressi on (logistf R package v 1.23) testing SNP
+genotype (dosages of the effect allele ranging from 0 to 2) in an additivemodel against case-control status adjusting for age and sex. OR, SE andPvalues were calculated. Results were meta-analyzed using a ﬁxed-effects
+model as implemented in the metagen functi on, of the meta R packagev4.9.7, specifying the summary measure to be “OR”. Functional analysis in silico
+While we had de ﬁned the S NCA regi on such that it encompassed known
+eQTLs, only 413 of 2,676 SNPs tested were eQTL. Thus, if left to chance, theodds that a candidate SNP would be an eQTL was ~15%. We used UCSCGenome Browser (hg38 build) to map the candidate SNPs and visually
+inspect if they were in a regulatory sequence. To determine, for each SNP,
+if they were found in genome-wide studies to be signi ﬁcantly associated
+with gene expressi on, we used two eQTL databases, GTEx ( https://
+gtexportal.org ) and eQTLGen ( https://www.eqtlgen.org ). Reporting summary
+Further informati on on research design is available in the Nature Research
+Reporting Summary linked to this article. DATA AVAILABILITY
+All data that are necessary to generate, verify and extend the research in the article
+are publicly available. Individual-level raw 16S sequences and basic metadata arepublicly available at NCBI Sequence Read Archive (SRA) BioProject ID PRJNA601994 . Summary statistics of interacti on of 2,627 SNPs in SNCA regi on with PD on clrtransformed abundances of taxa are provided in Supplementary Table 2 for
+Coryenbacterium_1 , Supplementary Table 3 for Porphyromonas , and Supplementary
+Table 4 for Prevotella . Individual-level SNP (2,627 SNPs) and phenotype data (sex, age,
+case/control) that were used in this paper (the SNCA regi on) are provided in
+Supplementary Table 5. The full genome-wide genotypes and phenotype (not used in this article) will be available on dbGaP (accessi on code phs000196) one year from
+publicati on of this article to allow authors time to analyze the data. CODE AVAILABILITY
+No custom codes were used. All software and packages, their versions, relevant
+speci ﬁcati on and parameters are stated in the Methods secti on. Received: 3 February 2021; Accepted: 23 July 2021;
+REFERENCES
+1. Collaborators, G. B. D. Ps. D. Global, regional, and national burden of Parkins on ’s
+disease, 1990 –2016: a systematic analysis for the Global Burden of Disease Study
+2016. Lancet Neurol. 17, 939 –953 (2018).
+2. Chang, D. et al. A meta-analysis of genome-wide associati on studies identi ﬁes 17
+new Parkins on ’s disease risk loci. Nat. Genet. https://doi.org/10.1038/ng.3955
+(2017).
+3. Nalls, M. A. et al. Identi ﬁcati on of novel risk loci, causal insights, and heritable risk
+for Parkins on ’s disease: a meta-analysis of genome-wide associati on studies. Lancet Neurol. 18, 1091 –1102 (2019).4. Tanner, C. M. Advances in environmental epidemiology. Mov. Disord. 25(Suppl 1),
+S58 –62 (2010).
+5. Hamza, T. H. et al. Genome-wide gene-environment study identi ﬁes glutamate
+receptor gene GRIN2A as a Parkins on ’s disease modi ﬁer gene via interacti on with
+coffee. PLoS Genet. 7, e1002237 (2011).
+6. Cann on, J. R. & Greenamyre, J. T. Gene-environment interactions in Parkins on ’s
+disease: speci ﬁc evidence in humans and mammalian models. Neurobiol. Dis. 57,
+38–46 (2013).
+7. Hill-Burns, E. M. et al. A genetic basis for the variable effect of smoking/nicotine
+on Parkins on ’s disease. Pharmacogenomics J. 13, 530 –537 (2013).
+8. Biernacka, J. M. et al. Genome-wide gene-environment interacti on analysis of
+pesticide exposure and risk of Parkins on ’s disease. Parkinsonism Relat. Disord. 32,
+25–30 (2016).
+9. Travagli, R. A., Browning, K. N. & Camilleri, M. Parkins on disease and the gut: new
+insights in to pathogenesis and clinical relevance. Nat. Rev. Gastroenterol. Hepatol.
+17, 673 –685 (2020).
+10. Horsager, J. et al. Bra in- ﬁrst versus body- ﬁrst Parkins on ’s disease: a multimodal
+imaging case-control study. Bra in 143, 3077 –3088 (2020).
+11. Wallen, Z. D. et al. Characterizing dysbiosis of gut microbiome in PD: evidence for
+overabundance of opportunistic pathogens. NPJ Parkinsons Dis. 6, 11 (2020).
+12. Schmidt, T. S. B., Raes, J. & Bork, P. The human gut microbiome: from associati on
+to modulati on. Cell172, 1198 –1215 (2018).
+13. Morais, L. H., Schreiber, H. L. & Mazmanian, S. K. The gut microbiota-bra in axis in
+behaviour and bra in disorders. Nat. Rev. Microbiol 19, 241 –255 (2020).
+14. Fan, Y. & Pedersen, O. Gut microbiota in human metabolic health and disease. Nat. Rev. Microbiol 19,55 –71 (2021).
+15. Gerhardt, S. & Mohajeri, M. H. Changes of colonic bacterial compositi on in Parkins on ’s disease and other neurodegenerative diseases. Nutrients 10,https://doi.
+org/10.3390/nu10060708 (2018).
+16. Boertien, J. M., Pereira, P. A. B., Aho, V. T. E. & Scheperjans, F. Increasing comparability and utility of gut microbiome studies in Parkins on ’s disease: a systematic review. J. Parkinsons Dis. 9, S297 –S312 (2019).
+17. Braak, H. et al. Staging of bra in pathology related to sporadic Parkins on ’s disease. Neurobiol. Aging 24, 197 –211 (2003).
+18. Braak, H., Rub, U., Gai, W. P. & Del Tredici, K. Idiopathic Parkins on ’s disease:
+possible routes by which vulnerable neuronal types may be subject to neuroinvasi on by an unknown pathogen. J. Neural Transm. (Vienna) 110, 517 –536
+(2003).
+19. Shann on, K. M. et al. Alpha-synucle in in colonic submucosa in early untreated
+Parkins on ’s disease. Mov. Disord. 27, 709 –715 (2012).
+20. Breen, D. P., Halliday, G. M. & Lang, A. E. Gut-bra in axis and the spread of alphasynucle in pathology: Vagal highway or dead end? Mov. Disord. 34, 307 –316
+(2019).
+21. Knudsen, K. et al. In-vivo staging of pathology in REM sleep behaviour disorder: a
+multimodality imaging case-control study. Lancet Neurol. 17, 618 –628 (2018).
+22. Kim, S. et al. Transneuronal propagat i on of pathologic alpha-synucle in from
+the gut to the bra in models Parkins on ’sd i s e a s e . Neur on 103, 627 –641 e627
+(2019).
+23. Nalls, M. A. et al. Large-scale meta-analysis of genome-wide associati on data
+identi ﬁes six new risk loci for Parkins on ’s disease. Nat. Genet. 46, 989 –993 (2014).
+24. Mata, I. F. et al. SNCA variant associated with Parkins on disease and plasma
+alpha-synucle in level. Arch. Neurol. 67, 1350 –1356 (2010).
+25. Emelyanov, A. et al. SNCA variants and alpha-synucle in level in CD45 +blood cells
+in Parkins on ’s disease. J. Neurol. Sci. 395, 135 –140 (2018).
+26. Consortium, G. Human genomics. The genotype-tissue expressi on (GTEx) pilot
+analysis: multitissue gene regulati on in humans. Science 348, 648 –660 (2015).
+27. Tomlins on, J. J. et al. Holocranohistochemistry enables the visualizati on of alphasynucle in expressi on in the murine olfactory system and discovery of its systemicanti-microbial effects. J. Neural Transm. (Vienna) 124, 721 –738 (2017).
+28. Stolzenberg, E. et al. A role for neuronal alpha-synucle in in gastrointestinal
+immunity. J. Innate Immun. https://doi.org/10.1159/000477990 (2017).
+29. Mizuta, I. et al. YY1 binds to alpha-synucle in 3 ′-ﬂanking regi on SNP and stimulates antisense noncoding RNA expressi on. J. Hum. Genet. 58, 711 –719 (2013).
+30. Elkouris, M. et al. Long n on-coding RNAs associated with neurodegenerationlinked genes are reduced in Parkins on ’s disease patients. Front Cell Neurosci. 13,
+58 (2019).
+31. Villegas, V. E. & Zaphiropoulos, P. G. Neighboring gene regulati on by antisense
+long n on-coding RNAs. Int J. Mol. Sci. 16, 3251 –3266 (2015).
+32. Chartier-Harl in, M. C. et al. Alpha-synucle in locus duplicati on as a cause of familial
+Parkins on ’s disease. Lancet 364, 1167 –1169 (2004).
+33. Sulzer, D. et al. T cells from patients with Parkins on ’s disease recognize alphasynucle in peptides. Nature 546, 656 –661 (2017).
+34. Schonhoff, A. M., Williams, G. P., Wallen, Z. D., Standaert, D. G. & Harms, A. S. Innate and adaptive immune responses in Parkins on ’s disease. Prog. Bra in Res.
+252, 169 –216 (2020).Z.D. Wallen et al.
+10
+npj Parkins on’s Disease (2021) 74 Published in partnership with the Parkins on ’s Foundati on
+35. Hamza, T. H. et al. Comm on genetic variati on in the HLA regi on is associated with
+late-onset sporadic Parkins on ’s disease. Nat. Genet. 42, 781 –785 (2010).
+36. Svenss on, E. et al. Vagotomy and subsequent risk of Parkins on ’s disease. Ann. Neurol. 78, 522 –529 (2015).
+37. Liu, B. et al. Vagotomy and Parkins on disease: a Swedish register-based matchedcohort study. Neurology 88, 1996 –2002 (2017).
+38. Matheoud, D. et al. Intestinal infecti on triggers Parkins on ’s disease-like symptoms
+in Pink1( −/−) mice. Nature 571, 565 –569 (2019).
+39. Statello, L., Guo, C. J., Chen, L. L. & Huarte, M. Gene regulati on by long noncoding RNAs and its biological functions. Nat. Rev. Mol. Cell Biol. 22,96 –118
+(2021).
+40. Lyu, Y., Bai, L. & Qin, C. Long noncoding RNAs in neurodevelopment and Parkins on ’s disease. Anim. Model Exp. Med 2, 239 –251 (2019).
+41. Chen, Y. et al. LncRNA SNHG1 promotes alpha-synucle in aggregati on and toxicity
+by targeting miR-15b-5p to activate SIAH1 in human neuroblastoma SH-SY5Ycells. Neurotoxicology 68, 212 –221 (2018).
+42. Djebali, S. et al. Landscape of transcripti on in human cells. Nature 489, 101 –108
+(2012).
+43. Luna, E. & Luk, K. C. Bent out of shape: alpha-Synucle in misfolding and the
+convergence of pathogenic pathways in Parkins on ’s disease. FEBS Lett. 589,
+3749 –3759 (2015).
+44. Kelly, L. P. et al. Progressi on of intestinal permeability changes and alphasynucle in expressi on in a mouse model of Parkins on ’s disease. Mov. Disord. 29,
+999 –1009 (2014).
+45. Qin, L. et al. Systemic LPS causes chronic neuro in ﬂammati on and progressive
+neurodegenerati on. Glia55, 453 –462 (2007).
+46. Gibb, W. R. & Lees, A. J. A comparis on of clinical and pathological features of
+young- and old-onset Parkins on ’
+s disease. Neurology 38, 1402 –1406 (1988).
+47. Hill-Burns, E. M. et al. Parkins on ’s disease and Parkins on ’s disease medications
+have distinct signatures of the gut microbiome. Mov. Disord. 32, 739 –749
+(2017).
+48. Bolyen, E. et al. Reproducible, interactive, scalable and extensible microbiome
+data science using QIIME 2. Nat. Biotechnol. 37, 852 –857 (2019).
+49. Callahan, B. J. et al. DADA2: High-resoluti on sample inference from Illumina
+amplic on data. Nat. Methods 13, 581 –583 (2016).
+50. Chang, C. C. et al. Second-generati on PLINK: rising to the challenge of larger and
+richer datasets. Gigascience 4, 7 (2015).
+51. Deelen, P. et al. Genotype harmonizer: automatic str and alignment and format
+conversi on for genotype data integrati on. BMC Res. Notes 7, 901 (2014).
+52. Das, S. et al. Next-generati on genotype imputati on service and methods. Nat. Genet 48, 1284 –1287 (2016).
+53. Taliun, D. et al. Sequencing of 53,831 diverse genomes from the NHLBI TOPMed
+Program. Nature 590, 290 –299 (2021).
+54. Han, B. & Esk in, E. Random-effects model aimed at discovering associations in
+meta-analysis of genome-wide associati on studies. Am. J. Hum. Genet. 88,
+586 –598 (2011).
+55. Pruim, R. J. et al. LocusZoom: regional visualizati on of genome-wide associati on
+scan results. Bioinformatics 26, 2336 –2337 (2010).
+56. Machiela, M. J. & Chanock, S. J. LDlink: a web-based applicati on for exploring
+populati on-speci ﬁc haplotype structure and linking correlated alleles of possible
+functional variants. Bioinformatics 31, 3555 –3557 (2015).ACKNOWLEDGEMENTS
+This work was supported by the US Army Medical Research Materiel Comm and
+endorsed by the US Army through the Parkins on ’s Research Program InvestigatorInitiated Research Award under Award number W81XWH1810508 (to H.P.), National
+Institute of Neurological Disorders and Stroke grant R01 NS036960 (to H.P.), NIH Udallgrants P50 NS062684 (to C.P.Z.) and P50 NS108675 (to D.G.S.), NIH Training Grant T32NS095775 (to Z.D.W.) and NIH T32 GM008361 Medical Scientist Training Program (toW.J.S). Opinions, interpretations, conclusions, and recommendations are those of theauthors and are not necessarily endorsed by the US Army or the NIH. AUTHOR CONTRIBUTIONS
+Concepti on: H.P., design: H.P., Z.D.W., S.A.F., E.M., C.P.Z., D.G.S., data acquisiti on: H.P.,S.A.F., E.M., C.P.Z., D.G.S., data analysis: H.P., Z.D.W., W.J.S., interpretati on: H.P., Z.D.W.,drafting the manuscript: Z.D.W., H.P. and revising it critically for important intellectualcontent (all authors). COMPETING INTERESTS
+The authors declare no competing interests. ADDITIONAL INFORMATION
+Supplementary informati on The online versi on contains supplementary material
+available at https://doi.org/10.1038/s41531-021-00218-2 . Correspondence and requests for materials should be addressed to H.P. Reprints and permissi on informati on is available at http://www.nature.com/
+reprints
+Publisher ’s note Springer Nature remains neutral with regard to jurisdictional claims
+in published maps and institutional af ﬁliations. Open Access This article is licensed under a Creative Commons
+Attributi on 4.0 International License, which permits use, sharing,
+adaptati on, distributi on and reproducti on in any medium or format, as long as you giveappropriate credit to the original author(s) and the source, provide a link to the CreativeCommons license, and indicate if changes were made. The images or other third party
+material in this article are included in the article ’s Creative Commons license, unless
+indicated otherwise in a credit line to the material. If material is not included in thearticle ’s Creative Commons license and your intended use is not permitted by statutory
+regulati on or exceeds the permitted use, you will need to obta in permissi on directlyfrom the copyright holder. To view a copy of this license, visit http://creativecommons.
+org/licenses/by/4.0/ .
+© The Author(s) 2021Z.D. Wallen et al.
+11
+Published in partnership with the Parkins on ’s Foundati on npj Parkins on’s Disease (2021) 74

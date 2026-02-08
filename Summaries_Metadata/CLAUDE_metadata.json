@@ -1,0 +1,13 @@
+{
+  "source_file": "CLAUDE.md",
+  "filename_info": "{\"original_filename\": \"CLAUDE.md\", \"file_type\": \"\", \"author\": \"\", \"ncbi_id\": \"\", \"data_type\": \"\", \"analysis_phase\": \"\"}",
+  "file_title": "# Microbiome Functional Analysis Project",
+  "content_summary": "# Microbiome Functional Analysis Project ## Strategic Vision: Functional-First Analysis Approach This project evolved from taxonomic feature analysis to **functional pathway-based analysis** for Parkinson's disease classification. The strategic shift prioritizes mechanistic understanding of gut-brain axis dysfunction over bacterial identity classification. ### Analysis Hierarchy Strategy 1. **Functional Analysis (Primary)**: Identify disrupted metabolic pathways and biochemical processes 2. **Taxonomic Mapping (Secondary)**: Understand which bacterial groups contribute to functional changes 3. **Combined Interpretation**: Present pathway disruptions with taxonomic context for therapeutic targeting",
+  "analysis_strategy": "Biomarker Discovery, Cross-study Validation, Performance Comparison",
+  "key_metrics": "",
+  "study_references": "Romano",
+  "processing_stage": "",
+  "data_type": "",
+  "study_reference": "",
+  "analysis_phase": ""
+}

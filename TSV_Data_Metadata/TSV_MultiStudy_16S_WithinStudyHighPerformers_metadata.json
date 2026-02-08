@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_WithinStudyHighPerformers.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_WithinStudyHighPerformers.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"WithinStudyHighPerformers\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Direction_Symbol, Mean_Effect_Size, Std_Effect_Size, Abs_Mean_Effect_Size, Impact_Score, Abs_Impact_Score, Direction, N_Studies, Weighted_Consistency, Simple_Consistency, Total_Samples, Mean_P_Value, Min_P_Value, Studies_List",
+  "row_names": "g__Ruthenibacterium, g__Alistipes, g__Parabacteroides, g__Agathobacter, g__Akkermansia, g__Anaerotruncus, g__Bifidobacterium, g__Clostridium_AQ, g__CAG-83, g__Alistipes_A",
+  "data_dimensions": "1293 rows x 15 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "Jo, Qian",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Impact Score, Effect Size, Weighted Consistency",
+  "study_reference": "MultiStudy"
+}

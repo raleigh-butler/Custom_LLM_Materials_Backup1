@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_SecondHalf_biomarker_metrics.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_SecondHalf_biomarker_metrics.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"SecondHalf_biomarker_metrics\"}",
+  "file_title": "",
+  "column_names": "biomarker, p_value, effect_size, direction, mean_pd, mean_hc, prevalence_pd, prevalence_hc, fold_change, impact_score",
+  "row_names": "g__Copromorpha, g__Ruthenibacterium, g__Bifidobacterium, g__Agathobacter, g__Limiplasma, g__Anaerofustis, g__Christensenella, g__Prevotella, g__Actinomyces, g__Fimivivens",
+  "data_dimensions": "370 rows x 10 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Impact Score, Effect Size, Biomarker Analysis",
+  "study_reference": "Romano"
+}

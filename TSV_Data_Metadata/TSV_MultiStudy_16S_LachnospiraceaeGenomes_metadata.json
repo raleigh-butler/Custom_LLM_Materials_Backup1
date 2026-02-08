@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_LachnospiraceaeGenomes.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_LachnospiraceaeGenomes.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"LachnospiraceaeGenomes\"}",
+  "file_title": "",
+  "column_names": "genome_id, genome_name, genus, RepGen.100, RepGen.200",
+  "row_names": "2049040.8, 33043.1533, 411461.4, 411490.6, 470146.3, 511680.4, 515622.3, 592026.3, 608534.3, 626523.3",
+  "data_dimensions": "11 rows x 5 columns",
+  "biomarker_types": "Anaerostipes caccae, Coprococcus comes, Coprococcus eutactus, Dorea formicigenerans, Roseburia sp",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "threshold: .",
+  "data_sector": "16S",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "",
+  "study_reference": "MultiStudy"
+}

@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_Part4_2_Dataset.md",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_Part4_2_Dataset.md\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"Part4_2_Dataset\"}",
+  "file_title": "# Romano Part 4.2 Dataset Summary",
+  "content_summary": "# Romano Part 4.2 Dataset Summary ## Overview This folder contains stratified dataset analysis results focusing on temporal validation and ranking stability assessment. The analysis splits the dataset into halves for robust validation of biomarker rankings and investigates the stability of findings across different data subsets. ## Keywords and Search Terms **Primary Keywords**: stratified analysis, temporal validation, ranking stability, dataset splitting, cross-split validation, biomarker stability, ranking correlation, validation framework",
+  "analysis_strategy": "Biomarker Discovery, Cross-study Validation, Performance Comparison",
+  "key_metrics": "",
+  "study_references": "Romano",
+  "processing_stage": "Part4",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "Part4_2_Dataset"
+}

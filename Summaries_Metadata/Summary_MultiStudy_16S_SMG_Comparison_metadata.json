@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_MultiStudy_16S_SMG_Comparison.md",
+  "filename_info": "{\"original_filename\": \"Summary_MultiStudy_16S_SMG_Comparison.md\", \"file_type\": \"summary\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_Comparison\"}",
+  "file_title": "# 16S_OG vs SMG_EXT_16S Performance Comparison Summary",
+  "content_summary": "# 16S_OG vs SMG_EXT_16S Performance Comparison Summary ## Overview This document provides a comprehensive comparison between the original 16S rRNA data (16S_OG) and SMG-extracted 16S data (SMG_EXT_16S) performance for Parkinson's disease classification.",
+  "analysis_strategy": "Biomarker Discovery, Cross-study Validation, Performance Comparison",
+  "key_metrics": "auc: 2., Accuracy: 2.",
+  "study_references": "Wallen, Romano",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "MultiStudy",
+  "analysis_phase": "SMG_Comparison"
+}

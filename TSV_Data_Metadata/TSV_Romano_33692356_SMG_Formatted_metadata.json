@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_SMG_Formatted.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_SMG_Formatted.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"SMG\", \"analysis_phase\": \"Formatted\"}",
+  "file_title": "",
+  "column_names": "Sample_ID, PD_flag, Enterobacter_sp._ref_mOTU_v3_00077, Klebsiella_aerogenes_ref_mOTU_v3_00084, Klebsiella_pneumoniae_ref_mOTU_v3_00085, Klebsiella_michiganensis_oxytoca_ref_mOTU_v3_00086, Raoultella_sp._ref_mOTU_v3_00087, Escherichia_coli_ref_mOTU_v3_00095, Citrobacter_sp._ref_mOTU_v3_00096, Citrobacter_sp._ref_mOTU_v3_00103, Pseudomonas_aeruginosa_ref_mOTU_v3_00201, Weissella_confusa_ref_mOTU_v3_00254, Weissella_cibaria_ref_mOTU_v3_00255, Streptococcus_pneumoniae_ref_mOTU_v3_00282, Streptococcus_sp._ref_mOTU_v3_00283, Streptococcus_oralis_ref_mOTU_v3_00288, Streptococcus_oralis_ref_mOTU_v3_00290, Streptococcus_oralis_ref_mOTU_v3_00292, Streptococcus_oralis_ref_mOTU_v3_00296, Streptococcus_sp._ref_mOTU_v3_00301",
+  "row_names": "Sample_1, Sample_2, Sample_3, Sample_4, Sample_5, Sample_6, Sample_7, Sample_8, Sample_9, Sample_10",
+  "data_dimensions": "1323 rows x 291 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "threshold: .",
+  "data_sector": "16S",
+  "analysis_type": "Single study",
+  "analysis_focus": "",
+  "study_reference": "Romano"
+}

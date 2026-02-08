@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_BiomarkerAnalysis.txt",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_BiomarkerAnalysis.txt\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"BiomarkerAnalysis\"}",
+  "file_title": "BIOMARKER COMPOSITE ANALYSIS SUMMARY REPORT",
+  "content_summary": "BIOMARKER COMPOSITE ANALYSIS SUMMARY REPORT =========================================== Generated: 2025-08-13 Data Source: 8 Within-Study Top Performer Studies (1,378 samples) Studies: Tan, Zhang, Weis, Jo, Nishiwaki, Aho, Petrov, Qian ANALYSIS METHODS COMPARED ========================= 1. THEORETICAL METRICS-BASED ANALYSIS - Method: Mathematical combination of validated statistical metrics - Approach: Uses pre-calculated impact scores, effect sizes, and consistency scores - Strengths: Highest theoretical probabilities (up to 93.8%), computationally efficient - Limitations: No empirical sample validation, may overestimate real performance - Use case: Research and biomarker discovery",
+  "analysis_strategy": "Biomarker Discovery, Cross-study Validation, Performance Comparison",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "BiomarkerAnalysis"
+}

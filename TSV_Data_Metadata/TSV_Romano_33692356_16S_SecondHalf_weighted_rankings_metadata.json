@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_SecondHalf_weighted_rankings.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_SecondHalf_weighted_rankings.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"SecondHalf_weighted_rankings\"}",
+  "file_title": "",
+  "column_names": "Biomarker, N_Studies, Total_Samples, Total_Weighted_Evidence, Avg_Weighted_Effect, Weighted_Consistency, Traditional_Consistency, Weighted_Mean_Effect, Combined_P_Value, Weighted_Robustness, Predominant_Direction, Effect_Magnitude, Studies, Rank",
+  "row_names": "g__Faecalibacterium, g__Alistipes_A, g__Desulfovibrio, g__Copromorpha, g__Anaerotruncus, g__Alistipes, g__Christensenella, g__Agathobacter, g__Ruthenibacterium, g__Dysosmobacter",
+  "data_dimensions": "1293 rows x 14 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "Jo, Qian",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Robustness, Effect Size, Weighted Consistency",
+  "study_reference": "Romano"
+}

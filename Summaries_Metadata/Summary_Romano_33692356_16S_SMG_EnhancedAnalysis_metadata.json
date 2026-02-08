@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_SMG_EnhancedAnalysis.md",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_SMG_EnhancedAnalysis.md\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_EnhancedAnalysis\"}",
+  "file_title": "# Enhanced Statistical Analysis Results",
+  "content_summary": "# Enhanced Statistical Analysis Results ## Executive Summary Implementation of advanced statistical methods recommended by the research discussion has significantly improved our microbiome analysis. We applied CLR transformation, proper statistical testing with FDR correction, regularized feature selection, and stratified cross-validation to identify robust PD biomarkers.",
+  "analysis_strategy": "Biomarker Discovery, Cross-study Validation, Performance Comparison",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "SMG_EnhancedAnalysis"
+}

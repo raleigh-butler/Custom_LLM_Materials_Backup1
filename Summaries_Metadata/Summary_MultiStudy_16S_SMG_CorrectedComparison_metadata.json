@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_MultiStudy_16S_SMG_CorrectedComparison.md",
+  "filename_info": "{\"original_filename\": \"Summary_MultiStudy_16S_SMG_CorrectedComparison.md\", \"file_type\": \"summary\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_CorrectedComparison\"}",
+  "file_title": "# CORRECTED 16S_OG vs SMG_EXT_16S Performance Comparison Summary",
+  "content_summary": "# CORRECTED 16S_OG vs SMG_EXT_16S Performance Comparison Summary ## Critical Correction Applied **IMPORTANT**: This document provides corrected results after identifying an error in the original SMG_EXT_16S study selection. The original analysis incorrectly used only 5 top-performing studies, when in fact 6 studies should have been included based on the performance threshold.",
+  "analysis_strategy": "Biomarker Discovery, Cross-study Validation, Performance Comparison",
+  "key_metrics": "",
+  "study_references": "Romano",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "MultiStudy",
+  "analysis_phase": "SMG_CorrectedComparison"
+}

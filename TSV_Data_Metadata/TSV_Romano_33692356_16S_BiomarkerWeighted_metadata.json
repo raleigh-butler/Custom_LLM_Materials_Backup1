@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_BiomarkerWeighted.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_BiomarkerWeighted.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"BiomarkerWeighted\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Study, Sample_Size, PD_Count, HC_Count, Effect_Size, P_Value, Weighted_Direction, Direction",
+  "row_names": "g__1-14-0-10-45-20, g__12-FULL-67-14b, g__13-2-20CM-66-19, g__14-2, g__1XD42-69",
+  "data_dimensions": "8174 rows x 9 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "Jo, Qian",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Effect Size, Weighted Consistency, Biomarker Analysis",
+  "study_reference": "Romano"
+}

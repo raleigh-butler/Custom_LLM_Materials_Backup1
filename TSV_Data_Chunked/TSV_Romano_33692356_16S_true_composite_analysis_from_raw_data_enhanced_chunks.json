@@ -1,0 +1,134 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data.tsv",
+    "document_id": "TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data",
+    "content_type": "tsv",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "true",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part3"
+    ],
+    "parent_directory": "Romano_part3",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part3",
+    "additional_info": "composite_analysis_from_raw_data",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 3",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 1216,
+    "total_words": 101,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:10.554408"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Panel_Size Active_Panel_Size Biomarkers Mean_AUC Std_AUC Mean_LR Median_LR Std_LR Mean_Correlation Diagnostic_Category CV_Folds 2 1 1-14-0-10-45-20, 12-FULL-67-14b 0.4997222222222222 0.0012846795549188 0.9992831573846702 1.0 0.0013858327188384 0.0 Minimal 5 3 2 1-14-0-10-45-20, 12-FULL-67-14b, 13-2-20CM-66-19 0.4997222222222222 0.0012846795549188 0.9992831506658272 1.0000000000000004 0.0013857911810432 -0.0004057678144005 Minimal 5 4 3 1-14-0-10-45-20, 12-FULL-67-14b, 13-2-20CM-66-19, 14-2 0.4978692329613379 0.0023044039538719 0.9971114331608244 0.9985391694676328 0.0037870961259281 -0.0007378531290872 Minimal 5 5 4 1-14-0-10-45-20, 12-FULL-67-14b, 13-2-20CM-66-19, 14-2, 1XD42-69 0.4938275792547085 0.004342437787184 0.9968726847544886 0.998543632622516 0.0039945234717914 0.007833360826435 Minimal 5 10 8 1-14-0-10-45-20, 12-FULL-67-14b, 13-2-20CM-66-19, 14-2, 1XD42-69   5 more 0.491707985466652 0.0120593563178359 0.992103970320907 0.9903116700434396 0.0034287026864856 0.0117035676967189 Minimal 5 15 10 1-14-0-10-45-20, 12-FULL-67-14b, 13-2-20CM-66-19, 14-2, 1XD42-69   10 more 0.4894753158759015 0.0134093095960452 0.9915906284941044 0.9903422671746028 0.0037450428601286 0.0079504855965891 Minimal",
+      "char_count": 1213,
+      "word_count": 98,
+      "start_pos": 0,
+      "end_pos": 1213,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data.tsv",
+      "document_id": "TSV_Romano_33692356_16S_true_composite_analysis_from_raw_data",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part3",
+        "organization_level": "Analysis Phase 3",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

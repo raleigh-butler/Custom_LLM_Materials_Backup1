@@ -1,0 +1,154 @@
+{
+  "document_metadata": {
+    "source_file": "Summary_Romano_33692356_16S_LachnospiraceaeImpact.txt",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_LachnospiraceaeImpact.txt",
+    "document_id": "Summary_Romano_33692356_16S_LachnospiraceaeImpact",
+    "content_type": "summary",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "LachnospiraceaeImpact",
+    "file_extension": ".txt",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "Summaries"
+    ],
+    "parent_directory": "Summaries",
+    "collection_type": "Summaries",
+    "project_phase": null,
+    "data_category": "Analysis Summaries",
+    "organization_level": null,
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "taxa",
+        "parkinson",
+        "pd",
+        "biomarker",
+        "dysbiosis",
+        "scfa",
+        "microbiome",
+        "abundance"
+      ],
+      "analysis_methods": [],
+      "bacterial_genera": [
+        "lachnospiraceae",
+        "roseburia"
+      ],
+      "statistical_measures": [],
+      "data_sectors": []
+    },
+    "population": "Parkinson's disease"
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 2185,
+    "total_words": 299,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:05.361490"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Menlo-Regular; Menlo-Bold; ; ; ;    ;; ;  CocoaLigature0 Clostridiales (order) and Lachnospiraceae (genus) are particularly relevant to Parkinson's disease and gut health for several important reasons:    Gut-Brain Axis   Parkinson's   - -synuclein pathology : Research suggests  Parkinson's pathology may start in the gut and  travel to the brain via the vagus nerve  - Inflammation : Dysbiosis in these taxa can  trigger systemic inflammation that affects  neurodegeneration  - Microbiome-gut-brain communication : These  bacteria influence neurotransmitter production and  immune signaling    Short-Chain Fatty Acid (SCFA) Production   Lachnospiraceae family members are major SCFA producers:   - Butyrate : Anti-inflammatory, supports gut  barrier integrity, neuroprotective  - Propionate   Acetate : Energy sources, immune  modulation  - Reduced SCFA production in PD patients leads to:  - Increased intestinal permeability (\"leaky  gut\")  - Chronic inflammation  - Compromised gut barrier function    Specific Functions in PD Context     Protective roles (when abundant):   - Faecalicatena : Butyrate producer, gut barrier  maintenance  - Roseburia : Major butyrate producer,  anti-inflammatory  - Anaerostipes : Butyrate production, bile acid  metabolism    Dysbiosis patterns in PD:   - Reduced abundance of beneficial Lachnospiraceae  - Altered Clostridiales composition overall  - Loss of diversity within these taxa    Clinical Evidence     - PD patients consistently show reduced   Lachnospiraceae   - Constipation (common early PD symptom)  correlates with these microbial changes  - Levodopa treatment can further alter these  bacterial populations  - Inflammation markers correlate with reduced  SCFA-producing bacteria    Therapeutic Implications     - Prebiotic interventions targeting SCFA producers  - Fecal microbiota transplantation studies in PD  - Dietary fiber to support Lachnospiraceae growth  - Probiotics containing beneficial Clostridiales  strains    This explains why these bacterial groups appear  prominently in biomarker combinations - they  represent key functional guilds whose disruption  is central to PD pathogenesis through the  gut-brain axis.",
+      "char_count": 2184,
+      "word_count": 276,
+      "start_pos": 0,
+      "end_pos": 2184,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "Summary_Romano_33692356_16S_LachnospiraceaeImpact.txt",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_16S_LachnospiraceaeImpact.txt",
+      "document_id": "Summary_Romano_33692356_16S_LachnospiraceaeImpact",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "summary",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "content_classification": {
+        "content_type": "summary",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "Summaries",
+        "project_phase": null,
+        "organization_level": null,
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "summary",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "taxa",
+          "parkinson",
+          "pd",
+          "biomarker",
+          "dysbiosis",
+          "scfa",
+          "microbiome",
+          "abundance"
+        ],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

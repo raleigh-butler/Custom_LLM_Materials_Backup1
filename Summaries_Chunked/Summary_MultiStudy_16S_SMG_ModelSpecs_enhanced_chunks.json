@@ -1,0 +1,157 @@
+{
+  "document_metadata": {
+    "source_file": "Summary_MultiStudy_16S_SMG_ModelSpecs.txt",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_ModelSpecs.txt",
+    "document_id": "Summary_MultiStudy_16S_SMG_ModelSpecs",
+    "content_type": "summary",
+    "study_authors": [],
+    "pubmed_id": "MultiStudy",
+    "data_types": [
+      "16S"
+    ],
+    "status": "SMG",
+    "file_extension": ".txt",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "Summaries"
+    ],
+    "parent_directory": "Summaries",
+    "collection_type": "Summaries",
+    "project_phase": null,
+    "data_category": "Analysis Summaries",
+    "organization_level": null,
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "parkinson",
+        "biomarker",
+        "pd",
+        "microbiome"
+      ],
+      "analysis_methods": [
+        "effect size",
+        "machine learning",
+        "loso",
+        "random forest",
+        "leave-one-study-out",
+        "impact score"
+      ],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    },
+    "sample_sizes": [
+      164
+    ],
+    "population": "Parkinson's disease"
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": true,
+    "has_results": true,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": [
+      "methods",
+      "results"
+    ]
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 1761,
+    "total_words": 214,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:05.011707"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "MODEL SPECIFICATIONS SUMMARY     Three Dual Methodology Approaches for Parkinson's Disease Microbiome Classification    MACHINE LEARNING ARCHITECTURE   PARAMETERS     Model Type  : Random Forest Classifier used in all experiments (scikit-learn RandomForestClassifier)     Ensemble Configuration  : 100 decision trees (n_estimators 100)     Class Balancing  : Automatic class weight balancing (class_weight 'balanced') to handle PD/HC imbalance     Feature Preprocessing  : StandardScaler normalization applied before training     Parallel Processing  : Multi-threaded execution enabled (n_jobs -1) for computational efficiency     Random State  : Fixed seed (random_state 42) for reproducible results across all experiments    VALIDATION METHODOLOGY     Cross-Validation Strategy  : Dual methodology approach comparing Leave-One-Study-Out (LOSO) vs Stratified Cross-Validation, both using Random Forest classifier     LOSO Protocol  : Each study held out as independent test set, remaining studies used for Random Forest fitting     Stratified Protocol  : 10-fold stratified shuffle split with 85  training / 15  testing, maintaining PD/HC class proportions, Random Forest fitted on each split     Feature Selection  : Impact Score method using Mann-Whitney U test with Effect Size   Sample Size weighting (statistical method, not ML-based)     Biomarker Threshold  : Minimum 3 studies required for biomarker inclusion in analysis    STUDY SELECTION CRITERIA     Baseline_DM  : Comprehensive analysis using all 17 studies (3,164 samples total)     LOSO_TP_DM  : High-performer subset of 8 studies achieving  65  LOSO cross-validation performance     WS_TP_DM  : High-coherence subset of 8 studies achieving  70  within-study classification performance",
+      "char_count": 1751,
+      "word_count": 211,
+      "start_pos": 0,
+      "end_pos": 1751,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "Summary_MultiStudy_16S_SMG_ModelSpecs.txt",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_MultiStudy_16S_SMG_ModelSpecs.txt",
+      "document_id": "Summary_MultiStudy_16S_SMG_ModelSpecs",
+      "metadata": {
+        "title": "",
+        "study_authors": [],
+        "lead_author": "",
+        "content_type": "summary",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "content_classification": {
+        "content_type": "summary",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "Summaries",
+        "project_phase": null,
+        "organization_level": null,
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "summary",
+          "study_authors": [],
+          "pubmed_id": "MultiStudy"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "parkinson",
+          "biomarker",
+          "pd",
+          "microbiome"
+        ],
+        "analysis_methods": [
+          "effect size",
+          "machine learning",
+          "loso",
+          "random forest",
+          "leave-one-study-out",
+          "impact score"
+        ],
+        "statistical_measures": [],
+        "priority_terms": {
+          "impact_score": true,
+          "effect_size": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

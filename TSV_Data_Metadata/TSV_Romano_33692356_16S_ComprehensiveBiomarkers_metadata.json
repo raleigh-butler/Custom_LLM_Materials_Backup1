@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_Romano_33692356_16S_ComprehensiveBiomarkers.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_Romano_33692356_16S_ComprehensiveBiomarkers.tsv\", \"file_type\": \"tsv\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"ComprehensiveBiomarkers\"}",
+  "file_title": "",
+  "column_names": "biomarker, genome_id",
+  "row_names": "g__Ruthenibacterium, g__Alistipes, g__Akkermansia, g__UBA3857, g__Parabacteroides, g__Agathobacter, g__Alistipes_A, g__Fusicatenibacter, g__Ruminococcus_D, g__CAG-83",
+  "data_dimensions": "400 rows x 2 columns",
+  "biomarker_types": "Not found",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Single study",
+  "analysis_focus": "Biomarker Analysis",
+  "study_reference": "Romano"
+}

@@ -1,0 +1,142 @@
+{
+  "document_metadata": {
+    "source_file": "TSV_Romano_33692356_16S_Top20_pd_associated_biomarkers.tsv",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_Top20_pd_associated_biomarkers.tsv",
+    "document_id": "TSV_Romano_33692356_16S_Top20_pd_associated_biomarkers",
+    "content_type": "tsv",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "16S"
+    ],
+    "status": "Top20",
+    "file_extension": ".tsv",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "TSV_Data",
+      "Romano_part3"
+    ],
+    "parent_directory": "Romano_part3",
+    "collection_type": "TSV_Data",
+    "project_phase": "Romano_Part3",
+    "additional_info": "pd_associated_biomarkers",
+    "data_category": "Tabular Data",
+    "organization_level": "Analysis Phase 3",
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "biomarker",
+        "pd"
+      ],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": []
+    }
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": false,
+    "has_bibliography": false,
+    "special_sections": []
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 1854,
+    "total_words": 230,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:10.532100"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Rank Biomarker Association Mean_Effect_Size Impact_Score LR_Display AUC_Display Weighted_Consistency N_Studies Total_Samples 1 g__Ruthenibacterium PD (Increased) 0.2919 488.93 1.54567786 0.58176251004951 0.9347 8 1378 2 g__Alistipes PD (Increased) 0.2718 366.62 1.5436 0.5762039463168802 1.0 8 1378 3 g__Parabacteroides PD (Increased) 0.2229 310.67 1.4458 0.5626195544697828 1.0 8 1378 4 g__Bifidobacterium PD (Increased) 0.22 287.9 1.411268 0.5618114480997372 0.9347 8 1378 5 g__CAG-83 PD (Increased) 0.209 269.85 1.418 0.5587439013924855 1.0 8 1378 6 g__Akkermansia PD (Increased) 0.1946 289.58 1.3892 0.5547228997312029 1.0 8 1378 7 g__Limosilactobacillus PD (Increased) 0.19 265.79 1.38 0.553437205378345 1.0 8 1378 8 g__Bacteroides PD (Increased) 0.1894 211.55 1.3788 0.5532694643986885 1.0 8 1378 9 g__Anaerotruncus PD (Increased) 0.1875 287.97 1.375 0.5527382218908898 1.0 8 1378 10 g__Lactobacillus PD (Increased) 0.1835 262.83 1.367 0.5516195084097282 1.0 8 1378 11 g__Clostridium_AQ PD (Increased) 0.179 283.05 1.358 0.5503604653352535 1.0 8 1378 12 g__Alistipes_A PD (Increased) 0.1741 267.93 1.29767618 0.5489889309345863 0.8549 8 1378 13 g__Copromorpha PD (Increased) 0.172 262.65 1.344 0.5484009504051761 1.0 8 1378 14 g__Clostridium_A PD (Increased) 0.1672 245.67 1.28587856 0.547056598178302 0.8549 8 1378 15 g__Dysosmobacter PD (Increased) 0.166 248.44 1.332 0.546720425217198 1.0 8 1378 16 g__Scatomorpha PD (Increased) 0.1636 256.44 1.3272 0.5460479790802699 1.0 8 1378 17 g__Butyricimonas PD (Increased) 0.15 226.73 1.27147 0.5422350133116141 0.9049 8 1378 18 g__Phil1 PD (Increased) 0.1474 203.44 1.21779824 0.5415056102040906 0.7388 8 1378 19 g__Desulfovibrio PD (Increased) 0.1421 221.05 1.25717258 0.5400183197499163 0.9049 8 1378 20 g__Ruminiclostridium_E PD (Increased) 0.1392 175.65 1.23800416 0.5392042808826153 0.8549 8",
+      "char_count": 1848,
+      "word_count": 229,
+      "start_pos": 0,
+      "end_pos": 1848,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "TSV_Romano_33692356_16S_Top20_pd_associated_biomarkers.tsv",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/TSV_Data/Romano_part3/TSV_Romano_33692356_16S_Top20_pd_associated_biomarkers.tsv",
+      "document_id": "TSV_Romano_33692356_16S_Top20_pd_associated_biomarkers",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "tsv",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "16S"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "content_classification": {
+        "content_type": "tsv",
+        "data_types": [
+          "16S"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Tabular Data"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "TSV_Data",
+        "project_phase": "Romano_Part3",
+        "organization_level": "Analysis Phase 3",
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "tsv",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "16S"
+        ],
+        "content_keywords": [
+          "biomarker",
+          "pd"
+        ],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "impact_score": true,
+          "consistency": true,
+          "biomarker": true
+        }
+      }
+    }
+  ]
+}

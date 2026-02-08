@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_MultiStudy_16S_SMG_Analysis.txt",
+  "filename_info": "{\"original_filename\": \"Summary_MultiStudy_16S_SMG_Analysis.txt\", \"file_type\": \"summary\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_Analysis\"}",
+  "file_title": "Romano Part 4.2: Stratified Dataset Validation Analysis Summary",
+  "content_summary": "Romano Part 4.2: Stratified Dataset Validation Analysis Summary ================================================================ OVERVIEW ======== This analysis validates biomarker rankings through stratified dataset splitting, comparing consistency between first and second halves while preserving study-specific PD/HC balance. The work focused on developing robust ranking methodologies with proper tie handling and comprehensive visualization approaches. PROJECT STRUCTURE ================== Location: /Users/raleigh/Desktop/FIG/Romano_part4.2/ Parent Analysis: Romano_part4 (original biomarker evidence analysis) Purpose: Independent validation of biomarker rankings through dataset stratification",
+  "analysis_strategy": "Cross-study Validation, Performance Comparison, Statistical Analysis",
+  "key_metrics": "",
+  "study_references": "Romano",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "MultiStudy",
+  "analysis_phase": "SMG_Analysis"
+}

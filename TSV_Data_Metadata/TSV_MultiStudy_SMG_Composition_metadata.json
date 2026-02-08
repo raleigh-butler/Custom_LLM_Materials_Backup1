@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_SMG_Composition.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_SMG_Composition.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"SMG\", \"analysis_phase\": \"Composition\"}",
+  "file_title": "",
+  "column_names": "Study, Samples, Percentage",
+  "row_names": "Wallen_2022, Jo_2022, Boktor_2_2023, Boktor_1_2023, Qian_2020, Mao_2021, Bedarf_2017, Total",
+  "data_dimensions": "8 rows x 3 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "",
+  "study_reference": "MultiStudy"
+}

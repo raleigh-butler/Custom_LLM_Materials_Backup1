@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_WS_tp_individual_biomarker_associations.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_WS_tp_individual_biomarker_associations.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"WS_tp_individual_biomarker_associations\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Index, Effect_Size, Abs_Effect_Size, P_Value, MI_Score, Direction, Direction_Symbol, PD_Mean, HC_Mean, Fold_Change",
+  "row_names": "g__Scatomonas, g__Copromorpha, g__Anaerofustis, g__Bifidobacterium, g__Prevotella, g__UBA4285, g__Alistipes, g__Lachnoclostridium_B, g__Ruthenibacterium, g__Akkermansia",
+  "data_dimensions": "811 rows x 11 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Impact Score, Effect Size, Biomarker Analysis",
+  "study_reference": "MultiStudy"
+}

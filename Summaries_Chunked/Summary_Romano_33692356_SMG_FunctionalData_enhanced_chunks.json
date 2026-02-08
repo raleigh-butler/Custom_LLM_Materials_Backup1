@@ -1,0 +1,148 @@
+{
+  "document_metadata": {
+    "source_file": "Summary_Romano_33692356_SMG_FunctionalData.md",
+    "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_SMG_FunctionalData.md",
+    "document_id": "Summary_Romano_33692356_SMG_FunctionalData",
+    "content_type": "summary",
+    "study_authors": [
+      "Romano"
+    ],
+    "pubmed_id": "33692356",
+    "data_types": [
+      "SMG"
+    ],
+    "status": "FunctionalData",
+    "file_extension": ".md",
+    "is_multi_study": false,
+    "is_multi_datatype": false,
+    "directory_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries",
+    "path_hierarchy": [
+      "",
+      "Users",
+      "raleigh",
+      "Desktop",
+      "FIG",
+      "Custom_LLM_Materials",
+      "Summaries"
+    ],
+    "parent_directory": "Summaries",
+    "collection_type": "Summaries",
+    "project_phase": null,
+    "data_category": "Analysis Summaries",
+    "organization_level": null,
+    "project_root": "Custom_LLM_Materials",
+    "key_terms": {
+      "data_keywords": [
+        "scfa",
+        "parkinson",
+        "microbiome",
+        "abundance"
+      ],
+      "analysis_methods": [],
+      "bacterial_genera": [],
+      "statistical_measures": [],
+      "data_sectors": [
+        "metagenomics",
+        "shotgun metagenomics"
+      ]
+    },
+    "population": "Parkinson's disease"
+  },
+  "document_structure": {
+    "has_abstract": false,
+    "has_introduction": false,
+    "has_methods": false,
+    "has_results": false,
+    "has_discussion": false,
+    "has_references": true,
+    "has_bibliography": false,
+    "special_sections": [
+      "references"
+    ]
+  },
+  "processing_metadata": {
+    "chunk_size": 1000,
+    "overlap": 200,
+    "total_chunks": 1,
+    "total_characters": 2419,
+    "total_words": 289,
+    "processing_version": "enhanced_v1.0",
+    "created_timestamp": "2025-09-01T22:59:05.923934"
+  },
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "content": "Romano Functional Data Summary    Overview The Romano dataset contains comprehensive functional annotation data from shotgun metagenomics.    Functional Databases Included     1. KEGG Ortholog Groups (KOs) -   Function  : Specific enzyme/protein functions -   Format  : K00001, K00002, etc. -   Use  : Gene-level functional analysis -   Example  : K00001   alcohol dehydrogenase [EC:1.1.1.1]     2. KEGG Modules -   Function  : Functional pathway modules -   Format  : M00001, M00002, etc. -   Use  : Pathway-level functional analysis -   Example  : M00001   Glycolysis (Embden-Meyerhof pathway)     3. KEGG Pathways -   Function  : High-level metabolic pathways -   Format  : ko00010, ko00020, etc. -   Use  : System-level metabolic analysis -   Example  : ko00010   Glycolysis / Gluconeogenesis     4. Gut-Brain Modules (GBM) -   Function  : Gut-brain axis specific functions -   Format  : MGB001, MGB002, etc. -   Use  : Neurological relevance analysis -   Example  : MGB001   GABA production pathway     5. Gut Metabolic Modules (GMM) -   Function  : Gut-specific metabolic functions -   Format  : MF0020, MF0021, etc. -   Use  : Gut microbiome metabolic analysis -   Example  : MF0020   Complex carbohydrate degradation    Parkinson's Disease Relevance     High-Priority Functional Categories: 1.   Short-Chain Fatty Acid (SCFA) Production   - Butyrate, acetate, propionate synthesis - Neuroprotective effects - Anti-inflammatory properties 2.   Neurotransmitter Metabolism   - GABA, serotonin, dopamine pathways - Direct gut-brain signaling - Mood and motor function regulation 3.   Inflammation Modulation   - Immune system regulation - Neuroinflammation control - Gut barrier function 4.   Bile Acid Metabolism   - Secondary bile acid production - Gut-liver-brain axis - Metabolic signaling    Usage Instructions 1.   Load the human-readable annotations  :  functional_annotations_human_readable.csv  2.   Filter by relevance  : Focus on 'High' or 'Very High' PD_Relevance entries 3.   Cross-reference with abundance data  : Link functional IDs to abundance values 4.   Pathway analysis  : Group related functions for systems-level analysis    Files Generated -  functional_annotations_human_readable.csv : Main annotation database -  functional_data_summary.md : This summary document -  create_human_readable_functional_annotations.py : Processing script",
+      "char_count": 2364,
+      "word_count": 299,
+      "start_pos": 0,
+      "end_pos": 2364,
+      "paragraph_range": "-1-0",
+      "chunk_metadata": {
+        "chunk_type": "semantic",
+        "has_overlap": false,
+        "is_final": true,
+        "semantic_boundary": "document_end"
+      },
+      "source_file": "Summary_Romano_33692356_SMG_FunctionalData.md",
+      "source_path": "/Users/raleigh/Desktop/FIG/Custom_LLM_Materials/Summaries/Summary_Romano_33692356_SMG_FunctionalData.md",
+      "document_id": "Summary_Romano_33692356_SMG_FunctionalData",
+      "metadata": {
+        "title": "",
+        "study_authors": [
+          "Romano"
+        ],
+        "lead_author": "",
+        "content_type": "summary",
+        "ncbi_id": "",
+        "methodology_types": "",
+        "project_focus": "",
+        "data_types": [
+          "SMG"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "content_classification": {
+        "content_type": "summary",
+        "data_types": [
+          "SMG"
+        ],
+        "study_authors": [
+          "Romano"
+        ],
+        "is_multi_study": false,
+        "data_category": "Analysis Summaries"
+      },
+      "hierarchical_metadata": {
+        "collection_type": "Summaries",
+        "project_phase": null,
+        "organization_level": null,
+        "project_root": "Custom_LLM_Materials"
+      },
+      "filtering_metadata": {
+        "source_filename_match": {
+          "content_type": "summary",
+          "study_authors": [
+            "Romano"
+          ],
+          "pubmed_id": "33692356"
+        },
+        "data_sector_filters": [
+          "SMG"
+        ],
+        "content_keywords": [
+          "scfa",
+          "parkinson",
+          "microbiome",
+          "abundance"
+        ],
+        "analysis_methods": [],
+        "statistical_measures": [],
+        "priority_terms": {
+          "smg_data": true
+        }
+      }
+    }
+  ]
+}

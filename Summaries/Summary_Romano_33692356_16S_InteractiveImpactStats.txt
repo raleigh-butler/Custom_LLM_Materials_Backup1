@@ -1,0 +1,31 @@
+Interactive Normalized Impact Score Scatterplot Statistics
+==============================================================
+
+Dataset Coverage:
+  Biomarkers in all three datasets: 623
+  Original impact score range: 0-39115
+  First Half impact score range: 0-4564
+  Second Half impact score range: 0-23272
+
+Overall Normalized Impact Scores Correlation:
+  Spearman ρ: 0.859 (p = 7.73e-183)
+  Pearson r: 0.769
+
+By Consistency Category:
+  Variable Consistency: 156 biomarkers
+    Spearman ρ: 0.360 (p = 3.95e-06)
+    Pearson r: 0.799
+    Mean CV: 0.704
+
+  Moderate Consistency: 311 biomarkers
+    Spearman ρ: 0.828 (p = 1.33e-79)
+    Pearson r: 0.932
+    Mean CV: 0.204
+
+  High Consistency: 156 biomarkers
+    Spearman ρ: 0.428 (p = 2.40e-08)
+    Pearson r: 0.996
+    Mean CV: 0.012
+
+Performance Analysis:
+  Consistent top performers (both ≥0.9): 0 biomarkers

@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_SMG_top_combo_biomarkers_comparison.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"SMG_top_combo_biomarkers_comparison\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Dataset, Direction, Frequency_Rank, Max_Frequency_Pct, Appears_In_Patterns, Biological_Category, Potential_Misclassification_Target, Notes",
+  "row_names": "Ruthenibacterium, Hungatella, Scatomorpha, Eisenbergiella, Limiplasma, NSJ-63, Anaerotruncus, Methanobrevibacter, Alistipes_A, Faecalicatena",
+  "data_dimensions": "22 rows x 9 columns",
+  "biomarker_types": "Rare genus, Uncultured taxon, Lachnospiraceae, Obscure genus, Recently described, Most frequent",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S, SMG",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Biomarker Analysis, Ranking Analysis",
+  "study_reference": "MultiStudy"
+}

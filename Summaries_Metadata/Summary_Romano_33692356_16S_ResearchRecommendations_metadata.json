@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_ResearchRecommendations.txt",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_ResearchRecommendations.txt\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"ResearchRecommendations\"}",
+  "file_title": "RESEARCH RECOMMENDATIONS FOR FUTURE STUDIES",
+  "content_summary": "RESEARCH RECOMMENDATIONS FOR FUTURE STUDIES 1. METHODOLOGICAL IMPROVEMENTS: \u2713 Increase sample sizes (>500 per group for robust cross-study validation) \u2713 Standardize sample collection and processing protocols \u2713 Include more diverse populations (geography, diet, medications) \u2713 Implement longitudinal study designs 2. MULTI-MODAL DATA INTEGRATION: \u2713 Clinical features (motor symptoms, medications, disease duration) \u2713 Metabolomics (SCFA levels, neurotransmitter precursors) \u2713 Host genetics (LRRK2, SNCA, GBA mutations) \u2713 Inflammatory markers (cytokine profiles)",
+  "analysis_strategy": "Cross-study Validation, Model Development, Statistical Analysis",
+  "key_metrics": "",
+  "study_references": "",
+  "processing_stage": "",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "ResearchRecommendations"
+}

@@ -1,0 +1,13 @@
+{
+  "source_file": "Summary_Romano_33692356_16S_Part5_Generated.md",
+  "filename_info": "{\"original_filename\": \"Summary_Romano_33692356_16S_Part5_Generated.md\", \"file_type\": \"summary\", \"author\": \"Romano\", \"ncbi_id\": \"33692356\", \"data_type\": \"16S\", \"analysis_phase\": \"Part5_Generated\"}",
+  "file_title": "# Romano Part 5 Dataset Summary",
+  "content_summary": "# Romano Part 5 Dataset Summary ## Overview This folder contains comparative analysis and validation datasets focusing on shotgun metagenomics (SMG) extraction validation, cross-platform biomarker comparison, and comprehensive robustness assessment. The analysis bridges 16S rRNA sequencing and shotgun metagenomics methodologies to validate biomarker findings across different sequencing platforms. ## Keywords and Search Terms **Primary Keywords**: shotgun metagenomics, SMG, cross-platform comparison, 16S extraction, platform validation, sequencing comparison, methodology comparison, robustness comparison",
+  "analysis_strategy": "Biomarker Discovery, Cross-study Validation, Performance Comparison",
+  "key_metrics": "auc: 0.73",
+  "study_references": "Bedarf, Wallen, Romano",
+  "processing_stage": "Part5",
+  "data_type": "16S",
+  "study_reference": "Romano",
+  "analysis_phase": "Part5_Generated"
+}

@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_SMG_Recomputed_smg_ext_16s_detailed_metrics.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_SMG_Recomputed_smg_ext_16s_detailed_metrics.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"SMG\", \"analysis_phase\": \"Recomputed_smg_ext_16s_detailed_metrics\"}",
+  "file_title": "",
+  "column_names": "Biomarker, Rank, N_Studies, Total_Samples, Total_PD, Total_HC, Impact_Score, Total_Impact_Score, Avg_Effect_Size, Predominant_Direction, Weighted_Consistency, Traditional_Consistency, Consistency_Improvement, Weighted_Mean_Effect, Avg_Weighted_Effect, Combined_P_Value, Weighted_Robustness, Effect_Magnitude, Mean_Log_P, Studies",
+  "row_names": "g__Actinobacteria, g__Hungatella, g__Prevotella, g__Methanobrevibacter, g__Haemophilus, g__Faecalicatena, g__Alloscardovia, g__Micrococcales, g__Bifidobacterium, g__Collinsella",
+  "data_dimensions": "50 rows x 20 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Robustness, Impact Score, Effect Size",
+  "study_reference": "MultiStudy"
+}

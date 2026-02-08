@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_16S_IndividualStudyResults.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_16S_IndividualStudyResults.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"16S\", \"analysis_phase\": \"IndividualStudyResults\"}",
+  "file_title": "",
+  "column_names": "Study, Within_Study_AUC, Std_AUC, Min_AUC, Max_AUC, N_Samples, N_PD, N_HC, N_Features_Used, Successful_Splits",
+  "row_names": "Tan, Zhang, Weis, Jo, Nishiwaki, Aho, Petrov, Qian, Heintz_Bushart, Wallen151",
+  "data_dimensions": "17 rows x 10 columns",
+  "biomarker_types": "",
+  "performance_metrics": "",
+  "study_cohort": "Jo, Qian",
+  "threshold_information": "",
+  "data_sector": "",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "",
+  "study_reference": "MultiStudy"
+}

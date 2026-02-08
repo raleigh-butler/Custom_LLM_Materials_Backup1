@@ -1,0 +1,16 @@
+{
+  "source_file": "TSV_MultiStudy_SMG_Corrected_top50_biomarkers_comprehensive_comparison.tsv",
+  "filename_info": "{\"original_filename\": \"TSV_MultiStudy_SMG_Corrected_top50_biomarkers_comprehensive_comparison.tsv\", \"file_type\": \"tsv\", \"author\": \"MultiStudy\", \"ncbi_id\": \"\", \"data_type\": \"SMG\", \"analysis_phase\": \"Corrected_top50_biomarkers_comprehensive_comparison\"}",
+  "file_title": "",
+  "column_names": "Comparison_Rank, 16S_OG_Biomarker, 16S_OG_Rank, 16S_OG_Robustness, 16S_OG_Impact_Score, 16S_OG_Weighted_Consistency, 16S_OG_Traditional_Consistency, 16S_OG_Direction, 16S_OG_Studies, 16S_OG_Samples, 16S_OG_Effect_Size, 16S_OG_P_Value, SMG_EXT_16S_Biomarker, SMG_EXT_16S_Rank, SMG_EXT_16S_Robustness, SMG_EXT_16S_Impact_Score, SMG_EXT_16S_Weighted_Consistency, SMG_EXT_16S_Traditional_Consistency, SMG_EXT_16S_Direction, SMG_EXT_16S_Studies",
+  "row_names": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10",
+  "data_dimensions": "50 rows x 23 columns",
+  "biomarker_types": "",
+  "performance_metrics": "Robustness: 16, Consistency: 16",
+  "study_cohort": "",
+  "threshold_information": "",
+  "data_sector": "16S, SMG",
+  "analysis_type": "Multi-study",
+  "analysis_focus": "Robustness, Impact Score, Effect Size",
+  "study_reference": "MultiStudy"
+}
